@@ -1,0 +1,37 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+backend/instance/*.db
+backend/instance/*.db-*
+backend/app/ml/artifacts/*
+!backend/app/ml/artifacts/.gitkeep
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+.pytest_cache/
+.ruff_cache/
+backend/data/*.local.csv
+
+# Local tools and generated output
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+dist/
+build/
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Virtual environments in project subfolders
+**/.venv/
+**/venv/
+.env.example
