@@ -1,0 +1,2841 @@
+date,meal_id,meal_name,category,price,is_veg,quantity_sold,day_of_week,is_exam_week,is_holiday
+2026-09-17,1,Masala Dosa,breakfast,2.25,1,55,3,0,0
+2026-09-17,2,Idli Sambar,breakfast,1.75,1,52,3,0,0
+2026-09-17,3,Veg Biryani,lunch,3.5,1,75,3,0,0
+2026-09-17,4,Paneer Wrap,lunch,3.25,1,92,3,0,0
+2026-09-17,5,Chicken Rice Bowl,lunch,4.25,0,84,3,0,0
+2026-09-17,6,Dal Khichdi,lunch,2.75,1,87,3,0,0
+2026-09-17,7,Samosa,snack,0.75,1,63,3,0,0
+2026-09-17,8,Filter Coffee,beverage,0.5,1,95,3,0,0
+2026-09-17,9,Fresh Lime Soda,beverage,1,1,104,3,0,0
+2026-09-17,10,Chocolate Brownie,dessert,1.25,1,32,3,0,0
+2026-09-18,1,Masala Dosa,breakfast,2.25,1,53,4,0,0
+2026-09-18,2,Idli Sambar,breakfast,1.75,1,52,4,0,0
+2026-09-18,3,Veg Biryani,lunch,3.5,1,79,4,0,0
+2026-09-18,4,Paneer Wrap,lunch,3.25,1,71,4,0,0
+2026-09-18,5,Chicken Rice Bowl,lunch,4.25,0,65,4,0,0
+2026-09-18,6,Dal Khichdi,lunch,2.75,1,65,4,0,0
+2026-09-18,7,Samosa,snack,0.75,1,57,4,0,0
+2026-09-18,8,Filter Coffee,beverage,0.5,1,78,4,0,0
+2026-09-18,9,Fresh Lime Soda,beverage,1,1,89,4,0,0
+2026-09-18,10,Chocolate Brownie,dessert,1.25,1,28,4,0,0
+2026-09-19,1,Masala Dosa,breakfast,2.25,1,27,5,0,0
+2026-09-19,2,Idli Sambar,breakfast,1.75,1,33,5,0,0
+2026-09-19,3,Veg Biryani,lunch,3.5,1,38,5,0,0
+2026-09-19,4,Paneer Wrap,lunch,3.25,1,49,5,0,0
+2026-09-19,5,Chicken Rice Bowl,lunch,4.25,0,48,5,0,0
+2026-09-19,6,Dal Khichdi,lunch,2.75,1,40,5,0,0
+2026-09-19,7,Samosa,snack,0.75,1,35,5,0,0
+2026-09-19,8,Filter Coffee,beverage,0.5,1,56,5,0,0
+2026-09-19,9,Fresh Lime Soda,beverage,1,1,47,5,0,0
+2026-09-19,10,Chocolate Brownie,dessert,1.25,1,17,5,0,0
+2026-09-20,1,Masala Dosa,breakfast,2.25,1,12,6,0,0
+2026-09-20,2,Idli Sambar,breakfast,1.75,1,15,6,0,0
+2026-09-20,3,Veg Biryani,lunch,3.5,1,21,6,0,0
+2026-09-20,4,Paneer Wrap,lunch,3.25,1,23,6,0,0
+2026-09-20,5,Chicken Rice Bowl,lunch,4.25,0,17,6,0,0
+2026-09-20,6,Dal Khichdi,lunch,2.75,1,19,6,0,0
+2026-09-20,7,Samosa,snack,0.75,1,16,6,0,0
+2026-09-20,8,Filter Coffee,beverage,0.5,1,24,6,0,0
+2026-09-20,9,Fresh Lime Soda,beverage,1,1,22,6,0,0
+2026-09-20,10,Chocolate Brownie,dessert,1.25,1,8,6,0,0
+2026-09-21,1,Masala Dosa,breakfast,2.25,1,60,0,0,0
+2026-09-21,2,Idli Sambar,breakfast,1.75,1,52,0,0,0
+2026-09-21,3,Veg Biryani,lunch,3.5,1,72,0,0,0
+2026-09-21,4,Paneer Wrap,lunch,3.25,1,84,0,0,0
+2026-09-21,5,Chicken Rice Bowl,lunch,4.25,0,78,0,0,0
+2026-09-21,6,Dal Khichdi,lunch,2.75,1,84,0,0,0
+2026-09-21,7,Samosa,snack,0.75,1,60,0,0,0
+2026-09-21,8,Filter Coffee,beverage,0.5,1,92,0,0,0
+2026-09-21,9,Fresh Lime Soda,beverage,1,1,82,0,0,0
+2026-09-21,10,Chocolate Brownie,dessert,1.25,1,27,0,0,0
+2026-09-22,1,Masala Dosa,breakfast,2.25,1,55,1,0,0
+2026-09-22,2,Idli Sambar,breakfast,1.75,1,60,1,0,0
+2026-09-22,3,Veg Biryani,lunch,3.5,1,80,1,0,0
+2026-09-22,4,Paneer Wrap,lunch,3.25,1,87,1,0,0
+2026-09-22,5,Chicken Rice Bowl,lunch,4.25,0,83,1,0,0
+2026-09-22,6,Dal Khichdi,lunch,2.75,1,90,1,0,0
+2026-09-22,7,Samosa,snack,0.75,1,64,1,0,0
+2026-09-22,8,Filter Coffee,beverage,0.5,1,92,1,0,0
+2026-09-22,9,Fresh Lime Soda,beverage,1,1,87,1,0,0
+2026-09-22,10,Chocolate Brownie,dessert,1.25,1,27,1,0,0
+2026-09-22,11,Full English Breakfast,breakfast,4.5,0,54,1,0,0
+2026-09-22,12,Scrambled Eggs on Toast,breakfast,2.5,1,52,1,0,0
+2026-09-22,13,Porridge with Berries,breakfast,2,1,51,1,0,0
+2026-09-22,14,Sausage and Egg Muffin,breakfast,2.75,0,63,1,0,0
+2026-09-22,15,Fish and Chips,lunch,4.75,0,83,1,0,0
+2026-09-22,16,Chicken Tikka Masala with Rice,lunch,4.5,0,86,1,0,0
+2026-09-22,17,Shepherd’s Pie,lunch,135,0,83,1,0,0
+2026-09-22,18,Macaroni Cheese,lunch,3.75,1,79,1,0,0
+2026-09-22,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,87,1,0,0
+2026-09-22,20,Chicken Caesar Wrap,lunch,3.75,0,83,1,0,0
+2026-09-22,21,Cheese and Tomato Toastie,snack,1.75,1,66,1,0,0
+2026-09-22,22,Tuna Mayo Sandwich,snack,2,0,64,1,0,0
+2026-09-22,23,Sausage Roll,snack,1.5,0,67,1,0,0
+2026-09-22,24,Chips,snack,1.25,1,60,1,0,0
+2026-09-22,25,Baked Beans on Toast,snack,1.5,1,55,1,0,0
+2026-09-22,26,English Breakfast Tea,beverage,0.5,1,87,1,0,0
+2026-09-22,27,Hot Chocolate,beverage,1.25,1,103,1,0,0
+2026-09-22,28,Apple Crumble,dessert,1.75,1,28,1,0,0
+2026-09-22,29,Sticky Toffee Pudding,dessert,2,1,32,1,0,0
+2026-09-22,30,Scone with Jam and Cream,dessert,1.5,1,32,1,0,0
+2026-09-22,31,Shepherd's Pie,lunch,4.25,0,79,1,0,0
+2026-09-23,1,Masala Dosa,breakfast,2.25,1,50,2,0,0
+2026-09-23,2,Idli Sambar,breakfast,1.75,1,64,2,0,0
+2026-09-23,3,Veg Biryani,lunch,3.5,1,93,2,0,0
+2026-09-23,4,Paneer Wrap,lunch,3.25,1,90,2,0,0
+2026-09-23,5,Chicken Rice Bowl,lunch,4.25,0,75,2,0,0
+2026-09-23,6,Dal Khichdi,lunch,2.75,1,88,2,0,0
+2026-09-23,7,Samosa,snack,0.75,1,56,2,0,0
+2026-09-23,8,Filter Coffee,beverage,0.5,1,111,2,0,0
+2026-09-23,9,Fresh Lime Soda,beverage,1,1,104,2,0,0
+2026-09-23,10,Chocolate Brownie,dessert,1.25,1,34,2,0,0
+2026-09-23,11,Full English Breakfast,breakfast,4.5,0,51,2,0,0
+2026-09-23,12,Scrambled Eggs on Toast,breakfast,2.5,1,62,2,0,0
+2026-09-23,13,Porridge with Berries,breakfast,2,1,50,2,0,0
+2026-09-23,14,Sausage and Egg Muffin,breakfast,2.75,0,64,2,0,0
+2026-09-23,15,Fish and Chips,lunch,4.75,0,92,2,0,0
+2026-09-23,16,Chicken Tikka Masala with Rice,lunch,4.5,0,77,2,0,0
+2026-09-23,17,Shepherd’s Pie,lunch,135,0,89,2,0,0
+2026-09-23,18,Macaroni Cheese,lunch,3.75,1,89,2,0,0
+2026-09-23,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,75,2,0,0
+2026-09-23,20,Chicken Caesar Wrap,lunch,3.75,0,88,2,0,0
+2026-09-23,21,Cheese and Tomato Toastie,snack,1.75,1,56,2,0,0
+2026-09-23,22,Tuna Mayo Sandwich,snack,2,0,70,2,0,0
+2026-09-23,23,Sausage Roll,snack,1.5,0,66,2,0,0
+2026-09-23,24,Chips,snack,1.25,1,71,2,0,0
+2026-09-23,25,Baked Beans on Toast,snack,1.5,1,55,2,0,0
+2026-09-23,26,English Breakfast Tea,beverage,0.5,1,95,2,0,0
+2026-09-23,27,Hot Chocolate,beverage,1.25,1,103,2,0,0
+2026-09-23,28,Apple Crumble,dessert,1.75,1,32,2,0,0
+2026-09-23,29,Sticky Toffee Pudding,dessert,2,1,29,2,0,0
+2026-09-23,30,Scone with Jam and Cream,dessert,1.5,1,35,2,0,0
+2026-09-23,31,Shepherd's Pie,lunch,4.25,0,78,2,0,0
+2026-09-24,1,Masala Dosa,breakfast,2.25,1,58,3,0,0
+2026-09-24,2,Idli Sambar,breakfast,1.75,1,55,3,0,0
+2026-09-24,3,Veg Biryani,lunch,3.5,1,90,3,0,0
+2026-09-24,4,Paneer Wrap,lunch,3.25,1,93,3,0,0
+2026-09-24,5,Chicken Rice Bowl,lunch,4.25,0,76,3,0,0
+2026-09-24,6,Dal Khichdi,lunch,2.75,1,81,3,0,0
+2026-09-24,7,Samosa,snack,0.75,1,66,3,0,0
+2026-09-24,8,Filter Coffee,beverage,0.5,1,103,3,0,0
+2026-09-24,9,Fresh Lime Soda,beverage,1,1,95,3,0,0
+2026-09-24,10,Chocolate Brownie,dessert,1.25,1,30,3,0,0
+2026-09-24,11,Full English Breakfast,breakfast,4.5,0,62,3,0,0
+2026-09-24,12,Scrambled Eggs on Toast,breakfast,2.5,1,54,3,0,0
+2026-09-24,13,Porridge with Berries,breakfast,2,1,51,3,0,0
+2026-09-24,14,Sausage and Egg Muffin,breakfast,2.75,0,59,3,0,0
+2026-09-24,15,Fish and Chips,lunch,4.75,0,80,3,0,0
+2026-09-24,16,Chicken Tikka Masala with Rice,lunch,4.5,0,86,3,0,0
+2026-09-24,17,Shepherd’s Pie,lunch,135,0,82,3,0,0
+2026-09-24,18,Macaroni Cheese,lunch,3.75,1,80,3,0,0
+2026-09-24,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,71,3,0,0
+2026-09-24,20,Chicken Caesar Wrap,lunch,3.75,0,74,3,0,0
+2026-09-24,21,Cheese and Tomato Toastie,snack,1.75,1,61,3,0,0
+2026-09-24,22,Tuna Mayo Sandwich,snack,2,0,66,3,0,0
+2026-09-24,23,Sausage Roll,snack,1.5,0,61,3,0,0
+2026-09-24,24,Chips,snack,1.25,1,66,3,0,0
+2026-09-24,25,Baked Beans on Toast,snack,1.5,1,62,3,0,0
+2026-09-24,26,English Breakfast Tea,beverage,0.5,1,108,3,0,0
+2026-09-24,27,Hot Chocolate,beverage,1.25,1,102,3,0,0
+2026-09-24,28,Apple Crumble,dessert,1.75,1,29,3,0,0
+2026-09-24,29,Sticky Toffee Pudding,dessert,2,1,28,3,0,0
+2026-09-24,30,Scone with Jam and Cream,dessert,1.5,1,27,3,0,0
+2026-09-24,31,Shepherd's Pie,lunch,4.25,0,75,3,0,0
+2026-09-25,1,Masala Dosa,breakfast,2.25,1,56,4,0,0
+2026-09-25,2,Idli Sambar,breakfast,1.75,1,46,4,0,0
+2026-09-25,3,Veg Biryani,lunch,3.5,1,66,4,0,0
+2026-09-25,4,Paneer Wrap,lunch,3.25,1,76,4,0,0
+2026-09-25,5,Chicken Rice Bowl,lunch,4.25,0,68,4,0,0
+2026-09-25,6,Dal Khichdi,lunch,2.75,1,80,4,0,0
+2026-09-25,7,Samosa,snack,0.75,1,51,4,0,0
+2026-09-25,8,Filter Coffee,beverage,0.5,1,96,4,0,0
+2026-09-25,9,Fresh Lime Soda,beverage,1,1,83,4,0,0
+2026-09-25,10,Chocolate Brownie,dessert,1.25,1,30,4,0,0
+2026-09-25,11,Full English Breakfast,breakfast,4.5,0,43,4,0,0
+2026-09-25,12,Scrambled Eggs on Toast,breakfast,2.5,1,55,4,0,0
+2026-09-25,13,Porridge with Berries,breakfast,2,1,55,4,0,0
+2026-09-25,14,Sausage and Egg Muffin,breakfast,2.75,0,53,4,0,0
+2026-09-25,15,Fish and Chips,lunch,4.75,0,64,4,0,0
+2026-09-25,16,Chicken Tikka Masala with Rice,lunch,4.5,0,75,4,0,0
+2026-09-25,17,Shepherd’s Pie,lunch,135,0,64,4,0,0
+2026-09-25,18,Macaroni Cheese,lunch,3.75,1,80,4,0,0
+2026-09-25,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,75,4,0,0
+2026-09-25,20,Chicken Caesar Wrap,lunch,3.75,0,77,4,0,0
+2026-09-25,21,Cheese and Tomato Toastie,snack,1.75,1,56,4,0,0
+2026-09-25,22,Tuna Mayo Sandwich,snack,2,0,53,4,0,0
+2026-09-25,23,Sausage Roll,snack,1.5,0,59,4,0,0
+2026-09-25,24,Chips,snack,1.25,1,61,4,0,0
+2026-09-25,25,Baked Beans on Toast,snack,1.5,1,50,4,0,0
+2026-09-25,26,English Breakfast Tea,beverage,0.5,1,84,4,0,0
+2026-09-25,27,Hot Chocolate,beverage,1.25,1,91,4,0,0
+2026-09-25,28,Apple Crumble,dessert,1.75,1,28,4,0,0
+2026-09-25,29,Sticky Toffee Pudding,dessert,2,1,26,4,0,0
+2026-09-25,30,Scone with Jam and Cream,dessert,1.5,1,27,4,0,0
+2026-09-25,31,Shepherd's Pie,lunch,4.25,0,80,4,0,0
+2026-09-26,1,Masala Dosa,breakfast,2.25,1,32,5,0,0
+2026-09-26,2,Idli Sambar,breakfast,1.75,1,32,5,0,0
+2026-09-26,3,Veg Biryani,lunch,3.5,1,40,5,0,0
+2026-09-26,4,Paneer Wrap,lunch,3.25,1,40,5,0,0
+2026-09-26,5,Chicken Rice Bowl,lunch,4.25,0,38,5,0,0
+2026-09-26,6,Dal Khichdi,lunch,2.75,1,40,5,0,0
+2026-09-26,7,Samosa,snack,0.75,1,35,5,0,0
+2026-09-26,8,Filter Coffee,beverage,0.5,1,46,5,0,0
+2026-09-26,9,Fresh Lime Soda,beverage,1,1,48,5,0,0
+2026-09-26,10,Chocolate Brownie,dessert,1.25,1,17,5,0,0
+2026-09-26,11,Full English Breakfast,breakfast,4.5,0,34,5,0,0
+2026-09-26,12,Scrambled Eggs on Toast,breakfast,2.5,1,28,5,0,0
+2026-09-26,13,Porridge with Berries,breakfast,2,1,28,5,0,0
+2026-09-26,14,Sausage and Egg Muffin,breakfast,2.75,0,32,5,0,0
+2026-09-26,15,Fish and Chips,lunch,4.75,0,41,5,0,0
+2026-09-26,16,Chicken Tikka Masala with Rice,lunch,4.5,0,49,5,0,0
+2026-09-26,17,Shepherd’s Pie,lunch,135,0,42,5,0,0
+2026-09-26,18,Macaroni Cheese,lunch,3.75,1,49,5,0,0
+2026-09-26,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,43,5,0,0
+2026-09-26,20,Chicken Caesar Wrap,lunch,3.75,0,49,5,0,0
+2026-09-26,21,Cheese and Tomato Toastie,snack,1.75,1,35,5,0,0
+2026-09-26,22,Tuna Mayo Sandwich,snack,2,0,35,5,0,0
+2026-09-26,23,Sausage Roll,snack,1.5,0,30,5,0,0
+2026-09-26,24,Chips,snack,1.25,1,30,5,0,0
+2026-09-26,25,Baked Beans on Toast,snack,1.5,1,29,5,0,0
+2026-09-26,26,English Breakfast Tea,beverage,0.5,1,48,5,0,0
+2026-09-26,27,Hot Chocolate,beverage,1.25,1,55,5,0,0
+2026-09-26,28,Apple Crumble,dessert,1.75,1,14,5,0,0
+2026-09-26,29,Sticky Toffee Pudding,dessert,2,1,15,5,0,0
+2026-09-26,30,Scone with Jam and Cream,dessert,1.5,1,17,5,0,0
+2026-09-26,31,Shepherd's Pie,lunch,4.25,0,45,5,0,0
+2026-09-27,1,Masala Dosa,breakfast,2.25,1,12,6,0,0
+2026-09-27,2,Idli Sambar,breakfast,1.75,1,13,6,0,0
+2026-09-27,3,Veg Biryani,lunch,3.5,1,18,6,0,0
+2026-09-27,4,Paneer Wrap,lunch,3.25,1,21,6,0,0
+2026-09-27,5,Chicken Rice Bowl,lunch,4.25,0,18,6,0,0
+2026-09-27,6,Dal Khichdi,lunch,2.75,1,23,6,0,0
+2026-09-27,7,Samosa,snack,0.75,1,15,6,0,0
+2026-09-27,8,Filter Coffee,beverage,0.5,1,25,6,0,0
+2026-09-27,9,Fresh Lime Soda,beverage,1,1,24,6,0,0
+2026-09-27,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-09-27,11,Full English Breakfast,breakfast,4.5,0,12,6,0,0
+2026-09-27,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-09-27,13,Porridge with Berries,breakfast,2,1,13,6,0,0
+2026-09-27,14,Sausage and Egg Muffin,breakfast,2.75,0,14,6,0,0
+2026-09-27,15,Fish and Chips,lunch,4.75,0,18,6,0,0
+2026-09-27,16,Chicken Tikka Masala with Rice,lunch,4.5,0,23,6,0,0
+2026-09-27,17,Shepherd’s Pie,lunch,135,0,21,6,0,0
+2026-09-27,18,Macaroni Cheese,lunch,3.75,1,21,6,0,0
+2026-09-27,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,20,6,0,0
+2026-09-27,20,Chicken Caesar Wrap,lunch,3.75,0,20,6,0,0
+2026-09-27,21,Cheese and Tomato Toastie,snack,1.75,1,17,6,0,0
+2026-09-27,22,Tuna Mayo Sandwich,snack,2,0,17,6,0,0
+2026-09-27,23,Sausage Roll,snack,1.5,0,16,6,0,0
+2026-09-27,24,Chips,snack,1.25,1,13,6,0,0
+2026-09-27,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-09-27,26,English Breakfast Tea,beverage,0.5,1,27,6,0,0
+2026-09-27,27,Hot Chocolate,beverage,1.25,1,25,6,0,0
+2026-09-27,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-09-27,29,Sticky Toffee Pudding,dessert,2,1,8,6,0,0
+2026-09-27,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-09-27,31,Shepherd's Pie,lunch,4.25,0,21,6,0,0
+2026-09-28,1,Masala Dosa,breakfast,2.25,1,62,0,0,0
+2026-09-28,2,Idli Sambar,breakfast,1.75,1,61,0,0,0
+2026-09-28,3,Veg Biryani,lunch,3.5,1,87,0,0,0
+2026-09-28,4,Paneer Wrap,lunch,3.25,1,69,0,0,0
+2026-09-28,5,Chicken Rice Bowl,lunch,4.25,0,82,0,0,0
+2026-09-28,6,Dal Khichdi,lunch,2.75,1,90,0,0,0
+2026-09-28,7,Samosa,snack,0.75,1,62,0,0,0
+2026-09-28,8,Filter Coffee,beverage,0.5,1,95,0,0,0
+2026-09-28,9,Fresh Lime Soda,beverage,1,1,99,0,0,0
+2026-09-28,10,Chocolate Brownie,dessert,1.25,1,27,0,0,0
+2026-09-28,11,Full English Breakfast,breakfast,4.5,0,59,0,0,0
+2026-09-28,12,Scrambled Eggs on Toast,breakfast,2.5,1,59,0,0,0
+2026-09-28,13,Porridge with Berries,breakfast,2,1,48,0,0,0
+2026-09-28,14,Sausage and Egg Muffin,breakfast,2.75,0,55,0,0,0
+2026-09-28,15,Fish and Chips,lunch,4.75,0,82,0,0,0
+2026-09-28,16,Chicken Tikka Masala with Rice,lunch,4.5,0,77,0,0,0
+2026-09-28,17,Shepherd’s Pie,lunch,135,0,84,0,0,0
+2026-09-28,18,Macaroni Cheese,lunch,3.75,1,89,0,0,0
+2026-09-28,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,89,0,0,0
+2026-09-28,20,Chicken Caesar Wrap,lunch,3.75,0,76,0,0,0
+2026-09-28,21,Cheese and Tomato Toastie,snack,1.75,1,54,0,0,0
+2026-09-28,22,Tuna Mayo Sandwich,snack,2,0,66,0,0,0
+2026-09-28,23,Sausage Roll,snack,1.5,0,62,0,0,0
+2026-09-28,24,Chips,snack,1.25,1,66,0,0,0
+2026-09-28,25,Baked Beans on Toast,snack,1.5,1,66,0,0,0
+2026-09-28,26,English Breakfast Tea,beverage,0.5,1,89,0,0,0
+2026-09-28,27,Hot Chocolate,beverage,1.25,1,97,0,0,0
+2026-09-28,28,Apple Crumble,dessert,1.75,1,28,0,0,0
+2026-09-28,29,Sticky Toffee Pudding,dessert,2,1,32,0,0,0
+2026-09-28,30,Scone with Jam and Cream,dessert,1.5,1,32,0,0,0
+2026-09-28,31,Shepherd's Pie,lunch,4.25,0,81,0,0,0
+2026-09-29,1,Masala Dosa,breakfast,2.25,1,60,1,0,0
+2026-09-29,2,Idli Sambar,breakfast,1.75,1,61,1,0,0
+2026-09-29,3,Veg Biryani,lunch,3.5,1,72,1,0,0
+2026-09-29,4,Paneer Wrap,lunch,3.25,1,82,1,0,0
+2026-09-29,5,Chicken Rice Bowl,lunch,4.25,0,84,1,0,0
+2026-09-29,6,Dal Khichdi,lunch,2.75,1,78,1,0,0
+2026-09-29,7,Samosa,snack,0.75,1,64,1,0,0
+2026-09-29,8,Filter Coffee,beverage,0.5,1,108,1,0,0
+2026-09-29,9,Fresh Lime Soda,beverage,1,1,108,1,0,0
+2026-09-29,10,Chocolate Brownie,dessert,1.25,1,29,1,0,0
+2026-09-29,11,Full English Breakfast,breakfast,4.5,0,52,1,0,0
+2026-09-29,12,Scrambled Eggs on Toast,breakfast,2.5,1,56,1,0,0
+2026-09-29,13,Porridge with Berries,breakfast,2,1,58,1,0,0
+2026-09-29,14,Sausage and Egg Muffin,breakfast,2.75,0,52,1,0,0
+2026-09-29,15,Fish and Chips,lunch,4.75,0,74,1,0,0
+2026-09-29,16,Chicken Tikka Masala with Rice,lunch,4.5,0,81,1,0,0
+2026-09-29,17,Shepherd’s Pie,lunch,135,0,72,1,0,0
+2026-09-29,18,Macaroni Cheese,lunch,3.75,1,81,1,0,0
+2026-09-29,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,92,1,0,0
+2026-09-29,20,Chicken Caesar Wrap,lunch,3.75,0,89,1,0,0
+2026-09-29,21,Cheese and Tomato Toastie,snack,1.75,1,54,1,0,0
+2026-09-29,22,Tuna Mayo Sandwich,snack,2,0,67,1,0,0
+2026-09-29,23,Sausage Roll,snack,1.5,0,65,1,0,0
+2026-09-29,24,Chips,snack,1.25,1,65,1,0,0
+2026-09-29,25,Baked Beans on Toast,snack,1.5,1,53,1,0,0
+2026-09-29,26,English Breakfast Tea,beverage,0.5,1,104,1,0,0
+2026-09-29,27,Hot Chocolate,beverage,1.25,1,89,1,0,0
+2026-09-29,28,Apple Crumble,dessert,1.75,1,33,1,0,0
+2026-09-29,29,Sticky Toffee Pudding,dessert,2,1,29,1,0,0
+2026-09-29,30,Scone with Jam and Cream,dessert,1.5,1,29,1,0,0
+2026-09-29,31,Shepherd's Pie,lunch,4.25,0,79,1,0,0
+2026-09-30,1,Masala Dosa,breakfast,2.25,1,52,2,0,0
+2026-09-30,2,Idli Sambar,breakfast,1.75,1,63,2,0,0
+2026-09-30,3,Veg Biryani,lunch,3.5,1,87,2,0,0
+2026-09-30,4,Paneer Wrap,lunch,3.25,1,92,2,0,0
+2026-09-30,5,Chicken Rice Bowl,lunch,4.25,0,93,2,0,0
+2026-09-30,6,Dal Khichdi,lunch,2.75,1,79,2,0,0
+2026-09-30,7,Samosa,snack,0.75,1,65,2,0,0
+2026-09-30,8,Filter Coffee,beverage,0.5,1,94,2,0,0
+2026-09-30,9,Fresh Lime Soda,beverage,1,1,108,2,0,0
+2026-09-30,10,Chocolate Brownie,dessert,1.25,1,33,2,0,0
+2026-09-30,11,Full English Breakfast,breakfast,4.5,0,52,2,0,0
+2026-09-30,12,Scrambled Eggs on Toast,breakfast,2.5,1,64,2,0,0
+2026-09-30,13,Porridge with Berries,breakfast,2,1,53,2,0,0
+2026-09-30,14,Sausage and Egg Muffin,breakfast,2.75,0,64,2,0,0
+2026-09-30,15,Fish and Chips,lunch,4.75,0,84,2,0,0
+2026-09-30,16,Chicken Tikka Masala with Rice,lunch,4.5,0,76,2,0,0
+2026-09-30,17,Shepherd’s Pie,lunch,135,0,88,2,0,0
+2026-09-30,18,Macaroni Cheese,lunch,3.75,1,85,2,0,0
+2026-09-30,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,73,2,0,0
+2026-09-30,20,Chicken Caesar Wrap,lunch,3.75,0,92,2,0,0
+2026-09-30,21,Cheese and Tomato Toastie,snack,1.75,1,59,2,0,0
+2026-09-30,22,Tuna Mayo Sandwich,snack,2,0,55,2,0,0
+2026-09-30,23,Sausage Roll,snack,1.5,0,68,2,0,0
+2026-09-30,24,Chips,snack,1.25,1,67,2,0,0
+2026-09-30,25,Baked Beans on Toast,snack,1.5,1,61,2,0,0
+2026-09-30,26,English Breakfast Tea,beverage,0.5,1,91,2,0,0
+2026-09-30,27,Hot Chocolate,beverage,1.25,1,101,2,0,0
+2026-09-30,28,Apple Crumble,dessert,1.75,1,32,2,0,0
+2026-09-30,29,Sticky Toffee Pudding,dessert,2,1,33,2,0,0
+2026-09-30,30,Scone with Jam and Cream,dessert,1.5,1,31,2,0,0
+2026-09-30,31,Shepherd's Pie,lunch,4.25,0,89,2,0,0
+2026-10-01,1,Masala Dosa,breakfast,2.25,1,53,3,0,0
+2026-10-01,2,Idli Sambar,breakfast,1.75,1,57,3,0,0
+2026-10-01,3,Veg Biryani,lunch,3.5,1,85,3,0,0
+2026-10-01,4,Paneer Wrap,lunch,3.25,1,76,3,0,0
+2026-10-01,5,Chicken Rice Bowl,lunch,4.25,0,75,3,0,0
+2026-10-01,6,Dal Khichdi,lunch,2.75,1,82,3,0,0
+2026-10-01,7,Samosa,snack,0.75,1,54,3,0,0
+2026-10-01,8,Filter Coffee,beverage,0.5,1,98,3,0,0
+2026-10-01,9,Fresh Lime Soda,beverage,1,1,110,3,0,0
+2026-10-01,10,Chocolate Brownie,dessert,1.25,1,34,3,0,0
+2026-10-01,11,Full English Breakfast,breakfast,4.5,0,58,3,0,0
+2026-10-01,12,Scrambled Eggs on Toast,breakfast,2.5,1,60,3,0,0
+2026-10-01,13,Porridge with Berries,breakfast,2,1,52,3,0,0
+2026-10-01,14,Sausage and Egg Muffin,breakfast,2.75,0,52,3,0,0
+2026-10-01,15,Fish and Chips,lunch,4.75,0,82,3,0,0
+2026-10-01,16,Chicken Tikka Masala with Rice,lunch,4.5,0,88,3,0,0
+2026-10-01,17,Shepherd’s Pie,lunch,135,0,89,3,0,0
+2026-10-01,18,Macaroni Cheese,lunch,3.75,1,91,3,0,0
+2026-10-01,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,81,3,0,0
+2026-10-01,20,Chicken Caesar Wrap,lunch,3.75,0,87,3,0,0
+2026-10-01,21,Cheese and Tomato Toastie,snack,1.75,1,55,3,0,0
+2026-10-01,22,Tuna Mayo Sandwich,snack,2,0,60,3,0,0
+2026-10-01,23,Sausage Roll,snack,1.5,0,54,3,0,0
+2026-10-01,24,Chips,snack,1.25,1,68,3,0,0
+2026-10-01,25,Baked Beans on Toast,snack,1.5,1,70,3,0,0
+2026-10-01,26,English Breakfast Tea,beverage,0.5,1,102,3,0,0
+2026-10-01,27,Hot Chocolate,beverage,1.25,1,105,3,0,0
+2026-10-01,28,Apple Crumble,dessert,1.75,1,30,3,0,0
+2026-10-01,29,Sticky Toffee Pudding,dessert,2,1,33,3,0,0
+2026-10-01,30,Scone with Jam and Cream,dessert,1.5,1,27,3,0,0
+2026-10-01,31,Shepherd's Pie,lunch,4.25,0,84,3,0,0
+2026-10-02,1,Masala Dosa,breakfast,2.25,1,43,4,0,0
+2026-10-02,2,Idli Sambar,breakfast,1.75,1,54,4,0,0
+2026-10-02,3,Veg Biryani,lunch,3.5,1,76,4,0,0
+2026-10-02,4,Paneer Wrap,lunch,3.25,1,76,4,0,0
+2026-10-02,5,Chicken Rice Bowl,lunch,4.25,0,62,4,0,0
+2026-10-02,6,Dal Khichdi,lunch,2.75,1,77,4,0,0
+2026-10-02,7,Samosa,snack,0.75,1,49,4,0,0
+2026-10-02,8,Filter Coffee,beverage,0.5,1,93,4,0,0
+2026-10-02,9,Fresh Lime Soda,beverage,1,1,81,4,0,0
+2026-10-02,10,Chocolate Brownie,dessert,1.25,1,26,4,0,0
+2026-10-02,11,Full English Breakfast,breakfast,4.5,0,48,4,0,0
+2026-10-02,12,Scrambled Eggs on Toast,breakfast,2.5,1,47,4,0,0
+2026-10-02,13,Porridge with Berries,breakfast,2,1,55,4,0,0
+2026-10-02,14,Sausage and Egg Muffin,breakfast,2.75,0,45,4,0,0
+2026-10-02,15,Fish and Chips,lunch,4.75,0,65,4,0,0
+2026-10-02,16,Chicken Tikka Masala with Rice,lunch,4.5,0,64,4,0,0
+2026-10-02,17,Shepherd’s Pie,lunch,135,0,79,4,0,0
+2026-10-02,18,Macaroni Cheese,lunch,3.75,1,68,4,0,0
+2026-10-02,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,4,0,0
+2026-10-02,20,Chicken Caesar Wrap,lunch,3.75,0,68,4,0,0
+2026-10-02,21,Cheese and Tomato Toastie,snack,1.75,1,59,4,0,0
+2026-10-02,22,Tuna Mayo Sandwich,snack,2,0,49,4,0,0
+2026-10-02,23,Sausage Roll,snack,1.5,0,60,4,0,0
+2026-10-02,24,Chips,snack,1.25,1,61,4,0,0
+2026-10-02,25,Baked Beans on Toast,snack,1.5,1,60,4,0,0
+2026-10-02,26,English Breakfast Tea,beverage,0.5,1,90,4,0,0
+2026-10-02,27,Hot Chocolate,beverage,1.25,1,95,4,0,0
+2026-10-02,28,Apple Crumble,dessert,1.75,1,30,4,0,0
+2026-10-02,29,Sticky Toffee Pudding,dessert,2,1,31,4,0,0
+2026-10-02,30,Scone with Jam and Cream,dessert,1.5,1,25,4,0,0
+2026-10-02,31,Shepherd's Pie,lunch,4.25,0,78,4,0,0
+2026-10-03,1,Masala Dosa,breakfast,2.25,1,27,5,0,0
+2026-10-03,2,Idli Sambar,breakfast,1.75,1,33,5,0,0
+2026-10-03,3,Veg Biryani,lunch,3.5,1,41,5,0,0
+2026-10-03,4,Paneer Wrap,lunch,3.25,1,49,5,0,0
+2026-10-03,5,Chicken Rice Bowl,lunch,4.25,0,44,5,0,0
+2026-10-03,6,Dal Khichdi,lunch,2.75,1,40,5,0,0
+2026-10-03,7,Samosa,snack,0.75,1,34,5,0,0
+2026-10-03,8,Filter Coffee,beverage,0.5,1,53,5,0,0
+2026-10-03,9,Fresh Lime Soda,beverage,1,1,45,5,0,0
+2026-10-03,10,Chocolate Brownie,dessert,1.25,1,18,5,0,0
+2026-10-03,11,Full English Breakfast,breakfast,4.5,0,33,5,0,0
+2026-10-03,12,Scrambled Eggs on Toast,breakfast,2.5,1,33,5,0,0
+2026-10-03,13,Porridge with Berries,breakfast,2,1,29,5,0,0
+2026-10-03,14,Sausage and Egg Muffin,breakfast,2.75,0,27,5,0,0
+2026-10-03,15,Fish and Chips,lunch,4.75,0,49,5,0,0
+2026-10-03,16,Chicken Tikka Masala with Rice,lunch,4.5,0,44,5,0,0
+2026-10-03,17,Shepherd’s Pie,lunch,135,0,44,5,0,0
+2026-10-03,18,Macaroni Cheese,lunch,3.75,1,49,5,0,0
+2026-10-03,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,44,5,0,0
+2026-10-03,20,Chicken Caesar Wrap,lunch,3.75,0,41,5,0,0
+2026-10-03,21,Cheese and Tomato Toastie,snack,1.75,1,35,5,0,0
+2026-10-03,22,Tuna Mayo Sandwich,snack,2,0,33,5,0,0
+2026-10-03,23,Sausage Roll,snack,1.5,0,31,5,0,0
+2026-10-03,24,Chips,snack,1.25,1,35,5,0,0
+2026-10-03,25,Baked Beans on Toast,snack,1.5,1,37,5,0,0
+2026-10-03,26,English Breakfast Tea,beverage,0.5,1,49,5,0,0
+2026-10-03,27,Hot Chocolate,beverage,1.25,1,57,5,0,0
+2026-10-03,28,Apple Crumble,dessert,1.75,1,18,5,0,0
+2026-10-03,29,Sticky Toffee Pudding,dessert,2,1,17,5,0,0
+2026-10-03,30,Scone with Jam and Cream,dessert,1.5,1,15,5,0,0
+2026-10-03,31,Shepherd's Pie,lunch,4.25,0,46,5,0,0
+2026-10-04,1,Masala Dosa,breakfast,2.25,1,13,6,0,0
+2026-10-04,2,Idli Sambar,breakfast,1.75,1,12,6,0,0
+2026-10-04,3,Veg Biryani,lunch,3.5,1,21,6,0,0
+2026-10-04,4,Paneer Wrap,lunch,3.25,1,21,6,0,0
+2026-10-04,5,Chicken Rice Bowl,lunch,4.25,0,19,6,0,0
+2026-10-04,6,Dal Khichdi,lunch,2.75,1,18,6,0,0
+2026-10-04,7,Samosa,snack,0.75,1,15,6,0,0
+2026-10-04,8,Filter Coffee,beverage,0.5,1,24,6,0,0
+2026-10-04,9,Fresh Lime Soda,beverage,1,1,25,6,0,0
+2026-10-04,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-10-04,11,Full English Breakfast,breakfast,4.5,0,14,6,0,0
+2026-10-04,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-10-04,13,Porridge with Berries,breakfast,2,1,13,6,0,0
+2026-10-04,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-10-04,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-10-04,16,Chicken Tikka Masala with Rice,lunch,4.5,0,18,6,0,0
+2026-10-04,17,Shepherd’s Pie,lunch,135,0,22,6,0,0
+2026-10-04,18,Macaroni Cheese,lunch,3.75,1,23,6,0,0
+2026-10-04,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,19,6,0,0
+2026-10-04,20,Chicken Caesar Wrap,lunch,3.75,0,19,6,0,0
+2026-10-04,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-10-04,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-10-04,23,Sausage Roll,snack,1.5,0,13,6,0,0
+2026-10-04,24,Chips,snack,1.25,1,16,6,0,0
+2026-10-04,25,Baked Beans on Toast,snack,1.5,1,14,6,0,0
+2026-10-04,26,English Breakfast Tea,beverage,0.5,1,27,6,0,0
+2026-10-04,27,Hot Chocolate,beverage,1.25,1,23,6,0,0
+2026-10-04,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-10-04,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-10-04,30,Scone with Jam and Cream,dessert,1.5,1,8,6,0,0
+2026-10-04,31,Shepherd's Pie,lunch,4.25,0,22,6,0,0
+2026-10-05,1,Masala Dosa,breakfast,2.25,1,56,0,0,0
+2026-10-05,2,Idli Sambar,breakfast,1.75,1,58,0,0,0
+2026-10-05,3,Veg Biryani,lunch,3.5,1,73,0,0,0
+2026-10-05,4,Paneer Wrap,lunch,3.25,1,73,0,0,0
+2026-10-05,5,Chicken Rice Bowl,lunch,4.25,0,80,0,0,0
+2026-10-05,6,Dal Khichdi,lunch,2.75,1,86,0,0,0
+2026-10-05,7,Samosa,snack,0.75,1,65,0,0,0
+2026-10-05,8,Filter Coffee,beverage,0.5,1,104,0,0,0
+2026-10-05,9,Fresh Lime Soda,beverage,1,1,93,0,0,0
+2026-10-05,10,Chocolate Brownie,dessert,1.25,1,32,0,0,0
+2026-10-05,11,Full English Breakfast,breakfast,4.5,0,48,0,0,0
+2026-10-05,12,Scrambled Eggs on Toast,breakfast,2.5,1,50,0,0,0
+2026-10-05,13,Porridge with Berries,breakfast,2,1,52,0,0,0
+2026-10-05,14,Sausage and Egg Muffin,breakfast,2.75,0,53,0,0,0
+2026-10-05,15,Fish and Chips,lunch,4.75,0,73,0,0,0
+2026-10-05,16,Chicken Tikka Masala with Rice,lunch,4.5,0,78,0,0,0
+2026-10-05,17,Shepherd’s Pie,lunch,135,0,71,0,0,0
+2026-10-05,18,Macaroni Cheese,lunch,3.75,1,81,0,0,0
+2026-10-05,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,90,0,0,0
+2026-10-05,20,Chicken Caesar Wrap,lunch,3.75,0,88,0,0,0
+2026-10-05,21,Cheese and Tomato Toastie,snack,1.75,1,62,0,0,0
+2026-10-05,22,Tuna Mayo Sandwich,snack,2,0,68,0,0,0
+2026-10-05,23,Sausage Roll,snack,1.5,0,64,0,0,0
+2026-10-05,24,Chips,snack,1.25,1,62,0,0,0
+2026-10-05,25,Baked Beans on Toast,snack,1.5,1,59,0,0,0
+2026-10-05,26,English Breakfast Tea,beverage,0.5,1,84,0,0,0
+2026-10-05,27,Hot Chocolate,beverage,1.25,1,105,0,0,0
+2026-10-05,28,Apple Crumble,dessert,1.75,1,33,0,0,0
+2026-10-05,29,Sticky Toffee Pudding,dessert,2,1,33,0,0,0
+2026-10-05,30,Scone with Jam and Cream,dessert,1.5,1,32,0,0,0
+2026-10-05,31,Shepherd's Pie,lunch,4.25,0,79,0,0,0
+2026-10-06,1,Masala Dosa,breakfast,2.25,1,50,1,0,0
+2026-10-06,2,Idli Sambar,breakfast,1.75,1,54,1,0,0
+2026-10-06,3,Veg Biryani,lunch,3.5,1,72,1,0,0
+2026-10-06,4,Paneer Wrap,lunch,3.25,1,89,1,0,0
+2026-10-06,5,Chicken Rice Bowl,lunch,4.25,0,93,1,0,0
+2026-10-06,6,Dal Khichdi,lunch,2.75,1,85,1,0,0
+2026-10-06,7,Samosa,snack,0.75,1,66,1,0,0
+2026-10-06,8,Filter Coffee,beverage,0.5,1,93,1,0,0
+2026-10-06,9,Fresh Lime Soda,beverage,1,1,105,1,0,0
+2026-10-06,10,Chocolate Brownie,dessert,1.25,1,27,1,0,0
+2026-10-06,11,Full English Breakfast,breakfast,4.5,0,61,1,0,0
+2026-10-06,12,Scrambled Eggs on Toast,breakfast,2.5,1,63,1,0,0
+2026-10-06,13,Porridge with Berries,breakfast,2,1,64,1,0,0
+2026-10-06,14,Sausage and Egg Muffin,breakfast,2.75,0,60,1,0,0
+2026-10-06,15,Fish and Chips,lunch,4.75,0,71,1,0,0
+2026-10-06,16,Chicken Tikka Masala with Rice,lunch,4.5,0,92,1,0,0
+2026-10-06,17,Shepherd’s Pie,lunch,135,0,83,1,0,0
+2026-10-06,18,Macaroni Cheese,lunch,3.75,1,81,1,0,0
+2026-10-06,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,1,0,0
+2026-10-06,20,Chicken Caesar Wrap,lunch,3.75,0,76,1,0,0
+2026-10-06,21,Cheese and Tomato Toastie,snack,1.75,1,53,1,0,0
+2026-10-06,22,Tuna Mayo Sandwich,snack,2,0,63,1,0,0
+2026-10-06,23,Sausage Roll,snack,1.5,0,63,1,0,0
+2026-10-06,24,Chips,snack,1.25,1,54,1,0,0
+2026-10-06,25,Baked Beans on Toast,snack,1.5,1,68,1,0,0
+2026-10-06,26,English Breakfast Tea,beverage,0.5,1,108,1,0,0
+2026-10-06,27,Hot Chocolate,beverage,1.25,1,107,1,0,0
+2026-10-06,28,Apple Crumble,dessert,1.75,1,31,1,0,0
+2026-10-06,29,Sticky Toffee Pudding,dessert,2,1,30,1,0,0
+2026-10-06,30,Scone with Jam and Cream,dessert,1.5,1,30,1,0,0
+2026-10-06,31,Shepherd's Pie,lunch,4.25,0,74,1,0,0
+2026-10-07,1,Masala Dosa,breakfast,2.25,1,56,2,0,0
+2026-10-07,2,Idli Sambar,breakfast,1.75,1,55,2,0,0
+2026-10-07,3,Veg Biryani,lunch,3.5,1,93,2,0,0
+2026-10-07,4,Paneer Wrap,lunch,3.25,1,76,2,0,0
+2026-10-07,5,Chicken Rice Bowl,lunch,4.25,0,76,2,0,0
+2026-10-07,6,Dal Khichdi,lunch,2.75,1,74,2,0,0
+2026-10-07,7,Samosa,snack,0.75,1,69,2,0,0
+2026-10-07,8,Filter Coffee,beverage,0.5,1,95,2,0,0
+2026-10-07,9,Fresh Lime Soda,beverage,1,1,111,2,0,0
+2026-10-07,10,Chocolate Brownie,dessert,1.25,1,30,2,0,0
+2026-10-07,11,Full English Breakfast,breakfast,4.5,0,56,2,0,0
+2026-10-07,12,Scrambled Eggs on Toast,breakfast,2.5,1,65,2,0,0
+2026-10-07,13,Porridge with Berries,breakfast,2,1,65,2,0,0
+2026-10-07,14,Sausage and Egg Muffin,breakfast,2.75,0,64,2,0,0
+2026-10-07,15,Fish and Chips,lunch,4.75,0,84,2,0,0
+2026-10-07,16,Chicken Tikka Masala with Rice,lunch,4.5,0,84,2,0,0
+2026-10-07,17,Shepherd’s Pie,lunch,135,0,88,2,0,0
+2026-10-07,18,Macaroni Cheese,lunch,3.75,1,79,2,0,0
+2026-10-07,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,77,2,0,0
+2026-10-07,20,Chicken Caesar Wrap,lunch,3.75,0,95,2,0,0
+2026-10-07,21,Cheese and Tomato Toastie,snack,1.75,1,59,2,0,0
+2026-10-07,22,Tuna Mayo Sandwich,snack,2,0,59,2,0,0
+2026-10-07,23,Sausage Roll,snack,1.5,0,63,2,0,0
+2026-10-07,24,Chips,snack,1.25,1,56,2,0,0
+2026-10-07,25,Baked Beans on Toast,snack,1.5,1,63,2,0,0
+2026-10-07,26,English Breakfast Tea,beverage,0.5,1,90,2,0,0
+2026-10-07,27,Hot Chocolate,beverage,1.25,1,109,2,0,0
+2026-10-07,28,Apple Crumble,dessert,1.75,1,28,2,0,0
+2026-10-07,29,Sticky Toffee Pudding,dessert,2,1,34,2,0,0
+2026-10-07,30,Scone with Jam and Cream,dessert,1.5,1,29,2,0,0
+2026-10-07,31,Shepherd's Pie,lunch,4.25,0,76,2,0,0
+2026-10-08,1,Masala Dosa,breakfast,2.25,1,62,3,0,0
+2026-10-08,2,Idli Sambar,breakfast,1.75,1,52,3,0,0
+2026-10-08,3,Veg Biryani,lunch,3.5,1,92,3,0,0
+2026-10-08,4,Paneer Wrap,lunch,3.25,1,93,3,0,0
+2026-10-08,5,Chicken Rice Bowl,lunch,4.25,0,91,3,0,0
+2026-10-08,6,Dal Khichdi,lunch,2.75,1,87,3,0,0
+2026-10-08,7,Samosa,snack,0.75,1,69,3,0,0
+2026-10-08,8,Filter Coffee,beverage,0.5,1,109,3,0,0
+2026-10-08,9,Fresh Lime Soda,beverage,1,1,111,3,0,0
+2026-10-08,10,Chocolate Brownie,dessert,1.25,1,29,3,0,0
+2026-10-08,11,Full English Breakfast,breakfast,4.5,0,61,3,0,0
+2026-10-08,12,Scrambled Eggs on Toast,breakfast,2.5,1,61,3,0,0
+2026-10-08,13,Porridge with Berries,breakfast,2,1,64,3,0,0
+2026-10-08,14,Sausage and Egg Muffin,breakfast,2.75,0,51,3,0,0
+2026-10-08,15,Fish and Chips,lunch,4.75,0,94,3,0,0
+2026-10-08,16,Chicken Tikka Masala with Rice,lunch,4.5,0,74,3,0,0
+2026-10-08,17,Shepherd’s Pie,lunch,135,0,79,3,0,0
+2026-10-08,18,Macaroni Cheese,lunch,3.75,1,71,3,0,0
+2026-10-08,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,82,3,0,0
+2026-10-08,20,Chicken Caesar Wrap,lunch,3.75,0,73,3,0,0
+2026-10-08,21,Cheese and Tomato Toastie,snack,1.75,1,63,3,0,0
+2026-10-08,22,Tuna Mayo Sandwich,snack,2,0,69,3,0,0
+2026-10-08,23,Sausage Roll,snack,1.5,0,67,3,0,0
+2026-10-08,24,Chips,snack,1.25,1,64,3,0,0
+2026-10-08,25,Baked Beans on Toast,snack,1.5,1,55,3,0,0
+2026-10-08,26,English Breakfast Tea,beverage,0.5,1,111,3,0,0
+2026-10-08,27,Hot Chocolate,beverage,1.25,1,94,3,0,0
+2026-10-08,28,Apple Crumble,dessert,1.75,1,35,3,0,0
+2026-10-08,29,Sticky Toffee Pudding,dessert,2,1,28,3,0,0
+2026-10-08,30,Scone with Jam and Cream,dessert,1.5,1,29,3,0,0
+2026-10-08,31,Shepherd's Pie,lunch,4.25,0,88,3,0,0
+2026-10-09,1,Masala Dosa,breakfast,2.25,1,54,4,0,0
+2026-10-09,2,Idli Sambar,breakfast,1.75,1,53,4,0,0
+2026-10-09,3,Veg Biryani,lunch,3.5,1,69,4,0,0
+2026-10-09,4,Paneer Wrap,lunch,3.25,1,65,4,0,0
+2026-10-09,5,Chicken Rice Bowl,lunch,4.25,0,80,4,0,0
+2026-10-09,6,Dal Khichdi,lunch,2.75,1,71,4,0,0
+2026-10-09,7,Samosa,snack,0.75,1,54,4,0,0
+2026-10-09,8,Filter Coffee,beverage,0.5,1,95,4,0,0
+2026-10-09,9,Fresh Lime Soda,beverage,1,1,85,4,0,0
+2026-10-09,10,Chocolate Brownie,dessert,1.25,1,25,4,0,0
+2026-10-09,11,Full English Breakfast,breakfast,4.5,0,56,4,0,0
+2026-10-09,12,Scrambled Eggs on Toast,breakfast,2.5,1,53,4,0,0
+2026-10-09,13,Porridge with Berries,breakfast,2,1,45,4,0,0
+2026-10-09,14,Sausage and Egg Muffin,breakfast,2.75,0,49,4,0,0
+2026-10-09,15,Fish and Chips,lunch,4.75,0,73,4,0,0
+2026-10-09,16,Chicken Tikka Masala with Rice,lunch,4.5,0,67,4,0,0
+2026-10-09,17,Shepherd’s Pie,lunch,135,0,66,4,0,0
+2026-10-09,18,Macaroni Cheese,lunch,3.75,1,64,4,0,0
+2026-10-09,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,72,4,0,0
+2026-10-09,20,Chicken Caesar Wrap,lunch,3.75,0,70,4,0,0
+2026-10-09,21,Cheese and Tomato Toastie,snack,1.75,1,52,4,0,0
+2026-10-09,22,Tuna Mayo Sandwich,snack,2,0,54,4,0,0
+2026-10-09,23,Sausage Roll,snack,1.5,0,52,4,0,0
+2026-10-09,24,Chips,snack,1.25,1,52,4,0,0
+2026-10-09,25,Baked Beans on Toast,snack,1.5,1,58,4,0,0
+2026-10-09,26,English Breakfast Tea,beverage,0.5,1,77,4,0,0
+2026-10-09,27,Hot Chocolate,beverage,1.25,1,76,4,0,0
+2026-10-09,28,Apple Crumble,dessert,1.75,1,27,4,0,0
+2026-10-09,29,Sticky Toffee Pudding,dessert,2,1,25,4,0,0
+2026-10-09,30,Scone with Jam and Cream,dessert,1.5,1,27,4,0,0
+2026-10-09,31,Shepherd's Pie,lunch,4.25,0,65,4,0,0
+2026-10-10,1,Masala Dosa,breakfast,2.25,1,32,5,0,0
+2026-10-10,2,Idli Sambar,breakfast,1.75,1,31,5,0,0
+2026-10-10,3,Veg Biryani,lunch,3.5,1,41,5,0,0
+2026-10-10,4,Paneer Wrap,lunch,3.25,1,46,5,0,0
+2026-10-10,5,Chicken Rice Bowl,lunch,4.25,0,49,5,0,0
+2026-10-10,6,Dal Khichdi,lunch,2.75,1,41,5,0,0
+2026-10-10,7,Samosa,snack,0.75,1,36,5,0,0
+2026-10-10,8,Filter Coffee,beverage,0.5,1,56,5,0,0
+2026-10-10,9,Fresh Lime Soda,beverage,1,1,53,5,0,0
+2026-10-10,10,Chocolate Brownie,dessert,1.25,1,15,5,0,0
+2026-10-10,11,Full English Breakfast,breakfast,4.5,0,33,5,0,0
+2026-10-10,12,Scrambled Eggs on Toast,breakfast,2.5,1,34,5,0,0
+2026-10-10,13,Porridge with Berries,breakfast,2,1,33,5,0,0
+2026-10-10,14,Sausage and Egg Muffin,breakfast,2.75,0,34,5,0,0
+2026-10-10,15,Fish and Chips,lunch,4.75,0,41,5,0,0
+2026-10-10,16,Chicken Tikka Masala with Rice,lunch,4.5,0,42,5,0,0
+2026-10-10,17,Shepherd’s Pie,lunch,135,0,39,5,0,0
+2026-10-10,18,Macaroni Cheese,lunch,3.75,1,41,5,0,0
+2026-10-10,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,41,5,0,0
+2026-10-10,20,Chicken Caesar Wrap,lunch,3.75,0,41,5,0,0
+2026-10-10,21,Cheese and Tomato Toastie,snack,1.75,1,31,5,0,0
+2026-10-10,22,Tuna Mayo Sandwich,snack,2,0,37,5,0,0
+2026-10-10,23,Sausage Roll,snack,1.5,0,33,5,0,0
+2026-10-10,24,Chips,snack,1.25,1,37,5,0,0
+2026-10-10,25,Baked Beans on Toast,snack,1.5,1,33,5,0,0
+2026-10-10,26,English Breakfast Tea,beverage,0.5,1,56,5,0,0
+2026-10-10,27,Hot Chocolate,beverage,1.25,1,55,5,0,0
+2026-10-10,28,Apple Crumble,dessert,1.75,1,17,5,0,0
+2026-10-10,29,Sticky Toffee Pudding,dessert,2,1,18,5,0,0
+2026-10-10,30,Scone with Jam and Cream,dessert,1.5,1,17,5,0,0
+2026-10-10,31,Shepherd's Pie,lunch,4.25,0,46,5,0,0
+2026-10-11,1,Masala Dosa,breakfast,2.25,1,14,6,0,0
+2026-10-11,2,Idli Sambar,breakfast,1.75,1,13,6,0,0
+2026-10-11,3,Veg Biryani,lunch,3.5,1,19,6,0,0
+2026-10-11,4,Paneer Wrap,lunch,3.25,1,22,6,0,0
+2026-10-11,5,Chicken Rice Bowl,lunch,4.25,0,19,6,0,0
+2026-10-11,6,Dal Khichdi,lunch,2.75,1,18,6,0,0
+2026-10-11,7,Samosa,snack,0.75,1,16,6,0,0
+2026-10-11,8,Filter Coffee,beverage,0.5,1,27,6,0,0
+2026-10-11,9,Fresh Lime Soda,beverage,1,1,22,6,0,0
+2026-10-11,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-10-11,11,Full English Breakfast,breakfast,4.5,0,14,6,0,0
+2026-10-11,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-10-11,13,Porridge with Berries,breakfast,2,1,12,6,0,0
+2026-10-11,14,Sausage and Egg Muffin,breakfast,2.75,0,13,6,0,0
+2026-10-11,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-10-11,16,Chicken Tikka Masala with Rice,lunch,4.5,0,18,6,0,0
+2026-10-11,17,Shepherd’s Pie,lunch,135,0,23,6,0,0
+2026-10-11,18,Macaroni Cheese,lunch,3.75,1,17,6,0,0
+2026-10-11,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,20,6,0,0
+2026-10-11,20,Chicken Caesar Wrap,lunch,3.75,0,19,6,0,0
+2026-10-11,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-10-11,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-10-11,23,Sausage Roll,snack,1.5,0,17,6,0,0
+2026-10-11,24,Chips,snack,1.25,1,15,6,0,0
+2026-10-11,25,Baked Beans on Toast,snack,1.5,1,16,6,0,0
+2026-10-11,26,English Breakfast Tea,beverage,0.5,1,26,6,0,0
+2026-10-11,27,Hot Chocolate,beverage,1.25,1,22,6,0,0
+2026-10-11,28,Apple Crumble,dessert,1.75,1,7,6,0,0
+2026-10-11,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-10-11,30,Scone with Jam and Cream,dessert,1.5,1,8,6,0,0
+2026-10-11,31,Shepherd's Pie,lunch,4.25,0,21,6,0,0
+2026-10-12,1,Masala Dosa,breakfast,2.25,1,56,0,0,0
+2026-10-12,2,Idli Sambar,breakfast,1.75,1,59,0,0,0
+2026-10-12,3,Veg Biryani,lunch,3.5,1,69,0,0,0
+2026-10-12,4,Paneer Wrap,lunch,3.25,1,83,0,0,0
+2026-10-12,5,Chicken Rice Bowl,lunch,4.25,0,74,0,0,0
+2026-10-12,6,Dal Khichdi,lunch,2.75,1,90,0,0,0
+2026-10-12,7,Samosa,snack,0.75,1,59,0,0,0
+2026-10-12,8,Filter Coffee,beverage,0.5,1,107,0,0,0
+2026-10-12,9,Fresh Lime Soda,beverage,1,1,94,0,0,0
+2026-10-12,10,Chocolate Brownie,dessert,1.25,1,31,0,0,0
+2026-10-12,11,Full English Breakfast,breakfast,4.5,0,52,0,0,0
+2026-10-12,12,Scrambled Eggs on Toast,breakfast,2.5,1,61,0,0,0
+2026-10-12,13,Porridge with Berries,breakfast,2,1,50,0,0,0
+2026-10-12,14,Sausage and Egg Muffin,breakfast,2.75,0,58,0,0,0
+2026-10-12,15,Fish and Chips,lunch,4.75,0,83,0,0,0
+2026-10-12,16,Chicken Tikka Masala with Rice,lunch,4.5,0,70,0,0,0
+2026-10-12,17,Shepherd’s Pie,lunch,135,0,76,0,0,0
+2026-10-12,18,Macaroni Cheese,lunch,3.75,1,88,0,0,0
+2026-10-12,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,78,0,0,0
+2026-10-12,20,Chicken Caesar Wrap,lunch,3.75,0,70,0,0,0
+2026-10-12,21,Cheese and Tomato Toastie,snack,1.75,1,59,0,0,0
+2026-10-12,22,Tuna Mayo Sandwich,snack,2,0,61,0,0,0
+2026-10-12,23,Sausage Roll,snack,1.5,0,59,0,0,0
+2026-10-12,24,Chips,snack,1.25,1,59,0,0,0
+2026-10-12,25,Baked Beans on Toast,snack,1.5,1,67,0,0,0
+2026-10-12,26,English Breakfast Tea,beverage,0.5,1,100,0,0,0
+2026-10-12,27,Hot Chocolate,beverage,1.25,1,94,0,0,0
+2026-10-12,28,Apple Crumble,dessert,1.75,1,30,0,0,0
+2026-10-12,29,Sticky Toffee Pudding,dessert,2,1,32,0,0,0
+2026-10-12,30,Scone with Jam and Cream,dessert,1.5,1,28,0,0,0
+2026-10-12,31,Shepherd's Pie,lunch,4.25,0,70,0,0,0
+2026-10-13,1,Masala Dosa,breakfast,2.25,1,49,1,0,0
+2026-10-13,2,Idli Sambar,breakfast,1.75,1,51,1,0,0
+2026-10-13,3,Veg Biryani,lunch,3.5,1,77,1,0,0
+2026-10-13,4,Paneer Wrap,lunch,3.25,1,79,1,0,0
+2026-10-13,5,Chicken Rice Bowl,lunch,4.25,0,74,1,0,0
+2026-10-13,6,Dal Khichdi,lunch,2.75,1,80,1,0,0
+2026-10-13,7,Samosa,snack,0.75,1,54,1,0,0
+2026-10-13,8,Filter Coffee,beverage,0.5,1,99,1,0,0
+2026-10-13,9,Fresh Lime Soda,beverage,1,1,109,1,0,0
+2026-10-13,10,Chocolate Brownie,dessert,1.25,1,34,1,0,0
+2026-10-13,11,Full English Breakfast,breakfast,4.5,0,56,1,0,0
+2026-10-13,12,Scrambled Eggs on Toast,breakfast,2.5,1,60,1,0,0
+2026-10-13,13,Porridge with Berries,breakfast,2,1,50,1,0,0
+2026-10-13,14,Sausage and Egg Muffin,breakfast,2.75,0,51,1,0,0
+2026-10-13,15,Fish and Chips,lunch,4.75,0,71,1,0,0
+2026-10-13,16,Chicken Tikka Masala with Rice,lunch,4.5,0,85,1,0,0
+2026-10-13,17,Shepherd’s Pie,lunch,135,0,88,1,0,0
+2026-10-13,18,Macaroni Cheese,lunch,3.75,1,85,1,0,0
+2026-10-13,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,84,1,0,0
+2026-10-13,20,Chicken Caesar Wrap,lunch,3.75,0,71,1,0,0
+2026-10-13,21,Cheese and Tomato Toastie,snack,1.75,1,59,1,0,0
+2026-10-13,22,Tuna Mayo Sandwich,snack,2,0,61,1,0,0
+2026-10-13,23,Sausage Roll,snack,1.5,0,58,1,0,0
+2026-10-13,24,Chips,snack,1.25,1,57,1,0,0
+2026-10-13,25,Baked Beans on Toast,snack,1.5,1,59,1,0,0
+2026-10-13,26,English Breakfast Tea,beverage,0.5,1,90,1,0,0
+2026-10-13,27,Hot Chocolate,beverage,1.25,1,85,1,0,0
+2026-10-13,28,Apple Crumble,dessert,1.75,1,31,1,0,0
+2026-10-13,29,Sticky Toffee Pudding,dessert,2,1,27,1,0,0
+2026-10-13,30,Scone with Jam and Cream,dessert,1.5,1,30,1,0,0
+2026-10-13,31,Shepherd's Pie,lunch,4.25,0,88,1,0,0
+2026-10-14,1,Masala Dosa,breakfast,2.25,1,60,2,0,0
+2026-10-14,2,Idli Sambar,breakfast,1.75,1,66,2,0,0
+2026-10-14,3,Veg Biryani,lunch,3.5,1,89,2,0,0
+2026-10-14,4,Paneer Wrap,lunch,3.25,1,87,2,0,0
+2026-10-14,5,Chicken Rice Bowl,lunch,4.25,0,83,2,0,0
+2026-10-14,6,Dal Khichdi,lunch,2.75,1,74,2,0,0
+2026-10-14,7,Samosa,snack,0.75,1,70,2,0,0
+2026-10-14,8,Filter Coffee,beverage,0.5,1,111,2,0,0
+2026-10-14,9,Fresh Lime Soda,beverage,1,1,108,2,0,0
+2026-10-14,10,Chocolate Brownie,dessert,1.25,1,33,2,0,0
+2026-10-14,11,Full English Breakfast,breakfast,4.5,0,56,2,0,0
+2026-10-14,12,Scrambled Eggs on Toast,breakfast,2.5,1,63,2,0,0
+2026-10-14,13,Porridge with Berries,breakfast,2,1,61,2,0,0
+2026-10-14,14,Sausage and Egg Muffin,breakfast,2.75,0,57,2,0,0
+2026-10-14,15,Fish and Chips,lunch,4.75,0,72,2,0,0
+2026-10-14,16,Chicken Tikka Masala with Rice,lunch,4.5,0,89,2,0,0
+2026-10-14,17,Shepherd’s Pie,lunch,135,0,89,2,0,0
+2026-10-14,18,Macaroni Cheese,lunch,3.75,1,87,2,0,0
+2026-10-14,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,96,2,0,0
+2026-10-14,20,Chicken Caesar Wrap,lunch,3.75,0,84,2,0,0
+2026-10-14,21,Cheese and Tomato Toastie,snack,1.75,1,61,2,0,0
+2026-10-14,22,Tuna Mayo Sandwich,snack,2,0,64,2,0,0
+2026-10-14,23,Sausage Roll,snack,1.5,0,56,2,0,0
+2026-10-14,24,Chips,snack,1.25,1,65,2,0,0
+2026-10-14,25,Baked Beans on Toast,snack,1.5,1,57,2,0,0
+2026-10-14,26,English Breakfast Tea,beverage,0.5,1,104,2,0,0
+2026-10-14,27,Hot Chocolate,beverage,1.25,1,103,2,0,0
+2026-10-14,28,Apple Crumble,dessert,1.75,1,33,2,0,0
+2026-10-14,29,Sticky Toffee Pudding,dessert,2,1,29,2,0,0
+2026-10-14,30,Scone with Jam and Cream,dessert,1.5,1,33,2,0,0
+2026-10-14,31,Shepherd's Pie,lunch,4.25,0,73,2,0,0
+2026-10-15,1,Masala Dosa,breakfast,2.25,1,62,3,0,0
+2026-10-15,2,Idli Sambar,breakfast,1.75,1,64,3,0,0
+2026-10-15,3,Veg Biryani,lunch,3.5,1,93,3,0,0
+2026-10-15,4,Paneer Wrap,lunch,3.25,1,89,3,0,0
+2026-10-15,5,Chicken Rice Bowl,lunch,4.25,0,71,3,0,0
+2026-10-15,6,Dal Khichdi,lunch,2.75,1,93,3,0,0
+2026-10-15,7,Samosa,snack,0.75,1,63,3,0,0
+2026-10-15,8,Filter Coffee,beverage,0.5,1,97,3,0,0
+2026-10-15,9,Fresh Lime Soda,beverage,1,1,96,3,0,0
+2026-10-15,10,Chocolate Brownie,dessert,1.25,1,29,3,0,0
+2026-10-15,11,Full English Breakfast,breakfast,4.5,0,64,3,0,0
+2026-10-15,12,Scrambled Eggs on Toast,breakfast,2.5,1,64,3,0,0
+2026-10-15,13,Porridge with Berries,breakfast,2,1,61,3,0,0
+2026-10-15,14,Sausage and Egg Muffin,breakfast,2.75,0,51,3,0,0
+2026-10-15,15,Fish and Chips,lunch,4.75,0,89,3,0,0
+2026-10-15,16,Chicken Tikka Masala with Rice,lunch,4.5,0,75,3,0,0
+2026-10-15,17,Shepherd’s Pie,lunch,135,0,93,3,0,0
+2026-10-15,18,Macaroni Cheese,lunch,3.75,1,72,3,0,0
+2026-10-15,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,71,3,0,0
+2026-10-15,20,Chicken Caesar Wrap,lunch,3.75,0,80,3,0,0
+2026-10-15,21,Cheese and Tomato Toastie,snack,1.75,1,54,3,0,0
+2026-10-15,22,Tuna Mayo Sandwich,snack,2,0,70,3,0,0
+2026-10-15,23,Sausage Roll,snack,1.5,0,69,3,0,0
+2026-10-15,24,Chips,snack,1.25,1,58,3,0,0
+2026-10-15,25,Baked Beans on Toast,snack,1.5,1,68,3,0,0
+2026-10-15,26,English Breakfast Tea,beverage,0.5,1,94,3,0,0
+2026-10-15,27,Hot Chocolate,beverage,1.25,1,107,3,0,0
+2026-10-15,28,Apple Crumble,dessert,1.75,1,28,3,0,0
+2026-10-15,29,Sticky Toffee Pudding,dessert,2,1,35,3,0,0
+2026-10-15,30,Scone with Jam and Cream,dessert,1.5,1,30,3,0,0
+2026-10-15,31,Shepherd's Pie,lunch,4.25,0,91,3,0,0
+2026-10-16,1,Masala Dosa,breakfast,2.25,1,43,4,0,0
+2026-10-16,2,Idli Sambar,breakfast,1.75,1,51,4,0,0
+2026-10-16,3,Veg Biryani,lunch,3.5,1,74,4,0,0
+2026-10-16,4,Paneer Wrap,lunch,3.25,1,64,4,0,0
+2026-10-16,5,Chicken Rice Bowl,lunch,4.25,0,81,4,0,0
+2026-10-16,6,Dal Khichdi,lunch,2.75,1,80,4,0,0
+2026-10-16,7,Samosa,snack,0.75,1,60,4,0,0
+2026-10-16,8,Filter Coffee,beverage,0.5,1,86,4,0,0
+2026-10-16,9,Fresh Lime Soda,beverage,1,1,83,4,0,0
+2026-10-16,10,Chocolate Brownie,dessert,1.25,1,27,4,0,0
+2026-10-16,11,Full English Breakfast,breakfast,4.5,0,46,4,0,0
+2026-10-16,12,Scrambled Eggs on Toast,breakfast,2.5,1,49,4,0,0
+2026-10-16,13,Porridge with Berries,breakfast,2,1,43,4,0,0
+2026-10-16,14,Sausage and Egg Muffin,breakfast,2.75,0,43,4,0,0
+2026-10-16,15,Fish and Chips,lunch,4.75,0,71,4,0,0
+2026-10-16,16,Chicken Tikka Masala with Rice,lunch,4.5,0,74,4,0,0
+2026-10-16,17,Shepherd’s Pie,lunch,135,0,82,4,0,0
+2026-10-16,18,Macaroni Cheese,lunch,3.75,1,72,4,0,0
+2026-10-16,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,69,4,0,0
+2026-10-16,20,Chicken Caesar Wrap,lunch,3.75,0,67,4,0,0
+2026-10-16,21,Cheese and Tomato Toastie,snack,1.75,1,47,4,0,0
+2026-10-16,22,Tuna Mayo Sandwich,snack,2,0,60,4,0,0
+2026-10-16,23,Sausage Roll,snack,1.5,0,57,4,0,0
+2026-10-16,24,Chips,snack,1.25,1,50,4,0,0
+2026-10-16,25,Baked Beans on Toast,snack,1.5,1,58,4,0,0
+2026-10-16,26,English Breakfast Tea,beverage,0.5,1,90,4,0,0
+2026-10-16,27,Hot Chocolate,beverage,1.25,1,89,4,0,0
+2026-10-16,28,Apple Crumble,dessert,1.75,1,27,4,0,0
+2026-10-16,29,Sticky Toffee Pudding,dessert,2,1,30,4,0,0
+2026-10-16,30,Scone with Jam and Cream,dessert,1.5,1,30,4,0,0
+2026-10-16,31,Shepherd's Pie,lunch,4.25,0,79,4,0,0
+2026-10-17,1,Masala Dosa,breakfast,2.25,1,29,5,0,0
+2026-10-17,2,Idli Sambar,breakfast,1.75,1,34,5,0,0
+2026-10-17,3,Veg Biryani,lunch,3.5,1,49,5,0,0
+2026-10-17,4,Paneer Wrap,lunch,3.25,1,49,5,0,0
+2026-10-17,5,Chicken Rice Bowl,lunch,4.25,0,44,5,0,0
+2026-10-17,6,Dal Khichdi,lunch,2.75,1,44,5,0,0
+2026-10-17,7,Samosa,snack,0.75,1,35,5,0,0
+2026-10-17,8,Filter Coffee,beverage,0.5,1,49,5,0,0
+2026-10-17,9,Fresh Lime Soda,beverage,1,1,48,5,0,0
+2026-10-17,10,Chocolate Brownie,dessert,1.25,1,19,5,0,0
+2026-10-17,11,Full English Breakfast,breakfast,4.5,0,32,5,0,0
+2026-10-17,12,Scrambled Eggs on Toast,breakfast,2.5,1,28,5,0,0
+2026-10-17,13,Porridge with Berries,breakfast,2,1,30,5,0,0
+2026-10-17,14,Sausage and Egg Muffin,breakfast,2.75,0,31,5,0,0
+2026-10-17,15,Fish and Chips,lunch,4.75,0,50,5,0,0
+2026-10-17,16,Chicken Tikka Masala with Rice,lunch,4.5,0,44,5,0,0
+2026-10-17,17,Shepherd’s Pie,lunch,135,0,44,5,0,0
+2026-10-17,18,Macaroni Cheese,lunch,3.75,1,39,5,0,0
+2026-10-17,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,39,5,0,0
+2026-10-17,20,Chicken Caesar Wrap,lunch,3.75,0,41,5,0,0
+2026-10-17,21,Cheese and Tomato Toastie,snack,1.75,1,35,5,0,0
+2026-10-17,22,Tuna Mayo Sandwich,snack,2,0,30,5,0,0
+2026-10-17,23,Sausage Roll,snack,1.5,0,35,5,0,0
+2026-10-17,24,Chips,snack,1.25,1,34,5,0,0
+2026-10-17,25,Baked Beans on Toast,snack,1.5,1,31,5,0,0
+2026-10-17,26,English Breakfast Tea,beverage,0.5,1,53,5,0,0
+2026-10-17,27,Hot Chocolate,beverage,1.25,1,57,5,0,0
+2026-10-17,28,Apple Crumble,dessert,1.75,1,14,5,0,0
+2026-10-17,29,Sticky Toffee Pudding,dessert,2,1,17,5,0,0
+2026-10-17,30,Scone with Jam and Cream,dessert,1.5,1,18,5,0,0
+2026-10-17,31,Shepherd's Pie,lunch,4.25,0,40,5,0,0
+2026-10-18,1,Masala Dosa,breakfast,2.25,1,13,6,0,0
+2026-10-18,2,Idli Sambar,breakfast,1.75,1,13,6,0,0
+2026-10-18,3,Veg Biryani,lunch,3.5,1,20,6,0,0
+2026-10-18,4,Paneer Wrap,lunch,3.25,1,18,6,0,0
+2026-10-18,5,Chicken Rice Bowl,lunch,4.25,0,20,6,0,0
+2026-10-18,6,Dal Khichdi,lunch,2.75,1,18,6,0,0
+2026-10-18,7,Samosa,snack,0.75,1,16,6,0,0
+2026-10-18,8,Filter Coffee,beverage,0.5,1,21,6,0,0
+2026-10-18,9,Fresh Lime Soda,beverage,1,1,26,6,0,0
+2026-10-18,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-10-18,11,Full English Breakfast,breakfast,4.5,0,16,6,0,0
+2026-10-18,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-10-18,13,Porridge with Berries,breakfast,2,1,14,6,0,0
+2026-10-18,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-10-18,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-10-18,16,Chicken Tikka Masala with Rice,lunch,4.5,0,22,6,0,0
+2026-10-18,17,Shepherd’s Pie,lunch,135,0,21,6,0,0
+2026-10-18,18,Macaroni Cheese,lunch,3.75,1,23,6,0,0
+2026-10-18,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,20,6,0,0
+2026-10-18,20,Chicken Caesar Wrap,lunch,3.75,0,18,6,0,0
+2026-10-18,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-10-18,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-10-18,23,Sausage Roll,snack,1.5,0,17,6,0,0
+2026-10-18,24,Chips,snack,1.25,1,16,6,0,0
+2026-10-18,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-10-18,26,English Breakfast Tea,beverage,0.5,1,26,6,0,0
+2026-10-18,27,Hot Chocolate,beverage,1.25,1,26,6,0,0
+2026-10-18,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-10-18,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-10-18,30,Scone with Jam and Cream,dessert,1.5,1,6,6,0,0
+2026-10-18,31,Shepherd's Pie,lunch,4.25,0,21,6,0,0
+2026-10-19,1,Masala Dosa,breakfast,2.25,1,59,0,0,0
+2026-10-19,2,Idli Sambar,breakfast,1.75,1,60,0,0,0
+2026-10-19,3,Veg Biryani,lunch,3.5,1,90,0,0,0
+2026-10-19,4,Paneer Wrap,lunch,3.25,1,73,0,0,0
+2026-10-19,5,Chicken Rice Bowl,lunch,4.25,0,91,0,0,0
+2026-10-19,6,Dal Khichdi,lunch,2.75,1,72,0,0,0
+2026-10-19,7,Samosa,snack,0.75,1,57,0,0,0
+2026-10-19,8,Filter Coffee,beverage,0.5,1,82,0,0,0
+2026-10-19,9,Fresh Lime Soda,beverage,1,1,95,0,0,0
+2026-10-19,10,Chocolate Brownie,dessert,1.25,1,26,0,0,0
+2026-10-19,11,Full English Breakfast,breakfast,4.5,0,56,0,0,0
+2026-10-19,12,Scrambled Eggs on Toast,breakfast,2.5,1,48,0,0,0
+2026-10-19,13,Porridge with Berries,breakfast,2,1,53,0,0,0
+2026-10-19,14,Sausage and Egg Muffin,breakfast,2.75,0,63,0,0,0
+2026-10-19,15,Fish and Chips,lunch,4.75,0,75,0,0,0
+2026-10-19,16,Chicken Tikka Masala with Rice,lunch,4.5,0,84,0,0,0
+2026-10-19,17,Shepherd’s Pie,lunch,135,0,85,0,0,0
+2026-10-19,18,Macaroni Cheese,lunch,3.75,1,76,0,0,0
+2026-10-19,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,82,0,0,0
+2026-10-19,20,Chicken Caesar Wrap,lunch,3.75,0,89,0,0,0
+2026-10-19,21,Cheese and Tomato Toastie,snack,1.75,1,64,0,0,0
+2026-10-19,22,Tuna Mayo Sandwich,snack,2,0,57,0,0,0
+2026-10-19,23,Sausage Roll,snack,1.5,0,68,0,0,0
+2026-10-19,24,Chips,snack,1.25,1,63,0,0,0
+2026-10-19,25,Baked Beans on Toast,snack,1.5,1,56,0,0,0
+2026-10-19,26,English Breakfast Tea,beverage,0.5,1,103,0,0,0
+2026-10-19,27,Hot Chocolate,beverage,1.25,1,103,0,0,0
+2026-10-19,28,Apple Crumble,dessert,1.75,1,33,0,0,0
+2026-10-19,29,Sticky Toffee Pudding,dessert,2,1,33,0,0,0
+2026-10-19,30,Scone with Jam and Cream,dessert,1.5,1,32,0,0,0
+2026-10-19,31,Shepherd's Pie,lunch,4.25,0,85,0,0,0
+2026-10-20,1,Masala Dosa,breakfast,2.25,1,57,1,0,0
+2026-10-20,2,Idli Sambar,breakfast,1.75,1,63,1,0,0
+2026-10-20,3,Veg Biryani,lunch,3.5,1,88,1,0,0
+2026-10-20,4,Paneer Wrap,lunch,3.25,1,85,1,0,0
+2026-10-20,5,Chicken Rice Bowl,lunch,4.25,0,72,1,0,0
+2026-10-20,6,Dal Khichdi,lunch,2.75,1,93,1,0,0
+2026-10-20,7,Samosa,snack,0.75,1,59,1,0,0
+2026-10-20,8,Filter Coffee,beverage,0.5,1,109,1,0,0
+2026-10-20,9,Fresh Lime Soda,beverage,1,1,87,1,0,0
+2026-10-20,10,Chocolate Brownie,dessert,1.25,1,29,1,0,0
+2026-10-20,11,Full English Breakfast,breakfast,4.5,0,54,1,0,0
+2026-10-20,12,Scrambled Eggs on Toast,breakfast,2.5,1,60,1,0,0
+2026-10-20,13,Porridge with Berries,breakfast,2,1,60,1,0,0
+2026-10-20,14,Sausage and Egg Muffin,breakfast,2.75,0,61,1,0,0
+2026-10-20,15,Fish and Chips,lunch,4.75,0,75,1,0,0
+2026-10-20,16,Chicken Tikka Masala with Rice,lunch,4.5,0,93,1,0,0
+2026-10-20,17,Shepherd’s Pie,lunch,135,0,83,1,0,0
+2026-10-20,18,Macaroni Cheese,lunch,3.75,1,91,1,0,0
+2026-10-20,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,82,1,0,0
+2026-10-20,20,Chicken Caesar Wrap,lunch,3.75,0,88,1,0,0
+2026-10-20,21,Cheese and Tomato Toastie,snack,1.75,1,63,1,0,0
+2026-10-20,22,Tuna Mayo Sandwich,snack,2,0,58,1,0,0
+2026-10-20,23,Sausage Roll,snack,1.5,0,61,1,0,0
+2026-10-20,24,Chips,snack,1.25,1,67,1,0,0
+2026-10-20,25,Baked Beans on Toast,snack,1.5,1,57,1,0,0
+2026-10-20,26,English Breakfast Tea,beverage,0.5,1,108,1,0,0
+2026-10-20,27,Hot Chocolate,beverage,1.25,1,103,1,0,0
+2026-10-20,28,Apple Crumble,dessert,1.75,1,33,1,0,0
+2026-10-20,29,Sticky Toffee Pudding,dessert,2,1,31,1,0,0
+2026-10-20,30,Scone with Jam and Cream,dessert,1.5,1,32,1,0,0
+2026-10-20,31,Shepherd's Pie,lunch,4.25,0,73,1,0,0
+2026-10-21,1,Masala Dosa,breakfast,2.25,1,65,2,0,0
+2026-10-21,2,Idli Sambar,breakfast,1.75,1,62,2,0,0
+2026-10-21,3,Veg Biryani,lunch,3.5,1,77,2,0,0
+2026-10-21,4,Paneer Wrap,lunch,3.25,1,83,2,0,0
+2026-10-21,5,Chicken Rice Bowl,lunch,4.25,0,85,2,0,0
+2026-10-21,6,Dal Khichdi,lunch,2.75,1,78,2,0,0
+2026-10-21,7,Samosa,snack,0.75,1,58,2,0,0
+2026-10-21,8,Filter Coffee,beverage,0.5,1,88,2,0,0
+2026-10-21,9,Fresh Lime Soda,beverage,1,1,100,2,0,0
+2026-10-21,10,Chocolate Brownie,dessert,1.25,1,31,2,0,0
+2026-10-21,11,Full English Breakfast,breakfast,4.5,0,60,2,0,0
+2026-10-21,12,Scrambled Eggs on Toast,breakfast,2.5,1,56,2,0,0
+2026-10-21,13,Porridge with Berries,breakfast,2,1,50,2,0,0
+2026-10-21,14,Sausage and Egg Muffin,breakfast,2.75,0,59,2,0,0
+2026-10-21,15,Fish and Chips,lunch,4.75,0,88,2,0,0
+2026-10-21,16,Chicken Tikka Masala with Rice,lunch,4.5,0,85,2,0,0
+2026-10-21,17,Shepherd’s Pie,lunch,135,0,82,2,0,0
+2026-10-21,18,Macaroni Cheese,lunch,3.75,1,85,2,0,0
+2026-10-21,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,75,2,0,0
+2026-10-21,20,Chicken Caesar Wrap,lunch,3.75,0,87,2,0,0
+2026-10-21,21,Cheese and Tomato Toastie,snack,1.75,1,55,2,0,0
+2026-10-21,22,Tuna Mayo Sandwich,snack,2,0,57,2,0,0
+2026-10-21,23,Sausage Roll,snack,1.5,0,56,2,0,0
+2026-10-21,24,Chips,snack,1.25,1,71,2,0,0
+2026-10-21,25,Baked Beans on Toast,snack,1.5,1,70,2,0,0
+2026-10-21,26,English Breakfast Tea,beverage,0.5,1,103,2,0,0
+2026-10-21,27,Hot Chocolate,beverage,1.25,1,112,2,0,0
+2026-10-21,28,Apple Crumble,dessert,1.75,1,29,2,0,0
+2026-10-21,29,Sticky Toffee Pudding,dessert,2,1,33,2,0,0
+2026-10-21,30,Scone with Jam and Cream,dessert,1.5,1,31,2,0,0
+2026-10-21,31,Shepherd's Pie,lunch,4.25,0,88,2,0,0
+2026-10-22,1,Masala Dosa,breakfast,2.25,1,54,3,0,0
+2026-10-22,2,Idli Sambar,breakfast,1.75,1,56,3,0,0
+2026-10-22,3,Veg Biryani,lunch,3.5,1,79,3,0,0
+2026-10-22,4,Paneer Wrap,lunch,3.25,1,80,3,0,0
+2026-10-22,5,Chicken Rice Bowl,lunch,4.25,0,88,3,0,0
+2026-10-22,6,Dal Khichdi,lunch,2.75,1,74,3,0,0
+2026-10-22,7,Samosa,snack,0.75,1,55,3,0,0
+2026-10-22,8,Filter Coffee,beverage,0.5,1,96,3,0,0
+2026-10-22,9,Fresh Lime Soda,beverage,1,1,92,3,0,0
+2026-10-22,10,Chocolate Brownie,dessert,1.25,1,31,3,0,0
+2026-10-22,11,Full English Breakfast,breakfast,4.5,0,50,3,0,0
+2026-10-22,12,Scrambled Eggs on Toast,breakfast,2.5,1,58,3,0,0
+2026-10-22,13,Porridge with Berries,breakfast,2,1,50,3,0,0
+2026-10-22,14,Sausage and Egg Muffin,breakfast,2.75,0,53,3,0,0
+2026-10-22,15,Fish and Chips,lunch,4.75,0,74,3,0,0
+2026-10-22,16,Chicken Tikka Masala with Rice,lunch,4.5,0,77,3,0,0
+2026-10-22,17,Shepherd’s Pie,lunch,135,0,92,3,0,0
+2026-10-22,18,Macaroni Cheese,lunch,3.75,1,82,3,0,0
+2026-10-22,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,84,3,0,0
+2026-10-22,20,Chicken Caesar Wrap,lunch,3.75,0,74,3,0,0
+2026-10-22,21,Cheese and Tomato Toastie,snack,1.75,1,56,3,0,0
+2026-10-22,22,Tuna Mayo Sandwich,snack,2,0,55,3,0,0
+2026-10-22,23,Sausage Roll,snack,1.5,0,65,3,0,0
+2026-10-22,24,Chips,snack,1.25,1,63,3,0,0
+2026-10-22,25,Baked Beans on Toast,snack,1.5,1,66,3,0,0
+2026-10-22,26,English Breakfast Tea,beverage,0.5,1,100,3,0,0
+2026-10-22,27,Hot Chocolate,beverage,1.25,1,91,3,0,0
+2026-10-22,28,Apple Crumble,dessert,1.75,1,30,3,0,0
+2026-10-22,29,Sticky Toffee Pudding,dessert,2,1,30,3,0,0
+2026-10-22,30,Scone with Jam and Cream,dessert,1.5,1,35,3,0,0
+2026-10-22,31,Shepherd's Pie,lunch,4.25,0,74,3,0,0
+2026-10-23,1,Masala Dosa,breakfast,2.25,1,54,4,0,0
+2026-10-23,2,Idli Sambar,breakfast,1.75,1,56,4,0,0
+2026-10-23,3,Veg Biryani,lunch,3.5,1,78,4,0,0
+2026-10-23,4,Paneer Wrap,lunch,3.25,1,80,4,0,0
+2026-10-23,5,Chicken Rice Bowl,lunch,4.25,0,67,4,0,0
+2026-10-23,6,Dal Khichdi,lunch,2.75,1,69,4,0,0
+2026-10-23,7,Samosa,snack,0.75,1,48,4,0,0
+2026-10-23,8,Filter Coffee,beverage,0.5,1,80,4,0,0
+2026-10-23,9,Fresh Lime Soda,beverage,1,1,80,4,0,0
+2026-10-23,10,Chocolate Brownie,dessert,1.25,1,25,4,0,0
+2026-10-23,11,Full English Breakfast,breakfast,4.5,0,52,4,0,0
+2026-10-23,12,Scrambled Eggs on Toast,breakfast,2.5,1,54,4,0,0
+2026-10-23,13,Porridge with Berries,breakfast,2,1,52,4,0,0
+2026-10-23,14,Sausage and Egg Muffin,breakfast,2.75,0,56,4,0,0
+2026-10-23,15,Fish and Chips,lunch,4.75,0,77,4,0,0
+2026-10-23,16,Chicken Tikka Masala with Rice,lunch,4.5,0,62,4,0,0
+2026-10-23,17,Shepherd’s Pie,lunch,135,0,64,4,0,0
+2026-10-23,18,Macaroni Cheese,lunch,3.75,1,63,4,0,0
+2026-10-23,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,4,0,0
+2026-10-23,20,Chicken Caesar Wrap,lunch,3.75,0,66,4,0,0
+2026-10-23,21,Cheese and Tomato Toastie,snack,1.75,1,53,4,0,0
+2026-10-23,22,Tuna Mayo Sandwich,snack,2,0,55,4,0,0
+2026-10-23,23,Sausage Roll,snack,1.5,0,50,4,0,0
+2026-10-23,24,Chips,snack,1.25,1,51,4,0,0
+2026-10-23,25,Baked Beans on Toast,snack,1.5,1,60,4,0,0
+2026-10-23,26,English Breakfast Tea,beverage,0.5,1,78,4,0,0
+2026-10-23,27,Hot Chocolate,beverage,1.25,1,93,4,0,0
+2026-10-23,28,Apple Crumble,dessert,1.75,1,27,4,0,0
+2026-10-23,29,Sticky Toffee Pudding,dessert,2,1,28,4,0,0
+2026-10-23,30,Scone with Jam and Cream,dessert,1.5,1,26,4,0,0
+2026-10-23,31,Shepherd's Pie,lunch,4.25,0,80,4,0,0
+2026-10-24,1,Masala Dosa,breakfast,2.25,1,29,5,0,0
+2026-10-24,2,Idli Sambar,breakfast,1.75,1,34,5,0,0
+2026-10-24,3,Veg Biryani,lunch,3.5,1,44,5,0,0
+2026-10-24,4,Paneer Wrap,lunch,3.25,1,49,5,0,0
+2026-10-24,5,Chicken Rice Bowl,lunch,4.25,0,44,5,0,0
+2026-10-24,6,Dal Khichdi,lunch,2.75,1,47,5,0,0
+2026-10-24,7,Samosa,snack,0.75,1,35,5,0,0
+2026-10-24,8,Filter Coffee,beverage,0.5,1,54,5,0,0
+2026-10-24,9,Fresh Lime Soda,beverage,1,1,58,5,0,0
+2026-10-24,10,Chocolate Brownie,dessert,1.25,1,17,5,0,0
+2026-10-24,11,Full English Breakfast,breakfast,4.5,0,32,5,0,0
+2026-10-24,12,Scrambled Eggs on Toast,breakfast,2.5,1,32,5,0,0
+2026-10-24,13,Porridge with Berries,breakfast,2,1,30,5,0,0
+2026-10-24,14,Sausage and Egg Muffin,breakfast,2.75,0,29,5,0,0
+2026-10-24,15,Fish and Chips,lunch,4.75,0,43,5,0,0
+2026-10-24,16,Chicken Tikka Masala with Rice,lunch,4.5,0,47,5,0,0
+2026-10-24,17,Shepherd’s Pie,lunch,135,0,38,5,0,0
+2026-10-24,18,Macaroni Cheese,lunch,3.75,1,40,5,0,0
+2026-10-24,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,42,5,0,0
+2026-10-24,20,Chicken Caesar Wrap,lunch,3.75,0,46,5,0,0
+2026-10-24,21,Cheese and Tomato Toastie,snack,1.75,1,33,5,0,0
+2026-10-24,22,Tuna Mayo Sandwich,snack,2,0,30,5,0,0
+2026-10-24,23,Sausage Roll,snack,1.5,0,36,5,0,0
+2026-10-24,24,Chips,snack,1.25,1,34,5,0,0
+2026-10-24,25,Baked Beans on Toast,snack,1.5,1,37,5,0,0
+2026-10-24,26,English Breakfast Tea,beverage,0.5,1,50,5,0,0
+2026-10-24,27,Hot Chocolate,beverage,1.25,1,59,5,0,0
+2026-10-24,28,Apple Crumble,dessert,1.75,1,17,5,0,0
+2026-10-24,29,Sticky Toffee Pudding,dessert,2,1,16,5,0,0
+2026-10-24,30,Scone with Jam and Cream,dessert,1.5,1,15,5,0,0
+2026-10-24,31,Shepherd's Pie,lunch,4.25,0,46,5,0,0
+2026-10-25,1,Masala Dosa,breakfast,2.25,1,14,6,0,0
+2026-10-25,2,Idli Sambar,breakfast,1.75,1,13,6,0,0
+2026-10-25,3,Veg Biryani,lunch,3.5,1,18,6,0,0
+2026-10-25,4,Paneer Wrap,lunch,3.25,1,20,6,0,0
+2026-10-25,5,Chicken Rice Bowl,lunch,4.25,0,19,6,0,0
+2026-10-25,6,Dal Khichdi,lunch,2.75,1,18,6,0,0
+2026-10-25,7,Samosa,snack,0.75,1,17,6,0,0
+2026-10-25,8,Filter Coffee,beverage,0.5,1,21,6,0,0
+2026-10-25,9,Fresh Lime Soda,beverage,1,1,23,6,0,0
+2026-10-25,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-10-25,11,Full English Breakfast,breakfast,4.5,0,15,6,0,0
+2026-10-25,12,Scrambled Eggs on Toast,breakfast,2.5,1,12,6,0,0
+2026-10-25,13,Porridge with Berries,breakfast,2,1,15,6,0,0
+2026-10-25,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-10-25,15,Fish and Chips,lunch,4.75,0,18,6,0,0
+2026-10-25,16,Chicken Tikka Masala with Rice,lunch,4.5,0,21,6,0,0
+2026-10-25,17,Shepherd’s Pie,lunch,135,0,21,6,0,0
+2026-10-25,18,Macaroni Cheese,lunch,3.75,1,18,6,0,0
+2026-10-25,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,21,6,0,0
+2026-10-25,20,Chicken Caesar Wrap,lunch,3.75,0,23,6,0,0
+2026-10-25,21,Cheese and Tomato Toastie,snack,1.75,1,14,6,0,0
+2026-10-25,22,Tuna Mayo Sandwich,snack,2,0,15,6,0,0
+2026-10-25,23,Sausage Roll,snack,1.5,0,15,6,0,0
+2026-10-25,24,Chips,snack,1.25,1,14,6,0,0
+2026-10-25,25,Baked Beans on Toast,snack,1.5,1,14,6,0,0
+2026-10-25,26,English Breakfast Tea,beverage,0.5,1,25,6,0,0
+2026-10-25,27,Hot Chocolate,beverage,1.25,1,27,6,0,0
+2026-10-25,28,Apple Crumble,dessert,1.75,1,7,6,0,0
+2026-10-25,29,Sticky Toffee Pudding,dessert,2,1,6,6,0,0
+2026-10-25,30,Scone with Jam and Cream,dessert,1.5,1,8,6,0,0
+2026-10-25,31,Shepherd's Pie,lunch,4.25,0,23,6,0,0
+2026-10-26,1,Masala Dosa,breakfast,2.25,1,54,0,0,0
+2026-10-26,2,Idli Sambar,breakfast,1.75,1,60,0,0,0
+2026-10-26,3,Veg Biryani,lunch,3.5,1,90,0,0,0
+2026-10-26,4,Paneer Wrap,lunch,3.25,1,78,0,0,0
+2026-10-26,5,Chicken Rice Bowl,lunch,4.25,0,85,0,0,0
+2026-10-26,6,Dal Khichdi,lunch,2.75,1,89,0,0,0
+2026-10-26,7,Samosa,snack,0.75,1,56,0,0,0
+2026-10-26,8,Filter Coffee,beverage,0.5,1,92,0,0,0
+2026-10-26,9,Fresh Lime Soda,beverage,1,1,93,0,0,0
+2026-10-26,10,Chocolate Brownie,dessert,1.25,1,33,0,0,0
+2026-10-26,11,Full English Breakfast,breakfast,4.5,0,51,0,0,0
+2026-10-26,12,Scrambled Eggs on Toast,breakfast,2.5,1,61,0,0,0
+2026-10-26,13,Porridge with Berries,breakfast,2,1,52,0,0,0
+2026-10-26,14,Sausage and Egg Muffin,breakfast,2.75,0,48,0,0,0
+2026-10-26,15,Fish and Chips,lunch,4.75,0,76,0,0,0
+2026-10-26,16,Chicken Tikka Masala with Rice,lunch,4.5,0,78,0,0,0
+2026-10-26,17,Shepherd’s Pie,lunch,135,0,78,0,0,0
+2026-10-26,18,Macaroni Cheese,lunch,3.75,1,78,0,0,0
+2026-10-26,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,75,0,0,0
+2026-10-26,20,Chicken Caesar Wrap,lunch,3.75,0,90,0,0,0
+2026-10-26,21,Cheese and Tomato Toastie,snack,1.75,1,52,0,0,0
+2026-10-26,22,Tuna Mayo Sandwich,snack,2,0,55,0,0,0
+2026-10-26,23,Sausage Roll,snack,1.5,0,65,0,0,0
+2026-10-26,24,Chips,snack,1.25,1,55,0,0,0
+2026-10-26,25,Baked Beans on Toast,snack,1.5,1,55,0,0,0
+2026-10-26,26,English Breakfast Tea,beverage,0.5,1,92,0,0,0
+2026-10-26,27,Hot Chocolate,beverage,1.25,1,99,0,0,0
+2026-10-26,28,Apple Crumble,dessert,1.75,1,33,0,0,0
+2026-10-26,29,Sticky Toffee Pudding,dessert,2,1,32,0,0,0
+2026-10-26,30,Scone with Jam and Cream,dessert,1.5,1,27,0,0,0
+2026-10-26,31,Shepherd's Pie,lunch,4.25,0,70,0,0,0
+2026-10-27,1,Masala Dosa,breakfast,2.25,1,53,1,0,0
+2026-10-27,2,Idli Sambar,breakfast,1.75,1,62,1,0,0
+2026-10-27,3,Veg Biryani,lunch,3.5,1,74,1,0,0
+2026-10-27,4,Paneer Wrap,lunch,3.25,1,86,1,0,0
+2026-10-27,5,Chicken Rice Bowl,lunch,4.25,0,85,1,0,0
+2026-10-27,6,Dal Khichdi,lunch,2.75,1,71,1,0,0
+2026-10-27,7,Samosa,snack,0.75,1,58,1,0,0
+2026-10-27,8,Filter Coffee,beverage,0.5,1,106,1,0,0
+2026-10-27,9,Fresh Lime Soda,beverage,1,1,94,1,0,0
+2026-10-27,10,Chocolate Brownie,dessert,1.25,1,27,1,0,0
+2026-10-27,11,Full English Breakfast,breakfast,4.5,0,63,1,0,0
+2026-10-27,12,Scrambled Eggs on Toast,breakfast,2.5,1,51,1,0,0
+2026-10-27,13,Porridge with Berries,breakfast,2,1,61,1,0,0
+2026-10-27,14,Sausage and Egg Muffin,breakfast,2.75,0,62,1,0,0
+2026-10-27,15,Fish and Chips,lunch,4.75,0,73,1,0,0
+2026-10-27,16,Chicken Tikka Masala with Rice,lunch,4.5,0,79,1,0,0
+2026-10-27,17,Shepherd’s Pie,lunch,135,0,75,1,0,0
+2026-10-27,18,Macaroni Cheese,lunch,3.75,1,81,1,0,0
+2026-10-27,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,88,1,0,0
+2026-10-27,20,Chicken Caesar Wrap,lunch,3.75,0,89,1,0,0
+2026-10-27,21,Cheese and Tomato Toastie,snack,1.75,1,66,1,0,0
+2026-10-27,22,Tuna Mayo Sandwich,snack,2,0,53,1,0,0
+2026-10-27,23,Sausage Roll,snack,1.5,0,58,1,0,0
+2026-10-27,24,Chips,snack,1.25,1,68,1,0,0
+2026-10-27,25,Baked Beans on Toast,snack,1.5,1,65,1,0,0
+2026-10-27,26,English Breakfast Tea,beverage,0.5,1,104,1,0,0
+2026-10-27,27,Hot Chocolate,beverage,1.25,1,88,1,0,0
+2026-10-27,28,Apple Crumble,dessert,1.75,1,28,1,0,0
+2026-10-27,29,Sticky Toffee Pudding,dessert,2,1,31,1,0,0
+2026-10-27,30,Scone with Jam and Cream,dessert,1.5,1,32,1,0,0
+2026-10-27,31,Shepherd's Pie,lunch,4.25,0,77,1,0,0
+2026-10-28,1,Masala Dosa,breakfast,2.25,1,57,2,0,0
+2026-10-28,2,Idli Sambar,breakfast,1.75,1,58,2,0,0
+2026-10-28,3,Veg Biryani,lunch,3.5,1,83,2,0,0
+2026-10-28,4,Paneer Wrap,lunch,3.25,1,82,2,0,0
+2026-10-28,5,Chicken Rice Bowl,lunch,4.25,0,94,2,0,0
+2026-10-28,6,Dal Khichdi,lunch,2.75,1,88,2,0,0
+2026-10-28,7,Samosa,snack,0.75,1,62,2,0,0
+2026-10-28,8,Filter Coffee,beverage,0.5,1,98,2,0,0
+2026-10-28,9,Fresh Lime Soda,beverage,1,1,107,2,0,0
+2026-10-28,10,Chocolate Brownie,dessert,1.25,1,29,2,0,0
+2026-10-28,11,Full English Breakfast,breakfast,4.5,0,52,2,0,0
+2026-10-28,12,Scrambled Eggs on Toast,breakfast,2.5,1,64,2,0,0
+2026-10-28,13,Porridge with Berries,breakfast,2,1,59,2,0,0
+2026-10-28,14,Sausage and Egg Muffin,breakfast,2.75,0,65,2,0,0
+2026-10-28,15,Fish and Chips,lunch,4.75,0,94,2,0,0
+2026-10-28,16,Chicken Tikka Masala with Rice,lunch,4.5,0,82,2,0,0
+2026-10-28,17,Shepherd’s Pie,lunch,135,0,79,2,0,0
+2026-10-28,18,Macaroni Cheese,lunch,3.75,1,92,2,0,0
+2026-10-28,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,84,2,0,0
+2026-10-28,20,Chicken Caesar Wrap,lunch,3.75,0,86,2,0,0
+2026-10-28,21,Cheese and Tomato Toastie,snack,1.75,1,67,2,0,0
+2026-10-28,22,Tuna Mayo Sandwich,snack,2,0,71,2,0,0
+2026-10-28,23,Sausage Roll,snack,1.5,0,63,2,0,0
+2026-10-28,24,Chips,snack,1.25,1,62,2,0,0
+2026-10-28,25,Baked Beans on Toast,snack,1.5,1,69,2,0,0
+2026-10-28,26,English Breakfast Tea,beverage,0.5,1,88,2,0,0
+2026-10-28,27,Hot Chocolate,beverage,1.25,1,98,2,0,0
+2026-10-28,28,Apple Crumble,dessert,1.75,1,29,2,0,0
+2026-10-28,29,Sticky Toffee Pudding,dessert,2,1,32,2,0,0
+2026-10-28,30,Scone with Jam and Cream,dessert,1.5,1,34,2,0,0
+2026-10-28,31,Shepherd's Pie,lunch,4.25,0,87,2,0,0
+2026-10-29,1,Masala Dosa,breakfast,2.25,1,56,3,0,0
+2026-10-29,2,Idli Sambar,breakfast,1.75,1,61,3,0,0
+2026-10-29,3,Veg Biryani,lunch,3.5,1,73,3,0,0
+2026-10-29,4,Paneer Wrap,lunch,3.25,1,74,3,0,0
+2026-10-29,5,Chicken Rice Bowl,lunch,4.25,0,72,3,0,0
+2026-10-29,6,Dal Khichdi,lunch,2.75,1,86,3,0,0
+2026-10-29,7,Samosa,snack,0.75,1,67,3,0,0
+2026-10-29,8,Filter Coffee,beverage,0.5,1,102,3,0,0
+2026-10-29,9,Fresh Lime Soda,beverage,1,1,101,3,0,0
+2026-10-29,10,Chocolate Brownie,dessert,1.25,1,27,3,0,0
+2026-10-29,11,Full English Breakfast,breakfast,4.5,0,55,3,0,0
+2026-10-29,12,Scrambled Eggs on Toast,breakfast,2.5,1,52,3,0,0
+2026-10-29,13,Porridge with Berries,breakfast,2,1,51,3,0,0
+2026-10-29,14,Sausage and Egg Muffin,breakfast,2.75,0,63,3,0,0
+2026-10-29,15,Fish and Chips,lunch,4.75,0,84,3,0,0
+2026-10-29,16,Chicken Tikka Masala with Rice,lunch,4.5,0,92,3,0,0
+2026-10-29,17,Shepherd’s Pie,lunch,135,0,77,3,0,0
+2026-10-29,18,Macaroni Cheese,lunch,3.75,1,77,3,0,0
+2026-10-29,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,75,3,0,0
+2026-10-29,20,Chicken Caesar Wrap,lunch,3.75,0,86,3,0,0
+2026-10-29,21,Cheese and Tomato Toastie,snack,1.75,1,63,3,0,0
+2026-10-29,22,Tuna Mayo Sandwich,snack,2,0,68,3,0,0
+2026-10-29,23,Sausage Roll,snack,1.5,0,63,3,0,0
+2026-10-29,24,Chips,snack,1.25,1,59,3,0,0
+2026-10-29,25,Baked Beans on Toast,snack,1.5,1,55,3,0,0
+2026-10-29,26,English Breakfast Tea,beverage,0.5,1,106,3,0,0
+2026-10-29,27,Hot Chocolate,beverage,1.25,1,110,3,0,0
+2026-10-29,28,Apple Crumble,dessert,1.75,1,29,3,0,0
+2026-10-29,29,Sticky Toffee Pudding,dessert,2,1,29,3,0,0
+2026-10-29,30,Scone with Jam and Cream,dessert,1.5,1,31,3,0,0
+2026-10-29,31,Shepherd's Pie,lunch,4.25,0,85,3,0,0
+2026-10-30,1,Masala Dosa,breakfast,2.25,1,48,4,0,0
+2026-10-30,2,Idli Sambar,breakfast,1.75,1,49,4,0,0
+2026-10-30,3,Veg Biryani,lunch,3.5,1,69,4,0,0
+2026-10-30,4,Paneer Wrap,lunch,3.25,1,67,4,0,0
+2026-10-30,5,Chicken Rice Bowl,lunch,4.25,0,69,4,0,0
+2026-10-30,6,Dal Khichdi,lunch,2.75,1,67,4,0,0
+2026-10-30,7,Samosa,snack,0.75,1,47,4,0,0
+2026-10-30,8,Filter Coffee,beverage,0.5,1,87,4,0,0
+2026-10-30,9,Fresh Lime Soda,beverage,1,1,74,4,0,0
+2026-10-30,10,Chocolate Brownie,dessert,1.25,1,26,4,0,0
+2026-10-30,11,Full English Breakfast,breakfast,4.5,0,48,4,0,0
+2026-10-30,12,Scrambled Eggs on Toast,breakfast,2.5,1,53,4,0,0
+2026-10-30,13,Porridge with Berries,breakfast,2,1,49,4,0,0
+2026-10-30,14,Sausage and Egg Muffin,breakfast,2.75,0,49,4,0,0
+2026-10-30,15,Fish and Chips,lunch,4.75,0,70,4,0,0
+2026-10-30,16,Chicken Tikka Masala with Rice,lunch,4.5,0,67,4,0,0
+2026-10-30,17,Shepherd’s Pie,lunch,135,0,81,4,0,0
+2026-10-30,18,Macaroni Cheese,lunch,3.75,1,81,4,0,0
+2026-10-30,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,66,4,0,0
+2026-10-30,20,Chicken Caesar Wrap,lunch,3.75,0,69,4,0,0
+2026-10-30,21,Cheese and Tomato Toastie,snack,1.75,1,57,4,0,0
+2026-10-30,22,Tuna Mayo Sandwich,snack,2,0,52,4,0,0
+2026-10-30,23,Sausage Roll,snack,1.5,0,53,4,0,0
+2026-10-30,24,Chips,snack,1.25,1,55,4,0,0
+2026-10-30,25,Baked Beans on Toast,snack,1.5,1,51,4,0,0
+2026-10-30,26,English Breakfast Tea,beverage,0.5,1,83,4,0,0
+2026-10-30,27,Hot Chocolate,beverage,1.25,1,91,4,0,0
+2026-10-30,28,Apple Crumble,dessert,1.75,1,30,4,0,0
+2026-10-30,29,Sticky Toffee Pudding,dessert,2,1,24,4,0,0
+2026-10-30,30,Scone with Jam and Cream,dessert,1.5,1,30,4,0,0
+2026-10-30,31,Shepherd's Pie,lunch,4.25,0,66,4,0,0
+2026-10-31,1,Masala Dosa,breakfast,2.25,1,29,5,0,0
+2026-10-31,2,Idli Sambar,breakfast,1.75,1,33,5,0,0
+2026-10-31,3,Veg Biryani,lunch,3.5,1,47,5,0,0
+2026-10-31,4,Paneer Wrap,lunch,3.25,1,43,5,0,0
+2026-10-31,5,Chicken Rice Bowl,lunch,4.25,0,38,5,0,0
+2026-10-31,6,Dal Khichdi,lunch,2.75,1,47,5,0,0
+2026-10-31,7,Samosa,snack,0.75,1,35,5,0,0
+2026-10-31,8,Filter Coffee,beverage,0.5,1,54,5,0,0
+2026-10-31,9,Fresh Lime Soda,beverage,1,1,59,5,0,0
+2026-10-31,10,Chocolate Brownie,dessert,1.25,1,16,5,0,0
+2026-10-31,11,Full English Breakfast,breakfast,4.5,0,27,5,0,0
+2026-10-31,12,Scrambled Eggs on Toast,breakfast,2.5,1,32,5,0,0
+2026-10-31,13,Porridge with Berries,breakfast,2,1,26,5,0,0
+2026-10-31,14,Sausage and Egg Muffin,breakfast,2.75,0,31,5,0,0
+2026-10-31,15,Fish and Chips,lunch,4.75,0,41,5,0,0
+2026-10-31,16,Chicken Tikka Masala with Rice,lunch,4.5,0,48,5,0,0
+2026-10-31,17,Shepherd’s Pie,lunch,135,0,38,5,0,0
+2026-10-31,18,Macaroni Cheese,lunch,3.75,1,44,5,0,0
+2026-10-31,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,50,5,0,0
+2026-10-31,20,Chicken Caesar Wrap,lunch,3.75,0,44,5,0,0
+2026-10-31,21,Cheese and Tomato Toastie,snack,1.75,1,32,5,0,0
+2026-10-31,22,Tuna Mayo Sandwich,snack,2,0,34,5,0,0
+2026-10-31,23,Sausage Roll,snack,1.5,0,36,5,0,0
+2026-10-31,24,Chips,snack,1.25,1,35,5,0,0
+2026-10-31,25,Baked Beans on Toast,snack,1.5,1,32,5,0,0
+2026-10-31,26,English Breakfast Tea,beverage,0.5,1,48,5,0,0
+2026-10-31,27,Hot Chocolate,beverage,1.25,1,56,5,0,0
+2026-10-31,28,Apple Crumble,dessert,1.75,1,17,5,0,0
+2026-10-31,29,Sticky Toffee Pudding,dessert,2,1,19,5,0,0
+2026-10-31,30,Scone with Jam and Cream,dessert,1.5,1,16,5,0,0
+2026-10-31,31,Shepherd's Pie,lunch,4.25,0,49,5,0,0
+2026-11-01,1,Masala Dosa,breakfast,2.25,1,13,6,0,0
+2026-11-01,2,Idli Sambar,breakfast,1.75,1,14,6,0,0
+2026-11-01,3,Veg Biryani,lunch,3.5,1,18,6,0,0
+2026-11-01,4,Paneer Wrap,lunch,3.25,1,21,6,0,0
+2026-11-01,5,Chicken Rice Bowl,lunch,4.25,0,18,6,0,0
+2026-11-01,6,Dal Khichdi,lunch,2.75,1,21,6,0,0
+2026-11-01,7,Samosa,snack,0.75,1,15,6,0,0
+2026-11-01,8,Filter Coffee,beverage,0.5,1,25,6,0,0
+2026-11-01,9,Fresh Lime Soda,beverage,1,1,22,6,0,0
+2026-11-01,10,Chocolate Brownie,dessert,1.25,1,8,6,0,0
+2026-11-01,11,Full English Breakfast,breakfast,4.5,0,13,6,0,0
+2026-11-01,12,Scrambled Eggs on Toast,breakfast,2.5,1,14,6,0,0
+2026-11-01,13,Porridge with Berries,breakfast,2,1,16,6,0,0
+2026-11-01,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-11-01,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-11-01,16,Chicken Tikka Masala with Rice,lunch,4.5,0,21,6,0,0
+2026-11-01,17,Shepherd’s Pie,lunch,135,0,22,6,0,0
+2026-11-01,18,Macaroni Cheese,lunch,3.75,1,18,6,0,0
+2026-11-01,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,21,6,0,0
+2026-11-01,20,Chicken Caesar Wrap,lunch,3.75,0,20,6,0,0
+2026-11-01,21,Cheese and Tomato Toastie,snack,1.75,1,17,6,0,0
+2026-11-01,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-11-01,23,Sausage Roll,snack,1.5,0,14,6,0,0
+2026-11-01,24,Chips,snack,1.25,1,13,6,0,0
+2026-11-01,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-11-01,26,English Breakfast Tea,beverage,0.5,1,23,6,0,0
+2026-11-01,27,Hot Chocolate,beverage,1.25,1,22,6,0,0
+2026-11-01,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-11-01,29,Sticky Toffee Pudding,dessert,2,1,8,6,0,0
+2026-11-01,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-11-01,31,Shepherd's Pie,lunch,4.25,0,22,6,0,0
+2026-11-02,1,Masala Dosa,breakfast,2.25,1,62,0,0,0
+2026-11-02,2,Idli Sambar,breakfast,1.75,1,62,0,0,0
+2026-11-02,3,Veg Biryani,lunch,3.5,1,86,0,0,0
+2026-11-02,4,Paneer Wrap,lunch,3.25,1,72,0,0,0
+2026-11-02,5,Chicken Rice Bowl,lunch,4.25,0,86,0,0,0
+2026-11-02,6,Dal Khichdi,lunch,2.75,1,73,0,0,0
+2026-11-02,7,Samosa,snack,0.75,1,68,0,0,0
+2026-11-02,8,Filter Coffee,beverage,0.5,1,83,0,0,0
+2026-11-02,9,Fresh Lime Soda,beverage,1,1,82,0,0,0
+2026-11-02,10,Chocolate Brownie,dessert,1.25,1,29,0,0,0
+2026-11-02,11,Full English Breakfast,breakfast,4.5,0,49,0,0,0
+2026-11-02,12,Scrambled Eggs on Toast,breakfast,2.5,1,56,0,0,0
+2026-11-02,13,Porridge with Berries,breakfast,2,1,53,0,0,0
+2026-11-02,14,Sausage and Egg Muffin,breakfast,2.75,0,48,0,0,0
+2026-11-02,15,Fish and Chips,lunch,4.75,0,71,0,0,0
+2026-11-02,16,Chicken Tikka Masala with Rice,lunch,4.5,0,78,0,0,0
+2026-11-02,17,Shepherd’s Pie,lunch,135,0,70,0,0,0
+2026-11-02,18,Macaroni Cheese,lunch,3.75,1,72,0,0,0
+2026-11-02,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,90,0,0,0
+2026-11-02,20,Chicken Caesar Wrap,lunch,3.75,0,81,0,0,0
+2026-11-02,21,Cheese and Tomato Toastie,snack,1.75,1,55,0,0,0
+2026-11-02,22,Tuna Mayo Sandwich,snack,2,0,52,0,0,0
+2026-11-02,23,Sausage Roll,snack,1.5,0,56,0,0,0
+2026-11-02,24,Chips,snack,1.25,1,57,0,0,0
+2026-11-02,25,Baked Beans on Toast,snack,1.5,1,67,0,0,0
+2026-11-02,26,English Breakfast Tea,beverage,0.5,1,87,0,0,0
+2026-11-02,27,Hot Chocolate,beverage,1.25,1,106,0,0,0
+2026-11-02,28,Apple Crumble,dessert,1.75,1,30,0,0,0
+2026-11-02,29,Sticky Toffee Pudding,dessert,2,1,33,0,0,0
+2026-11-02,30,Scone with Jam and Cream,dessert,1.5,1,30,0,0,0
+2026-11-02,31,Shepherd's Pie,lunch,4.25,0,76,0,0,0
+2026-11-03,1,Masala Dosa,breakfast,2.25,1,49,1,0,0
+2026-11-03,2,Idli Sambar,breakfast,1.75,1,63,1,0,0
+2026-11-03,3,Veg Biryani,lunch,3.5,1,91,1,0,0
+2026-11-03,4,Paneer Wrap,lunch,3.25,1,76,1,0,0
+2026-11-03,5,Chicken Rice Bowl,lunch,4.25,0,90,1,0,0
+2026-11-03,6,Dal Khichdi,lunch,2.75,1,78,1,0,0
+2026-11-03,7,Samosa,snack,0.75,1,67,1,0,0
+2026-11-03,8,Filter Coffee,beverage,0.5,1,87,1,0,0
+2026-11-03,9,Fresh Lime Soda,beverage,1,1,109,1,0,0
+2026-11-03,10,Chocolate Brownie,dessert,1.25,1,30,1,0,0
+2026-11-03,11,Full English Breakfast,breakfast,4.5,0,63,1,0,0
+2026-11-03,12,Scrambled Eggs on Toast,breakfast,2.5,1,63,1,0,0
+2026-11-03,13,Porridge with Berries,breakfast,2,1,58,1,0,0
+2026-11-03,14,Sausage and Egg Muffin,breakfast,2.75,0,54,1,0,0
+2026-11-03,15,Fish and Chips,lunch,4.75,0,77,1,0,0
+2026-11-03,16,Chicken Tikka Masala with Rice,lunch,4.5,0,74,1,0,0
+2026-11-03,17,Shepherd’s Pie,lunch,135,0,75,1,0,0
+2026-11-03,18,Macaroni Cheese,lunch,3.75,1,84,1,0,0
+2026-11-03,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,1,0,0
+2026-11-03,20,Chicken Caesar Wrap,lunch,3.75,0,83,1,0,0
+2026-11-03,21,Cheese and Tomato Toastie,snack,1.75,1,69,1,0,0
+2026-11-03,22,Tuna Mayo Sandwich,snack,2,0,65,1,0,0
+2026-11-03,23,Sausage Roll,snack,1.5,0,69,1,0,0
+2026-11-03,24,Chips,snack,1.25,1,66,1,0,0
+2026-11-03,25,Baked Beans on Toast,snack,1.5,1,57,1,0,0
+2026-11-03,26,English Breakfast Tea,beverage,0.5,1,84,1,0,0
+2026-11-03,27,Hot Chocolate,beverage,1.25,1,102,1,0,0
+2026-11-03,28,Apple Crumble,dessert,1.75,1,28,1,0,0
+2026-11-03,29,Sticky Toffee Pudding,dessert,2,1,32,1,0,0
+2026-11-03,30,Scone with Jam and Cream,dessert,1.5,1,27,1,0,0
+2026-11-03,31,Shepherd's Pie,lunch,4.25,0,74,1,0,0
+2026-11-04,1,Masala Dosa,breakfast,2.25,1,53,2,0,0
+2026-11-04,2,Idli Sambar,breakfast,1.75,1,57,2,0,0
+2026-11-04,3,Veg Biryani,lunch,3.5,1,72,2,0,0
+2026-11-04,4,Paneer Wrap,lunch,3.25,1,73,2,0,0
+2026-11-04,5,Chicken Rice Bowl,lunch,4.25,0,83,2,0,0
+2026-11-04,6,Dal Khichdi,lunch,2.75,1,86,2,0,0
+2026-11-04,7,Samosa,snack,0.75,1,72,2,0,0
+2026-11-04,8,Filter Coffee,beverage,0.5,1,100,2,0,0
+2026-11-04,9,Fresh Lime Soda,beverage,1,1,95,2,0,0
+2026-11-04,10,Chocolate Brownie,dessert,1.25,1,29,2,0,0
+2026-11-04,11,Full English Breakfast,breakfast,4.5,0,59,2,0,0
+2026-11-04,12,Scrambled Eggs on Toast,breakfast,2.5,1,58,2,0,0
+2026-11-04,13,Porridge with Berries,breakfast,2,1,57,2,0,0
+2026-11-04,14,Sausage and Egg Muffin,breakfast,2.75,0,63,2,0,0
+2026-11-04,15,Fish and Chips,lunch,4.75,0,89,2,0,0
+2026-11-04,16,Chicken Tikka Masala with Rice,lunch,4.5,0,77,2,0,0
+2026-11-04,17,Shepherd’s Pie,lunch,135,0,84,2,0,0
+2026-11-04,18,Macaroni Cheese,lunch,3.75,1,82,2,0,0
+2026-11-04,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,81,2,0,0
+2026-11-04,20,Chicken Caesar Wrap,lunch,3.75,0,78,2,0,0
+2026-11-04,21,Cheese and Tomato Toastie,snack,1.75,1,58,2,0,0
+2026-11-04,22,Tuna Mayo Sandwich,snack,2,0,65,2,0,0
+2026-11-04,23,Sausage Roll,snack,1.5,0,55,2,0,0
+2026-11-04,24,Chips,snack,1.25,1,62,2,0,0
+2026-11-04,25,Baked Beans on Toast,snack,1.5,1,63,2,0,0
+2026-11-04,26,English Breakfast Tea,beverage,0.5,1,99,2,0,0
+2026-11-04,27,Hot Chocolate,beverage,1.25,1,105,2,0,0
+2026-11-04,28,Apple Crumble,dessert,1.75,1,34,2,0,0
+2026-11-04,29,Sticky Toffee Pudding,dessert,2,1,32,2,0,0
+2026-11-04,30,Scone with Jam and Cream,dessert,1.5,1,29,2,0,0
+2026-11-04,31,Shepherd's Pie,lunch,4.25,0,88,2,0,0
+2026-11-05,1,Masala Dosa,breakfast,2.25,1,49,3,0,0
+2026-11-05,2,Idli Sambar,breakfast,1.75,1,63,3,0,0
+2026-11-05,3,Veg Biryani,lunch,3.5,1,87,3,0,0
+2026-11-05,4,Paneer Wrap,lunch,3.25,1,77,3,0,0
+2026-11-05,5,Chicken Rice Bowl,lunch,4.25,0,88,3,0,0
+2026-11-05,6,Dal Khichdi,lunch,2.75,1,87,3,0,0
+2026-11-05,7,Samosa,snack,0.75,1,64,3,0,0
+2026-11-05,8,Filter Coffee,beverage,0.5,1,97,3,0,0
+2026-11-05,9,Fresh Lime Soda,beverage,1,1,108,3,0,0
+2026-11-05,10,Chocolate Brownie,dessert,1.25,1,35,3,0,0
+2026-11-05,11,Full English Breakfast,breakfast,4.5,0,52,3,0,0
+2026-11-05,12,Scrambled Eggs on Toast,breakfast,2.5,1,64,3,0,0
+2026-11-05,13,Porridge with Berries,breakfast,2,1,56,3,0,0
+2026-11-05,14,Sausage and Egg Muffin,breakfast,2.75,0,56,3,0,0
+2026-11-05,15,Fish and Chips,lunch,4.75,0,76,3,0,0
+2026-11-05,16,Chicken Tikka Masala with Rice,lunch,4.5,0,85,3,0,0
+2026-11-05,17,Shepherd’s Pie,lunch,135,0,80,3,0,0
+2026-11-05,18,Macaroni Cheese,lunch,3.75,1,84,3,0,0
+2026-11-05,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,84,3,0,0
+2026-11-05,20,Chicken Caesar Wrap,lunch,3.75,0,92,3,0,0
+2026-11-05,21,Cheese and Tomato Toastie,snack,1.75,1,67,3,0,0
+2026-11-05,22,Tuna Mayo Sandwich,snack,2,0,69,3,0,0
+2026-11-05,23,Sausage Roll,snack,1.5,0,68,3,0,0
+2026-11-05,24,Chips,snack,1.25,1,55,3,0,0
+2026-11-05,25,Baked Beans on Toast,snack,1.5,1,64,3,0,0
+2026-11-05,26,English Breakfast Tea,beverage,0.5,1,92,3,0,0
+2026-11-05,27,Hot Chocolate,beverage,1.25,1,94,3,0,0
+2026-11-05,28,Apple Crumble,dessert,1.75,1,31,3,0,0
+2026-11-05,29,Sticky Toffee Pudding,dessert,2,1,31,3,0,0
+2026-11-05,30,Scone with Jam and Cream,dessert,1.5,1,32,3,0,0
+2026-11-05,31,Shepherd's Pie,lunch,4.25,0,80,3,0,0
+2026-11-06,1,Masala Dosa,breakfast,2.25,1,53,4,0,0
+2026-11-06,2,Idli Sambar,breakfast,1.75,1,45,4,0,0
+2026-11-06,3,Veg Biryani,lunch,3.5,1,71,4,0,0
+2026-11-06,4,Paneer Wrap,lunch,3.25,1,75,4,0,0
+2026-11-06,5,Chicken Rice Bowl,lunch,4.25,0,81,4,0,0
+2026-11-06,6,Dal Khichdi,lunch,2.75,1,72,4,0,0
+2026-11-06,7,Samosa,snack,0.75,1,54,4,0,0
+2026-11-06,8,Filter Coffee,beverage,0.5,1,75,4,0,0
+2026-11-06,9,Fresh Lime Soda,beverage,1,1,75,4,0,0
+2026-11-06,10,Chocolate Brownie,dessert,1.25,1,25,4,0,0
+2026-11-06,11,Full English Breakfast,breakfast,4.5,0,49,4,0,0
+2026-11-06,12,Scrambled Eggs on Toast,breakfast,2.5,1,44,4,0,0
+2026-11-06,13,Porridge with Berries,breakfast,2,1,56,4,0,0
+2026-11-06,14,Sausage and Egg Muffin,breakfast,2.75,0,43,4,0,0
+2026-11-06,15,Fish and Chips,lunch,4.75,0,81,4,0,0
+2026-11-06,16,Chicken Tikka Masala with Rice,lunch,4.5,0,82,4,0,0
+2026-11-06,17,Shepherd’s Pie,lunch,135,0,75,4,0,0
+2026-11-06,18,Macaroni Cheese,lunch,3.75,1,66,4,0,0
+2026-11-06,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,76,4,0,0
+2026-11-06,20,Chicken Caesar Wrap,lunch,3.75,0,69,4,0,0
+2026-11-06,21,Cheese and Tomato Toastie,snack,1.75,1,52,4,0,0
+2026-11-06,22,Tuna Mayo Sandwich,snack,2,0,59,4,0,0
+2026-11-06,23,Sausage Roll,snack,1.5,0,57,4,0,0
+2026-11-06,24,Chips,snack,1.25,1,47,4,0,0
+2026-11-06,25,Baked Beans on Toast,snack,1.5,1,61,4,0,0
+2026-11-06,26,English Breakfast Tea,beverage,0.5,1,83,4,0,0
+2026-11-06,27,Hot Chocolate,beverage,1.25,1,81,4,0,0
+2026-11-06,28,Apple Crumble,dessert,1.75,1,26,4,0,0
+2026-11-06,29,Sticky Toffee Pudding,dessert,2,1,25,4,0,0
+2026-11-06,30,Scone with Jam and Cream,dessert,1.5,1,26,4,0,0
+2026-11-06,31,Shepherd's Pie,lunch,4.25,0,75,4,0,0
+2026-11-07,1,Masala Dosa,breakfast,2.25,1,32,5,0,0
+2026-11-07,2,Idli Sambar,breakfast,1.75,1,28,5,0,0
+2026-11-07,3,Veg Biryani,lunch,3.5,1,47,5,0,0
+2026-11-07,4,Paneer Wrap,lunch,3.25,1,46,5,0,0
+2026-11-07,5,Chicken Rice Bowl,lunch,4.25,0,41,5,0,0
+2026-11-07,6,Dal Khichdi,lunch,2.75,1,44,5,0,0
+2026-11-07,7,Samosa,snack,0.75,1,36,5,0,0
+2026-11-07,8,Filter Coffee,beverage,0.5,1,45,5,0,0
+2026-11-07,9,Fresh Lime Soda,beverage,1,1,54,5,0,0
+2026-11-07,10,Chocolate Brownie,dessert,1.25,1,18,5,0,0
+2026-11-07,11,Full English Breakfast,breakfast,4.5,0,33,5,0,0
+2026-11-07,12,Scrambled Eggs on Toast,breakfast,2.5,1,34,5,0,0
+2026-11-07,13,Porridge with Berries,breakfast,2,1,33,5,0,0
+2026-11-07,14,Sausage and Egg Muffin,breakfast,2.75,0,31,5,0,0
+2026-11-07,15,Fish and Chips,lunch,4.75,0,43,5,0,0
+2026-11-07,16,Chicken Tikka Masala with Rice,lunch,4.5,0,44,5,0,0
+2026-11-07,17,Shepherd’s Pie,lunch,135,0,40,5,0,0
+2026-11-07,18,Macaroni Cheese,lunch,3.75,1,41,5,0,0
+2026-11-07,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,38,5,0,0
+2026-11-07,20,Chicken Caesar Wrap,lunch,3.75,0,47,5,0,0
+2026-11-07,21,Cheese and Tomato Toastie,snack,1.75,1,29,5,0,0
+2026-11-07,22,Tuna Mayo Sandwich,snack,2,0,30,5,0,0
+2026-11-07,23,Sausage Roll,snack,1.5,0,32,5,0,0
+2026-11-07,24,Chips,snack,1.25,1,36,5,0,0
+2026-11-07,25,Baked Beans on Toast,snack,1.5,1,29,5,0,0
+2026-11-07,26,English Breakfast Tea,beverage,0.5,1,56,5,0,0
+2026-11-07,27,Hot Chocolate,beverage,1.25,1,49,5,0,0
+2026-11-07,28,Apple Crumble,dessert,1.75,1,16,5,0,0
+2026-11-07,29,Sticky Toffee Pudding,dessert,2,1,16,5,0,0
+2026-11-07,30,Scone with Jam and Cream,dessert,1.5,1,19,5,0,0
+2026-11-07,31,Shepherd's Pie,lunch,4.25,0,44,5,0,0
+2026-11-08,1,Masala Dosa,breakfast,2.25,1,16,6,0,0
+2026-11-08,2,Idli Sambar,breakfast,1.75,1,13,6,0,0
+2026-11-08,3,Veg Biryani,lunch,3.5,1,21,6,0,0
+2026-11-08,4,Paneer Wrap,lunch,3.25,1,22,6,0,0
+2026-11-08,5,Chicken Rice Bowl,lunch,4.25,0,19,6,0,0
+2026-11-08,6,Dal Khichdi,lunch,2.75,1,22,6,0,0
+2026-11-08,7,Samosa,snack,0.75,1,16,6,0,0
+2026-11-08,8,Filter Coffee,beverage,0.5,1,27,6,0,0
+2026-11-08,9,Fresh Lime Soda,beverage,1,1,23,6,0,0
+2026-11-08,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-11-08,11,Full English Breakfast,breakfast,4.5,0,16,6,0,0
+2026-11-08,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-11-08,13,Porridge with Berries,breakfast,2,1,14,6,0,0
+2026-11-08,14,Sausage and Egg Muffin,breakfast,2.75,0,13,6,0,0
+2026-11-08,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-11-08,16,Chicken Tikka Masala with Rice,lunch,4.5,0,22,6,0,0
+2026-11-08,17,Shepherd’s Pie,lunch,135,0,21,6,0,0
+2026-11-08,18,Macaroni Cheese,lunch,3.75,1,20,6,0,0
+2026-11-08,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,19,6,0,0
+2026-11-08,20,Chicken Caesar Wrap,lunch,3.75,0,19,6,0,0
+2026-11-08,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-11-08,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-11-08,23,Sausage Roll,snack,1.5,0,14,6,0,0
+2026-11-08,24,Chips,snack,1.25,1,15,6,0,0
+2026-11-08,25,Baked Beans on Toast,snack,1.5,1,16,6,0,0
+2026-11-08,26,English Breakfast Tea,beverage,0.5,1,21,6,0,0
+2026-11-08,27,Hot Chocolate,beverage,1.25,1,22,6,0,0
+2026-11-08,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-11-08,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-11-08,30,Scone with Jam and Cream,dessert,1.5,1,8,6,0,0
+2026-11-08,31,Shepherd's Pie,lunch,4.25,0,19,6,0,0
+2026-11-09,1,Masala Dosa,breakfast,2.25,1,55,0,0,0
+2026-11-09,2,Idli Sambar,breakfast,1.75,1,58,0,0,0
+2026-11-09,3,Veg Biryani,lunch,3.5,1,89,0,0,0
+2026-11-09,4,Paneer Wrap,lunch,3.25,1,86,0,0,0
+2026-11-09,5,Chicken Rice Bowl,lunch,4.25,0,81,0,0,0
+2026-11-09,6,Dal Khichdi,lunch,2.75,1,88,0,0,0
+2026-11-09,7,Samosa,snack,0.75,1,66,0,0,0
+2026-11-09,8,Filter Coffee,beverage,0.5,1,98,0,0,0
+2026-11-09,9,Fresh Lime Soda,beverage,1,1,89,0,0,0
+2026-11-09,10,Chocolate Brownie,dessert,1.25,1,26,0,0,0
+2026-11-09,11,Full English Breakfast,breakfast,4.5,0,54,0,0,0
+2026-11-09,12,Scrambled Eggs on Toast,breakfast,2.5,1,57,0,0,0
+2026-11-09,13,Porridge with Berries,breakfast,2,1,49,0,0,0
+2026-11-09,14,Sausage and Egg Muffin,breakfast,2.75,0,54,0,0,0
+2026-11-09,15,Fish and Chips,lunch,4.75,0,79,0,0,0
+2026-11-09,16,Chicken Tikka Masala with Rice,lunch,4.5,0,86,0,0,0
+2026-11-09,17,Shepherd’s Pie,lunch,135,0,82,0,0,0
+2026-11-09,18,Macaroni Cheese,lunch,3.75,1,72,0,0,0
+2026-11-09,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,71,0,0,0
+2026-11-09,20,Chicken Caesar Wrap,lunch,3.75,0,75,0,0,0
+2026-11-09,21,Cheese and Tomato Toastie,snack,1.75,1,61,0,0,0
+2026-11-09,22,Tuna Mayo Sandwich,snack,2,0,54,0,0,0
+2026-11-09,23,Sausage Roll,snack,1.5,0,54,0,0,0
+2026-11-09,24,Chips,snack,1.25,1,57,0,0,0
+2026-11-09,25,Baked Beans on Toast,snack,1.5,1,56,0,0,0
+2026-11-09,26,English Breakfast Tea,beverage,0.5,1,98,0,0,0
+2026-11-09,27,Hot Chocolate,beverage,1.25,1,88,0,0,0
+2026-11-09,28,Apple Crumble,dessert,1.75,1,28,0,0,0
+2026-11-09,29,Sticky Toffee Pudding,dessert,2,1,32,0,0,0
+2026-11-09,30,Scone with Jam and Cream,dessert,1.5,1,31,0,0,0
+2026-11-09,31,Shepherd's Pie,lunch,4.25,0,69,0,0,0
+2026-11-10,1,Masala Dosa,breakfast,2.25,1,57,1,0,0
+2026-11-10,2,Idli Sambar,breakfast,1.75,1,48,1,0,0
+2026-11-10,3,Veg Biryani,lunch,3.5,1,78,1,0,0
+2026-11-10,4,Paneer Wrap,lunch,3.25,1,93,1,0,0
+2026-11-10,5,Chicken Rice Bowl,lunch,4.25,0,76,1,0,0
+2026-11-10,6,Dal Khichdi,lunch,2.75,1,86,1,0,0
+2026-11-10,7,Samosa,snack,0.75,1,65,1,0,0
+2026-11-10,8,Filter Coffee,beverage,0.5,1,92,1,0,0
+2026-11-10,9,Fresh Lime Soda,beverage,1,1,100,1,0,0
+2026-11-10,10,Chocolate Brownie,dessert,1.25,1,34,1,0,0
+2026-11-10,11,Full English Breakfast,breakfast,4.5,0,60,1,0,0
+2026-11-10,12,Scrambled Eggs on Toast,breakfast,2.5,1,51,1,0,0
+2026-11-10,13,Porridge with Berries,breakfast,2,1,58,1,0,0
+2026-11-10,14,Sausage and Egg Muffin,breakfast,2.75,0,54,1,0,0
+2026-11-10,15,Fish and Chips,lunch,4.75,0,81,1,0,0
+2026-11-10,16,Chicken Tikka Masala with Rice,lunch,4.5,0,75,1,0,0
+2026-11-10,17,Shepherd’s Pie,lunch,135,0,89,1,0,0
+2026-11-10,18,Macaroni Cheese,lunch,3.75,1,89,1,0,0
+2026-11-10,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,81,1,0,0
+2026-11-10,20,Chicken Caesar Wrap,lunch,3.75,0,78,1,0,0
+2026-11-10,21,Cheese and Tomato Toastie,snack,1.75,1,57,1,0,0
+2026-11-10,22,Tuna Mayo Sandwich,snack,2,0,61,1,0,0
+2026-11-10,23,Sausage Roll,snack,1.5,0,58,1,0,0
+2026-11-10,24,Chips,snack,1.25,1,60,1,0,0
+2026-11-10,25,Baked Beans on Toast,snack,1.5,1,63,1,0,0
+2026-11-10,26,English Breakfast Tea,beverage,0.5,1,106,1,0,0
+2026-11-10,27,Hot Chocolate,beverage,1.25,1,107,1,0,0
+2026-11-10,28,Apple Crumble,dessert,1.75,1,27,1,0,0
+2026-11-10,29,Sticky Toffee Pudding,dessert,2,1,33,1,0,0
+2026-11-10,30,Scone with Jam and Cream,dessert,1.5,1,30,1,0,0
+2026-11-10,31,Shepherd's Pie,lunch,4.25,0,73,1,0,0
+2026-11-11,1,Masala Dosa,breakfast,2.25,1,61,2,0,0
+2026-11-11,2,Idli Sambar,breakfast,1.75,1,55,2,0,0
+2026-11-11,3,Veg Biryani,lunch,3.5,1,96,2,0,0
+2026-11-11,4,Paneer Wrap,lunch,3.25,1,88,2,0,0
+2026-11-11,5,Chicken Rice Bowl,lunch,4.25,0,78,2,0,0
+2026-11-11,6,Dal Khichdi,lunch,2.75,1,91,2,0,0
+2026-11-11,7,Samosa,snack,0.75,1,68,2,0,0
+2026-11-11,8,Filter Coffee,beverage,0.5,1,110,2,0,0
+2026-11-11,9,Fresh Lime Soda,beverage,1,1,109,2,0,0
+2026-11-11,10,Chocolate Brownie,dessert,1.25,1,34,2,0,0
+2026-11-11,11,Full English Breakfast,breakfast,4.5,0,52,2,0,0
+2026-11-11,12,Scrambled Eggs on Toast,breakfast,2.5,1,57,2,0,0
+2026-11-11,13,Porridge with Berries,breakfast,2,1,64,2,0,0
+2026-11-11,14,Sausage and Egg Muffin,breakfast,2.75,0,56,2,0,0
+2026-11-11,15,Fish and Chips,lunch,4.75,0,79,2,0,0
+2026-11-11,16,Chicken Tikka Masala with Rice,lunch,4.5,0,85,2,0,0
+2026-11-11,17,Shepherd’s Pie,lunch,135,0,86,2,0,0
+2026-11-11,18,Macaroni Cheese,lunch,3.75,1,94,2,0,0
+2026-11-11,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,94,2,0,0
+2026-11-11,20,Chicken Caesar Wrap,lunch,3.75,0,95,2,0,0
+2026-11-11,21,Cheese and Tomato Toastie,snack,1.75,1,55,2,0,0
+2026-11-11,22,Tuna Mayo Sandwich,snack,2,0,67,2,0,0
+2026-11-11,23,Sausage Roll,snack,1.5,0,63,2,0,0
+2026-11-11,24,Chips,snack,1.25,1,65,2,0,0
+2026-11-11,25,Baked Beans on Toast,snack,1.5,1,69,2,0,0
+2026-11-11,26,English Breakfast Tea,beverage,0.5,1,94,2,0,0
+2026-11-11,27,Hot Chocolate,beverage,1.25,1,86,2,0,0
+2026-11-11,28,Apple Crumble,dessert,1.75,1,29,2,0,0
+2026-11-11,29,Sticky Toffee Pudding,dessert,2,1,36,2,0,0
+2026-11-11,30,Scone with Jam and Cream,dessert,1.5,1,35,2,0,0
+2026-11-11,31,Shepherd's Pie,lunch,4.25,0,83,2,0,0
+2026-11-12,1,Masala Dosa,breakfast,2.25,1,55,3,0,0
+2026-11-12,2,Idli Sambar,breakfast,1.75,1,61,3,0,0
+2026-11-12,3,Veg Biryani,lunch,3.5,1,89,3,0,0
+2026-11-12,4,Paneer Wrap,lunch,3.25,1,90,3,0,0
+2026-11-12,5,Chicken Rice Bowl,lunch,4.25,0,76,3,0,0
+2026-11-12,6,Dal Khichdi,lunch,2.75,1,94,3,0,0
+2026-11-12,7,Samosa,snack,0.75,1,63,3,0,0
+2026-11-12,8,Filter Coffee,beverage,0.5,1,109,3,0,0
+2026-11-12,9,Fresh Lime Soda,beverage,1,1,98,3,0,0
+2026-11-12,10,Chocolate Brownie,dessert,1.25,1,33,3,0,0
+2026-11-12,11,Full English Breakfast,breakfast,4.5,0,56,3,0,0
+2026-11-12,12,Scrambled Eggs on Toast,breakfast,2.5,1,51,3,0,0
+2026-11-12,13,Porridge with Berries,breakfast,2,1,60,3,0,0
+2026-11-12,14,Sausage and Egg Muffin,breakfast,2.75,0,54,3,0,0
+2026-11-12,15,Fish and Chips,lunch,4.75,0,91,3,0,0
+2026-11-12,16,Chicken Tikka Masala with Rice,lunch,4.5,0,83,3,0,0
+2026-11-12,17,Shepherd’s Pie,lunch,135,0,78,3,0,0
+2026-11-12,18,Macaroni Cheese,lunch,3.75,1,72,3,0,0
+2026-11-12,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,77,3,0,0
+2026-11-12,20,Chicken Caesar Wrap,lunch,3.75,0,79,3,0,0
+2026-11-12,21,Cheese and Tomato Toastie,snack,1.75,1,58,3,0,0
+2026-11-12,22,Tuna Mayo Sandwich,snack,2,0,66,3,0,0
+2026-11-12,23,Sausage Roll,snack,1.5,0,68,3,0,0
+2026-11-12,24,Chips,snack,1.25,1,64,3,0,0
+2026-11-12,25,Baked Beans on Toast,snack,1.5,1,61,3,0,0
+2026-11-12,26,English Breakfast Tea,beverage,0.5,1,103,3,0,0
+2026-11-12,27,Hot Chocolate,beverage,1.25,1,85,3,0,0
+2026-11-12,28,Apple Crumble,dessert,1.75,1,31,3,0,0
+2026-11-12,29,Sticky Toffee Pudding,dessert,2,1,31,3,0,0
+2026-11-12,30,Scone with Jam and Cream,dessert,1.5,1,32,3,0,0
+2026-11-12,31,Shepherd's Pie,lunch,4.25,0,88,3,0,0
+2026-11-13,1,Masala Dosa,breakfast,2.25,1,51,4,0,0
+2026-11-13,2,Idli Sambar,breakfast,1.75,1,47,4,0,0
+2026-11-13,3,Veg Biryani,lunch,3.5,1,72,4,0,0
+2026-11-13,4,Paneer Wrap,lunch,3.25,1,78,4,0,0
+2026-11-13,5,Chicken Rice Bowl,lunch,4.25,0,68,4,0,0
+2026-11-13,6,Dal Khichdi,lunch,2.75,1,81,4,0,0
+2026-11-13,7,Samosa,snack,0.75,1,58,4,0,0
+2026-11-13,8,Filter Coffee,beverage,0.5,1,92,4,0,0
+2026-11-13,9,Fresh Lime Soda,beverage,1,1,86,4,0,0
+2026-11-13,10,Chocolate Brownie,dessert,1.25,1,29,4,0,0
+2026-11-13,11,Full English Breakfast,breakfast,4.5,0,46,4,0,0
+2026-11-13,12,Scrambled Eggs on Toast,breakfast,2.5,1,55,4,0,0
+2026-11-13,13,Porridge with Berries,breakfast,2,1,47,4,0,0
+2026-11-13,14,Sausage and Egg Muffin,breakfast,2.75,0,49,4,0,0
+2026-11-13,15,Fish and Chips,lunch,4.75,0,64,4,0,0
+2026-11-13,16,Chicken Tikka Masala with Rice,lunch,4.5,0,72,4,0,0
+2026-11-13,17,Shepherd’s Pie,lunch,135,0,62,4,0,0
+2026-11-13,18,Macaroni Cheese,lunch,3.75,1,73,4,0,0
+2026-11-13,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,66,4,0,0
+2026-11-13,20,Chicken Caesar Wrap,lunch,3.75,0,81,4,0,0
+2026-11-13,21,Cheese and Tomato Toastie,snack,1.75,1,53,4,0,0
+2026-11-13,22,Tuna Mayo Sandwich,snack,2,0,50,4,0,0
+2026-11-13,23,Sausage Roll,snack,1.5,0,56,4,0,0
+2026-11-13,24,Chips,snack,1.25,1,49,4,0,0
+2026-11-13,25,Baked Beans on Toast,snack,1.5,1,54,4,0,0
+2026-11-13,26,English Breakfast Tea,beverage,0.5,1,84,4,0,0
+2026-11-13,27,Hot Chocolate,beverage,1.25,1,96,4,0,0
+2026-11-13,28,Apple Crumble,dessert,1.75,1,29,4,0,0
+2026-11-13,29,Sticky Toffee Pudding,dessert,2,1,30,4,0,0
+2026-11-13,30,Scone with Jam and Cream,dessert,1.5,1,31,4,0,0
+2026-11-13,31,Shepherd's Pie,lunch,4.25,0,71,4,0,0
+2026-11-14,1,Masala Dosa,breakfast,2.25,1,31,5,0,0
+2026-11-14,2,Idli Sambar,breakfast,1.75,1,30,5,0,0
+2026-11-14,3,Veg Biryani,lunch,3.5,1,38,5,0,0
+2026-11-14,4,Paneer Wrap,lunch,3.25,1,45,5,0,0
+2026-11-14,5,Chicken Rice Bowl,lunch,4.25,0,46,5,0,0
+2026-11-14,6,Dal Khichdi,lunch,2.75,1,45,5,0,0
+2026-11-14,7,Samosa,snack,0.75,1,32,5,0,0
+2026-11-14,8,Filter Coffee,beverage,0.5,1,53,5,0,0
+2026-11-14,9,Fresh Lime Soda,beverage,1,1,46,5,0,0
+2026-11-14,10,Chocolate Brownie,dessert,1.25,1,17,5,0,0
+2026-11-14,11,Full English Breakfast,breakfast,4.5,0,31,5,0,0
+2026-11-14,12,Scrambled Eggs on Toast,breakfast,2.5,1,32,5,0,0
+2026-11-14,13,Porridge with Berries,breakfast,2,1,32,5,0,0
+2026-11-14,14,Sausage and Egg Muffin,breakfast,2.75,0,33,5,0,0
+2026-11-14,15,Fish and Chips,lunch,4.75,0,49,5,0,0
+2026-11-14,16,Chicken Tikka Masala with Rice,lunch,4.5,0,49,5,0,0
+2026-11-14,17,Shepherd’s Pie,lunch,135,0,49,5,0,0
+2026-11-14,18,Macaroni Cheese,lunch,3.75,1,49,5,0,0
+2026-11-14,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,40,5,0,0
+2026-11-14,20,Chicken Caesar Wrap,lunch,3.75,0,47,5,0,0
+2026-11-14,21,Cheese and Tomato Toastie,snack,1.75,1,35,5,0,0
+2026-11-14,22,Tuna Mayo Sandwich,snack,2,0,37,5,0,0
+2026-11-14,23,Sausage Roll,snack,1.5,0,32,5,0,0
+2026-11-14,24,Chips,snack,1.25,1,35,5,0,0
+2026-11-14,25,Baked Beans on Toast,snack,1.5,1,28,5,0,0
+2026-11-14,26,English Breakfast Tea,beverage,0.5,1,51,5,0,0
+2026-11-14,27,Hot Chocolate,beverage,1.25,1,48,5,0,0
+2026-11-14,28,Apple Crumble,dessert,1.75,1,15,5,0,0
+2026-11-14,29,Sticky Toffee Pudding,dessert,2,1,15,5,0,0
+2026-11-14,30,Scone with Jam and Cream,dessert,1.5,1,17,5,0,0
+2026-11-14,31,Shepherd's Pie,lunch,4.25,0,47,5,0,0
+2026-11-15,1,Masala Dosa,breakfast,2.25,1,12,6,0,0
+2026-11-15,2,Idli Sambar,breakfast,1.75,1,12,6,0,0
+2026-11-15,3,Veg Biryani,lunch,3.5,1,18,6,0,0
+2026-11-15,4,Paneer Wrap,lunch,3.25,1,23,6,0,0
+2026-11-15,5,Chicken Rice Bowl,lunch,4.25,0,22,6,0,0
+2026-11-15,6,Dal Khichdi,lunch,2.75,1,21,6,0,0
+2026-11-15,7,Samosa,snack,0.75,1,17,6,0,0
+2026-11-15,8,Filter Coffee,beverage,0.5,1,22,6,0,0
+2026-11-15,9,Fresh Lime Soda,beverage,1,1,25,6,0,0
+2026-11-15,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-11-15,11,Full English Breakfast,breakfast,4.5,0,12,6,0,0
+2026-11-15,12,Scrambled Eggs on Toast,breakfast,2.5,1,12,6,0,0
+2026-11-15,13,Porridge with Berries,breakfast,2,1,14,6,0,0
+2026-11-15,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-11-15,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-11-15,16,Chicken Tikka Masala with Rice,lunch,4.5,0,17,6,0,0
+2026-11-15,17,Shepherd’s Pie,lunch,135,0,22,6,0,0
+2026-11-15,18,Macaroni Cheese,lunch,3.75,1,19,6,0,0
+2026-11-15,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,19,6,0,0
+2026-11-15,20,Chicken Caesar Wrap,lunch,3.75,0,22,6,0,0
+2026-11-15,21,Cheese and Tomato Toastie,snack,1.75,1,14,6,0,0
+2026-11-15,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-11-15,23,Sausage Roll,snack,1.5,0,14,6,0,0
+2026-11-15,24,Chips,snack,1.25,1,15,6,0,0
+2026-11-15,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-11-15,26,English Breakfast Tea,beverage,0.5,1,22,6,0,0
+2026-11-15,27,Hot Chocolate,beverage,1.25,1,27,6,0,0
+2026-11-15,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-11-15,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-11-15,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-11-15,31,Shepherd's Pie,lunch,4.25,0,20,6,0,0
+2026-11-16,1,Masala Dosa,breakfast,2.25,1,49,0,0,0
+2026-11-16,2,Idli Sambar,breakfast,1.75,1,56,0,0,0
+2026-11-16,3,Veg Biryani,lunch,3.5,1,71,0,0,0
+2026-11-16,4,Paneer Wrap,lunch,3.25,1,75,0,0,0
+2026-11-16,5,Chicken Rice Bowl,lunch,4.25,0,72,0,0,0
+2026-11-16,6,Dal Khichdi,lunch,2.75,1,74,0,0,0
+2026-11-16,7,Samosa,snack,0.75,1,67,0,0,0
+2026-11-16,8,Filter Coffee,beverage,0.5,1,95,0,0,0
+2026-11-16,9,Fresh Lime Soda,beverage,1,1,96,0,0,0
+2026-11-16,10,Chocolate Brownie,dessert,1.25,1,27,0,0,0
+2026-11-16,11,Full English Breakfast,breakfast,4.5,0,57,0,0,0
+2026-11-16,12,Scrambled Eggs on Toast,breakfast,2.5,1,61,0,0,0
+2026-11-16,13,Porridge with Berries,breakfast,2,1,52,0,0,0
+2026-11-16,14,Sausage and Egg Muffin,breakfast,2.75,0,49,0,0,0
+2026-11-16,15,Fish and Chips,lunch,4.75,0,79,0,0,0
+2026-11-16,16,Chicken Tikka Masala with Rice,lunch,4.5,0,88,0,0,0
+2026-11-16,17,Shepherd’s Pie,lunch,135,0,69,0,0,0
+2026-11-16,18,Macaroni Cheese,lunch,3.75,1,89,0,0,0
+2026-11-16,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,0,0,0
+2026-11-16,20,Chicken Caesar Wrap,lunch,3.75,0,79,0,0,0
+2026-11-16,21,Cheese and Tomato Toastie,snack,1.75,1,62,0,0,0
+2026-11-16,22,Tuna Mayo Sandwich,snack,2,0,64,0,0,0
+2026-11-16,23,Sausage Roll,snack,1.5,0,63,0,0,0
+2026-11-16,24,Chips,snack,1.25,1,67,0,0,0
+2026-11-16,25,Baked Beans on Toast,snack,1.5,1,62,0,0,0
+2026-11-16,26,English Breakfast Tea,beverage,0.5,1,90,0,0,0
+2026-11-16,27,Hot Chocolate,beverage,1.25,1,93,0,0,0
+2026-11-16,28,Apple Crumble,dessert,1.75,1,29,0,0,0
+2026-11-16,29,Sticky Toffee Pudding,dessert,2,1,28,0,0,0
+2026-11-16,30,Scone with Jam and Cream,dessert,1.5,1,28,0,0,0
+2026-11-16,31,Shepherd's Pie,lunch,4.25,0,89,0,0,0
+2026-11-17,1,Masala Dosa,breakfast,2.25,1,51,1,0,0
+2026-11-17,2,Idli Sambar,breakfast,1.75,1,50,1,0,0
+2026-11-17,3,Veg Biryani,lunch,3.5,1,86,1,0,0
+2026-11-17,4,Paneer Wrap,lunch,3.25,1,83,1,0,0
+2026-11-17,5,Chicken Rice Bowl,lunch,4.25,0,87,1,0,0
+2026-11-17,6,Dal Khichdi,lunch,2.75,1,84,1,0,0
+2026-11-17,7,Samosa,snack,0.75,1,57,1,0,0
+2026-11-17,8,Filter Coffee,beverage,0.5,1,94,1,0,0
+2026-11-17,9,Fresh Lime Soda,beverage,1,1,93,1,0,0
+2026-11-17,10,Chocolate Brownie,dessert,1.25,1,34,1,0,0
+2026-11-17,11,Full English Breakfast,breakfast,4.5,0,54,1,0,0
+2026-11-17,12,Scrambled Eggs on Toast,breakfast,2.5,1,63,1,0,0
+2026-11-17,13,Porridge with Berries,breakfast,2,1,62,1,0,0
+2026-11-17,14,Sausage and Egg Muffin,breakfast,2.75,0,60,1,0,0
+2026-11-17,15,Fish and Chips,lunch,4.75,0,86,1,0,0
+2026-11-17,16,Chicken Tikka Masala with Rice,lunch,4.5,0,76,1,0,0
+2026-11-17,17,Shepherd’s Pie,lunch,135,0,79,1,0,0
+2026-11-17,18,Macaroni Cheese,lunch,3.75,1,75,1,0,0
+2026-11-17,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,89,1,0,0
+2026-11-17,20,Chicken Caesar Wrap,lunch,3.75,0,86,1,0,0
+2026-11-17,21,Cheese and Tomato Toastie,snack,1.75,1,64,1,0,0
+2026-11-17,22,Tuna Mayo Sandwich,snack,2,0,53,1,0,0
+2026-11-17,23,Sausage Roll,snack,1.5,0,65,1,0,0
+2026-11-17,24,Chips,snack,1.25,1,66,1,0,0
+2026-11-17,25,Baked Beans on Toast,snack,1.5,1,62,1,0,0
+2026-11-17,26,English Breakfast Tea,beverage,0.5,1,104,1,0,0
+2026-11-17,27,Hot Chocolate,beverage,1.25,1,105,1,0,0
+2026-11-17,28,Apple Crumble,dessert,1.75,1,32,1,0,0
+2026-11-17,29,Sticky Toffee Pudding,dessert,2,1,29,1,0,0
+2026-11-17,30,Scone with Jam and Cream,dessert,1.5,1,31,1,0,0
+2026-11-17,31,Shepherd's Pie,lunch,4.25,0,85,1,0,0
+2026-11-18,1,Masala Dosa,breakfast,2.25,1,61,2,0,0
+2026-11-18,2,Idli Sambar,breakfast,1.75,1,63,2,0,0
+2026-11-18,3,Veg Biryani,lunch,3.5,1,88,2,0,0
+2026-11-18,4,Paneer Wrap,lunch,3.25,1,95,2,0,0
+2026-11-18,5,Chicken Rice Bowl,lunch,4.25,0,90,2,0,0
+2026-11-18,6,Dal Khichdi,lunch,2.75,1,72,2,0,0
+2026-11-18,7,Samosa,snack,0.75,1,56,2,0,0
+2026-11-18,8,Filter Coffee,beverage,0.5,1,87,2,0,0
+2026-11-18,9,Fresh Lime Soda,beverage,1,1,111,2,0,0
+2026-11-18,10,Chocolate Brownie,dessert,1.25,1,29,2,0,0
+2026-11-18,11,Full English Breakfast,breakfast,4.5,0,64,2,0,0
+2026-11-18,12,Scrambled Eggs on Toast,breakfast,2.5,1,51,2,0,0
+2026-11-18,13,Porridge with Berries,breakfast,2,1,63,2,0,0
+2026-11-18,14,Sausage and Egg Muffin,breakfast,2.75,0,55,2,0,0
+2026-11-18,15,Fish and Chips,lunch,4.75,0,88,2,0,0
+2026-11-18,16,Chicken Tikka Masala with Rice,lunch,4.5,0,75,2,0,0
+2026-11-18,17,Shepherd’s Pie,lunch,135,0,83,2,0,0
+2026-11-18,18,Macaroni Cheese,lunch,3.75,1,96,2,0,0
+2026-11-18,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,86,2,0,0
+2026-11-18,20,Chicken Caesar Wrap,lunch,3.75,0,84,2,0,0
+2026-11-18,21,Cheese and Tomato Toastie,snack,1.75,1,60,2,0,0
+2026-11-18,22,Tuna Mayo Sandwich,snack,2,0,61,2,0,0
+2026-11-18,23,Sausage Roll,snack,1.5,0,66,2,0,0
+2026-11-18,24,Chips,snack,1.25,1,70,2,0,0
+2026-11-18,25,Baked Beans on Toast,snack,1.5,1,56,2,0,0
+2026-11-18,26,English Breakfast Tea,beverage,0.5,1,95,2,0,0
+2026-11-18,27,Hot Chocolate,beverage,1.25,1,96,2,0,0
+2026-11-18,28,Apple Crumble,dessert,1.75,1,30,2,0,0
+2026-11-18,29,Sticky Toffee Pudding,dessert,2,1,36,2,0,0
+2026-11-18,30,Scone with Jam and Cream,dessert,1.5,1,34,2,0,0
+2026-11-18,31,Shepherd's Pie,lunch,4.25,0,80,2,0,0
+2026-11-19,1,Masala Dosa,breakfast,2.25,1,56,3,0,0
+2026-11-19,2,Idli Sambar,breakfast,1.75,1,58,3,0,0
+2026-11-19,3,Veg Biryani,lunch,3.5,1,76,3,0,0
+2026-11-19,4,Paneer Wrap,lunch,3.25,1,77,3,0,0
+2026-11-19,5,Chicken Rice Bowl,lunch,4.25,0,91,3,0,0
+2026-11-19,6,Dal Khichdi,lunch,2.75,1,75,3,0,0
+2026-11-19,7,Samosa,snack,0.75,1,68,3,0,0
+2026-11-19,8,Filter Coffee,beverage,0.5,1,97,3,0,0
+2026-11-19,9,Fresh Lime Soda,beverage,1,1,103,3,0,0
+2026-11-19,10,Chocolate Brownie,dessert,1.25,1,30,3,0,0
+2026-11-19,11,Full English Breakfast,breakfast,4.5,0,57,3,0,0
+2026-11-19,12,Scrambled Eggs on Toast,breakfast,2.5,1,49,3,0,0
+2026-11-19,13,Porridge with Berries,breakfast,2,1,63,3,0,0
+2026-11-19,14,Sausage and Egg Muffin,breakfast,2.75,0,60,3,0,0
+2026-11-19,15,Fish and Chips,lunch,4.75,0,91,3,0,0
+2026-11-19,16,Chicken Tikka Masala with Rice,lunch,4.5,0,78,3,0,0
+2026-11-19,17,Shepherd’s Pie,lunch,135,0,78,3,0,0
+2026-11-19,18,Macaroni Cheese,lunch,3.75,1,80,3,0,0
+2026-11-19,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,3,0,0
+2026-11-19,20,Chicken Caesar Wrap,lunch,3.75,0,81,3,0,0
+2026-11-19,21,Cheese and Tomato Toastie,snack,1.75,1,70,3,0,0
+2026-11-19,22,Tuna Mayo Sandwich,snack,2,0,68,3,0,0
+2026-11-19,23,Sausage Roll,snack,1.5,0,54,3,0,0
+2026-11-19,24,Chips,snack,1.25,1,61,3,0,0
+2026-11-19,25,Baked Beans on Toast,snack,1.5,1,56,3,0,0
+2026-11-19,26,English Breakfast Tea,beverage,0.5,1,97,3,0,0
+2026-11-19,27,Hot Chocolate,beverage,1.25,1,97,3,0,0
+2026-11-19,28,Apple Crumble,dessert,1.75,1,32,3,0,0
+2026-11-19,29,Sticky Toffee Pudding,dessert,2,1,34,3,0,0
+2026-11-19,30,Scone with Jam and Cream,dessert,1.5,1,31,3,0,0
+2026-11-19,31,Shepherd's Pie,lunch,4.25,0,74,3,0,0
+2026-11-20,1,Masala Dosa,breakfast,2.25,1,52,4,0,0
+2026-11-20,2,Idli Sambar,breakfast,1.75,1,52,4,0,0
+2026-11-20,3,Veg Biryani,lunch,3.5,1,70,4,0,0
+2026-11-20,4,Paneer Wrap,lunch,3.25,1,68,4,0,0
+2026-11-20,5,Chicken Rice Bowl,lunch,4.25,0,71,4,0,0
+2026-11-20,6,Dal Khichdi,lunch,2.75,1,77,4,0,0
+2026-11-20,7,Samosa,snack,0.75,1,47,4,0,0
+2026-11-20,8,Filter Coffee,beverage,0.5,1,78,4,0,0
+2026-11-20,9,Fresh Lime Soda,beverage,1,1,82,4,0,0
+2026-11-20,10,Chocolate Brownie,dessert,1.25,1,28,4,0,0
+2026-11-20,11,Full English Breakfast,breakfast,4.5,0,55,4,0,0
+2026-11-20,12,Scrambled Eggs on Toast,breakfast,2.5,1,45,4,0,0
+2026-11-20,13,Porridge with Berries,breakfast,2,1,47,4,0,0
+2026-11-20,14,Sausage and Egg Muffin,breakfast,2.75,0,44,4,0,0
+2026-11-20,15,Fish and Chips,lunch,4.75,0,79,4,0,0
+2026-11-20,16,Chicken Tikka Masala with Rice,lunch,4.5,0,78,4,0,0
+2026-11-20,17,Shepherd’s Pie,lunch,135,0,74,4,0,0
+2026-11-20,18,Macaroni Cheese,lunch,3.75,1,68,4,0,0
+2026-11-20,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,69,4,0,0
+2026-11-20,20,Chicken Caesar Wrap,lunch,3.75,0,63,4,0,0
+2026-11-20,21,Cheese and Tomato Toastie,snack,1.75,1,56,4,0,0
+2026-11-20,22,Tuna Mayo Sandwich,snack,2,0,50,4,0,0
+2026-11-20,23,Sausage Roll,snack,1.5,0,50,4,0,0
+2026-11-20,24,Chips,snack,1.25,1,51,4,0,0
+2026-11-20,25,Baked Beans on Toast,snack,1.5,1,58,4,0,0
+2026-11-20,26,English Breakfast Tea,beverage,0.5,1,80,4,0,0
+2026-11-20,27,Hot Chocolate,beverage,1.25,1,96,4,0,0
+2026-11-20,28,Apple Crumble,dessert,1.75,1,28,4,0,0
+2026-11-20,29,Sticky Toffee Pudding,dessert,2,1,24,4,0,0
+2026-11-20,30,Scone with Jam and Cream,dessert,1.5,1,25,4,0,0
+2026-11-20,31,Shepherd's Pie,lunch,4.25,0,63,4,0,0
+2026-11-21,1,Masala Dosa,breakfast,2.25,1,30,5,0,0
+2026-11-21,2,Idli Sambar,breakfast,1.75,1,28,5,0,0
+2026-11-21,3,Veg Biryani,lunch,3.5,1,49,5,0,0
+2026-11-21,4,Paneer Wrap,lunch,3.25,1,45,5,0,0
+2026-11-21,5,Chicken Rice Bowl,lunch,4.25,0,49,5,0,0
+2026-11-21,6,Dal Khichdi,lunch,2.75,1,43,5,0,0
+2026-11-21,7,Samosa,snack,0.75,1,37,5,0,0
+2026-11-21,8,Filter Coffee,beverage,0.5,1,53,5,0,0
+2026-11-21,9,Fresh Lime Soda,beverage,1,1,50,5,0,0
+2026-11-21,10,Chocolate Brownie,dessert,1.25,1,15,5,0,0
+2026-11-21,11,Full English Breakfast,breakfast,4.5,0,34,5,0,0
+2026-11-21,12,Scrambled Eggs on Toast,breakfast,2.5,1,30,5,0,0
+2026-11-21,13,Porridge with Berries,breakfast,2,1,31,5,0,0
+2026-11-21,14,Sausage and Egg Muffin,breakfast,2.75,0,27,5,0,0
+2026-11-21,15,Fish and Chips,lunch,4.75,0,48,5,0,0
+2026-11-21,16,Chicken Tikka Masala with Rice,lunch,4.5,0,42,5,0,0
+2026-11-21,17,Shepherd’s Pie,lunch,135,0,38,5,0,0
+2026-11-21,18,Macaroni Cheese,lunch,3.75,1,40,5,0,0
+2026-11-21,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,42,5,0,0
+2026-11-21,20,Chicken Caesar Wrap,lunch,3.75,0,39,5,0,0
+2026-11-21,21,Cheese and Tomato Toastie,snack,1.75,1,31,5,0,0
+2026-11-21,22,Tuna Mayo Sandwich,snack,2,0,34,5,0,0
+2026-11-21,23,Sausage Roll,snack,1.5,0,30,5,0,0
+2026-11-21,24,Chips,snack,1.25,1,37,5,0,0
+2026-11-21,25,Baked Beans on Toast,snack,1.5,1,34,5,0,0
+2026-11-21,26,English Breakfast Tea,beverage,0.5,1,54,5,0,0
+2026-11-21,27,Hot Chocolate,beverage,1.25,1,54,5,0,0
+2026-11-21,28,Apple Crumble,dessert,1.75,1,17,5,0,0
+2026-11-21,29,Sticky Toffee Pudding,dessert,2,1,17,5,0,0
+2026-11-21,30,Scone with Jam and Cream,dessert,1.5,1,15,5,0,0
+2026-11-21,31,Shepherd's Pie,lunch,4.25,0,38,5,0,0
+2026-11-22,1,Masala Dosa,breakfast,2.25,1,15,6,0,0
+2026-11-22,2,Idli Sambar,breakfast,1.75,1,12,6,0,0
+2026-11-22,3,Veg Biryani,lunch,3.5,1,22,6,0,0
+2026-11-22,4,Paneer Wrap,lunch,3.25,1,22,6,0,0
+2026-11-22,5,Chicken Rice Bowl,lunch,4.25,0,18,6,0,0
+2026-11-22,6,Dal Khichdi,lunch,2.75,1,21,6,0,0
+2026-11-22,7,Samosa,snack,0.75,1,16,6,0,0
+2026-11-22,8,Filter Coffee,beverage,0.5,1,21,6,0,0
+2026-11-22,9,Fresh Lime Soda,beverage,1,1,25,6,0,0
+2026-11-22,10,Chocolate Brownie,dessert,1.25,1,8,6,0,0
+2026-11-22,11,Full English Breakfast,breakfast,4.5,0,13,6,0,0
+2026-11-22,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-11-22,13,Porridge with Berries,breakfast,2,1,14,6,0,0
+2026-11-22,14,Sausage and Egg Muffin,breakfast,2.75,0,14,6,0,0
+2026-11-22,15,Fish and Chips,lunch,4.75,0,22,6,0,0
+2026-11-22,16,Chicken Tikka Masala with Rice,lunch,4.5,0,21,6,0,0
+2026-11-22,17,Shepherd’s Pie,lunch,135,0,22,6,0,0
+2026-11-22,18,Macaroni Cheese,lunch,3.75,1,19,6,0,0
+2026-11-22,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,22,6,0,0
+2026-11-22,20,Chicken Caesar Wrap,lunch,3.75,0,18,6,0,0
+2026-11-22,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-11-22,22,Tuna Mayo Sandwich,snack,2,0,16,6,0,0
+2026-11-22,23,Sausage Roll,snack,1.5,0,13,6,0,0
+2026-11-22,24,Chips,snack,1.25,1,14,6,0,0
+2026-11-22,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-11-22,26,English Breakfast Tea,beverage,0.5,1,25,6,0,0
+2026-11-22,27,Hot Chocolate,beverage,1.25,1,23,6,0,0
+2026-11-22,28,Apple Crumble,dessert,1.75,1,9,6,0,0
+2026-11-22,29,Sticky Toffee Pudding,dessert,2,1,8,6,0,0
+2026-11-22,30,Scone with Jam and Cream,dessert,1.5,1,8,6,0,0
+2026-11-22,31,Shepherd's Pie,lunch,4.25,0,22,6,0,0
+2026-11-23,1,Masala Dosa,breakfast,2.25,1,52,0,0,0
+2026-11-23,2,Idli Sambar,breakfast,1.75,1,55,0,0,0
+2026-11-23,3,Veg Biryani,lunch,3.5,1,78,0,0,0
+2026-11-23,4,Paneer Wrap,lunch,3.25,1,74,0,0,0
+2026-11-23,5,Chicken Rice Bowl,lunch,4.25,0,72,0,0,0
+2026-11-23,6,Dal Khichdi,lunch,2.75,1,84,0,0,0
+2026-11-23,7,Samosa,snack,0.75,1,68,0,0,0
+2026-11-23,8,Filter Coffee,beverage,0.5,1,85,0,0,0
+2026-11-23,9,Fresh Lime Soda,beverage,1,1,82,0,0,0
+2026-11-23,10,Chocolate Brownie,dessert,1.25,1,30,0,0,0
+2026-11-23,11,Full English Breakfast,breakfast,4.5,0,62,0,0,0
+2026-11-23,12,Scrambled Eggs on Toast,breakfast,2.5,1,55,0,0,0
+2026-11-23,13,Porridge with Berries,breakfast,2,1,57,0,0,0
+2026-11-23,14,Sausage and Egg Muffin,breakfast,2.75,0,49,0,0,0
+2026-11-23,15,Fish and Chips,lunch,4.75,0,81,0,0,0
+2026-11-23,16,Chicken Tikka Masala with Rice,lunch,4.5,0,75,0,0,0
+2026-11-23,17,Shepherd’s Pie,lunch,135,0,77,0,0,0
+2026-11-23,18,Macaroni Cheese,lunch,3.75,1,81,0,0,0
+2026-11-23,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,73,0,0,0
+2026-11-23,20,Chicken Caesar Wrap,lunch,3.75,0,83,0,0,0
+2026-11-23,21,Cheese and Tomato Toastie,snack,1.75,1,56,0,0,0
+2026-11-23,22,Tuna Mayo Sandwich,snack,2,0,65,0,0,0
+2026-11-23,23,Sausage Roll,snack,1.5,0,68,0,0,0
+2026-11-23,24,Chips,snack,1.25,1,57,0,0,0
+2026-11-23,25,Baked Beans on Toast,snack,1.5,1,57,0,0,0
+2026-11-23,26,English Breakfast Tea,beverage,0.5,1,84,0,0,0
+2026-11-23,27,Hot Chocolate,beverage,1.25,1,83,0,0,0
+2026-11-23,28,Apple Crumble,dessert,1.75,1,27,0,0,0
+2026-11-23,29,Sticky Toffee Pudding,dessert,2,1,28,0,0,0
+2026-11-23,30,Scone with Jam and Cream,dessert,1.5,1,32,0,0,0
+2026-11-23,31,Shepherd's Pie,lunch,4.25,0,88,0,0,0
+2026-11-24,1,Masala Dosa,breakfast,2.25,1,52,1,0,0
+2026-11-24,2,Idli Sambar,breakfast,1.75,1,62,1,0,0
+2026-11-24,3,Veg Biryani,lunch,3.5,1,77,1,0,0
+2026-11-24,4,Paneer Wrap,lunch,3.25,1,71,1,0,0
+2026-11-24,5,Chicken Rice Bowl,lunch,4.25,0,77,1,0,0
+2026-11-24,6,Dal Khichdi,lunch,2.75,1,80,1,0,0
+2026-11-24,7,Samosa,snack,0.75,1,60,1,0,0
+2026-11-24,8,Filter Coffee,beverage,0.5,1,94,1,0,0
+2026-11-24,9,Fresh Lime Soda,beverage,1,1,91,1,0,0
+2026-11-24,10,Chocolate Brownie,dessert,1.25,1,35,1,0,0
+2026-11-24,11,Full English Breakfast,breakfast,4.5,0,60,1,0,0
+2026-11-24,12,Scrambled Eggs on Toast,breakfast,2.5,1,55,1,0,0
+2026-11-24,13,Porridge with Berries,breakfast,2,1,55,1,0,0
+2026-11-24,14,Sausage and Egg Muffin,breakfast,2.75,0,54,1,0,0
+2026-11-24,15,Fish and Chips,lunch,4.75,0,74,1,0,0
+2026-11-24,16,Chicken Tikka Masala with Rice,lunch,4.5,0,92,1,0,0
+2026-11-24,17,Shepherd’s Pie,lunch,135,0,74,1,0,0
+2026-11-24,18,Macaroni Cheese,lunch,3.75,1,80,1,0,0
+2026-11-24,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,71,1,0,0
+2026-11-24,20,Chicken Caesar Wrap,lunch,3.75,0,83,1,0,0
+2026-11-24,21,Cheese and Tomato Toastie,snack,1.75,1,61,1,0,0
+2026-11-24,22,Tuna Mayo Sandwich,snack,2,0,54,1,0,0
+2026-11-24,23,Sausage Roll,snack,1.5,0,63,1,0,0
+2026-11-24,24,Chips,snack,1.25,1,61,1,0,0
+2026-11-24,25,Baked Beans on Toast,snack,1.5,1,65,1,0,0
+2026-11-24,26,English Breakfast Tea,beverage,0.5,1,98,1,0,0
+2026-11-24,27,Hot Chocolate,beverage,1.25,1,92,1,0,0
+2026-11-24,28,Apple Crumble,dessert,1.75,1,32,1,0,0
+2026-11-24,29,Sticky Toffee Pudding,dessert,2,1,31,1,0,0
+2026-11-24,30,Scone with Jam and Cream,dessert,1.5,1,34,1,0,0
+2026-11-24,31,Shepherd's Pie,lunch,4.25,0,87,1,0,0
+2026-11-25,1,Masala Dosa,breakfast,2.25,1,50,2,0,0
+2026-11-25,2,Idli Sambar,breakfast,1.75,1,53,2,0,0
+2026-11-25,3,Veg Biryani,lunch,3.5,1,92,2,0,0
+2026-11-25,4,Paneer Wrap,lunch,3.25,1,77,2,0,0
+2026-11-25,5,Chicken Rice Bowl,lunch,4.25,0,77,2,0,0
+2026-11-25,6,Dal Khichdi,lunch,2.75,1,81,2,0,0
+2026-11-25,7,Samosa,snack,0.75,1,65,2,0,0
+2026-11-25,8,Filter Coffee,beverage,0.5,1,109,2,0,0
+2026-11-25,9,Fresh Lime Soda,beverage,1,1,108,2,0,0
+2026-11-25,10,Chocolate Brownie,dessert,1.25,1,29,2,0,0
+2026-11-25,11,Full English Breakfast,breakfast,4.5,0,65,2,0,0
+2026-11-25,12,Scrambled Eggs on Toast,breakfast,2.5,1,64,2,0,0
+2026-11-25,13,Porridge with Berries,breakfast,2,1,60,2,0,0
+2026-11-25,14,Sausage and Egg Muffin,breakfast,2.75,0,54,2,0,0
+2026-11-25,15,Fish and Chips,lunch,4.75,0,74,2,0,0
+2026-11-25,16,Chicken Tikka Masala with Rice,lunch,4.5,0,92,2,0,0
+2026-11-25,17,Shepherd’s Pie,lunch,135,0,73,2,0,0
+2026-11-25,18,Macaroni Cheese,lunch,3.75,1,93,2,0,0
+2026-11-25,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,76,2,0,0
+2026-11-25,20,Chicken Caesar Wrap,lunch,3.75,0,79,2,0,0
+2026-11-25,21,Cheese and Tomato Toastie,snack,1.75,1,66,2,0,0
+2026-11-25,22,Tuna Mayo Sandwich,snack,2,0,57,2,0,0
+2026-11-25,23,Sausage Roll,snack,1.5,0,61,2,0,0
+2026-11-25,24,Chips,snack,1.25,1,63,2,0,0
+2026-11-25,25,Baked Beans on Toast,snack,1.5,1,54,2,0,0
+2026-11-25,26,English Breakfast Tea,beverage,0.5,1,90,2,0,0
+2026-11-25,27,Hot Chocolate,beverage,1.25,1,93,2,0,0
+2026-11-25,28,Apple Crumble,dessert,1.75,1,33,2,0,0
+2026-11-25,29,Sticky Toffee Pudding,dessert,2,1,33,2,0,0
+2026-11-25,30,Scone with Jam and Cream,dessert,1.5,1,28,2,0,0
+2026-11-25,31,Shepherd's Pie,lunch,4.25,0,75,2,0,0
+2026-11-26,1,Masala Dosa,breakfast,2.25,1,64,3,0,0
+2026-11-26,2,Idli Sambar,breakfast,1.75,1,51,3,0,0
+2026-11-26,3,Veg Biryani,lunch,3.5,1,89,3,0,0
+2026-11-26,4,Paneer Wrap,lunch,3.25,1,91,3,0,0
+2026-11-26,5,Chicken Rice Bowl,lunch,4.25,0,74,3,0,0
+2026-11-26,6,Dal Khichdi,lunch,2.75,1,80,3,0,0
+2026-11-26,7,Samosa,snack,0.75,1,57,3,0,0
+2026-11-26,8,Filter Coffee,beverage,0.5,1,97,3,0,0
+2026-11-26,9,Fresh Lime Soda,beverage,1,1,106,3,0,0
+2026-11-26,10,Chocolate Brownie,dessert,1.25,1,34,3,0,0
+2026-11-26,11,Full English Breakfast,breakfast,4.5,0,64,3,0,0
+2026-11-26,12,Scrambled Eggs on Toast,breakfast,2.5,1,52,3,0,0
+2026-11-26,13,Porridge with Berries,breakfast,2,1,51,3,0,0
+2026-11-26,14,Sausage and Egg Muffin,breakfast,2.75,0,54,3,0,0
+2026-11-26,15,Fish and Chips,lunch,4.75,0,74,3,0,0
+2026-11-26,16,Chicken Tikka Masala with Rice,lunch,4.5,0,79,3,0,0
+2026-11-26,17,Shepherd’s Pie,lunch,135,0,72,3,0,0
+2026-11-26,18,Macaroni Cheese,lunch,3.75,1,77,3,0,0
+2026-11-26,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,90,3,0,0
+2026-11-26,20,Chicken Caesar Wrap,lunch,3.75,0,75,3,0,0
+2026-11-26,21,Cheese and Tomato Toastie,snack,1.75,1,63,3,0,0
+2026-11-26,22,Tuna Mayo Sandwich,snack,2,0,61,3,0,0
+2026-11-26,23,Sausage Roll,snack,1.5,0,66,3,0,0
+2026-11-26,24,Chips,snack,1.25,1,56,3,0,0
+2026-11-26,25,Baked Beans on Toast,snack,1.5,1,70,3,0,0
+2026-11-26,26,English Breakfast Tea,beverage,0.5,1,94,3,0,0
+2026-11-26,27,Hot Chocolate,beverage,1.25,1,110,3,0,0
+2026-11-26,28,Apple Crumble,dessert,1.75,1,28,3,0,0
+2026-11-26,29,Sticky Toffee Pudding,dessert,2,1,29,3,0,0
+2026-11-26,30,Scone with Jam and Cream,dessert,1.5,1,34,3,0,0
+2026-11-26,31,Shepherd's Pie,lunch,4.25,0,86,3,0,0
+2026-11-27,1,Masala Dosa,breakfast,2.25,1,53,4,0,0
+2026-11-27,2,Idli Sambar,breakfast,1.75,1,43,4,0,0
+2026-11-27,3,Veg Biryani,lunch,3.5,1,68,4,0,0
+2026-11-27,4,Paneer Wrap,lunch,3.25,1,81,4,0,0
+2026-11-27,5,Chicken Rice Bowl,lunch,4.25,0,77,4,0,0
+2026-11-27,6,Dal Khichdi,lunch,2.75,1,77,4,0,0
+2026-11-27,7,Samosa,snack,0.75,1,49,4,0,0
+2026-11-27,8,Filter Coffee,beverage,0.5,1,77,4,0,0
+2026-11-27,9,Fresh Lime Soda,beverage,1,1,85,4,0,0
+2026-11-27,10,Chocolate Brownie,dessert,1.25,1,28,4,0,0
+2026-11-27,11,Full English Breakfast,breakfast,4.5,0,49,4,0,0
+2026-11-27,12,Scrambled Eggs on Toast,breakfast,2.5,1,52,4,0,0
+2026-11-27,13,Porridge with Berries,breakfast,2,1,54,4,0,0
+2026-11-27,14,Sausage and Egg Muffin,breakfast,2.75,0,52,4,0,0
+2026-11-27,15,Fish and Chips,lunch,4.75,0,77,4,0,0
+2026-11-27,16,Chicken Tikka Masala with Rice,lunch,4.5,0,78,4,0,0
+2026-11-27,17,Shepherd’s Pie,lunch,135,0,62,4,0,0
+2026-11-27,18,Macaroni Cheese,lunch,3.75,1,67,4,0,0
+2026-11-27,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,4,0,0
+2026-11-27,20,Chicken Caesar Wrap,lunch,3.75,0,78,4,0,0
+2026-11-27,21,Cheese and Tomato Toastie,snack,1.75,1,48,4,0,0
+2026-11-27,22,Tuna Mayo Sandwich,snack,2,0,60,4,0,0
+2026-11-27,23,Sausage Roll,snack,1.5,0,58,4,0,0
+2026-11-27,24,Chips,snack,1.25,1,52,4,0,0
+2026-11-27,25,Baked Beans on Toast,snack,1.5,1,52,4,0,0
+2026-11-27,26,English Breakfast Tea,beverage,0.5,1,82,4,0,0
+2026-11-27,27,Hot Chocolate,beverage,1.25,1,93,4,0,0
+2026-11-27,28,Apple Crumble,dessert,1.75,1,25,4,0,0
+2026-11-27,29,Sticky Toffee Pudding,dessert,2,1,26,4,0,0
+2026-11-27,30,Scone with Jam and Cream,dessert,1.5,1,28,4,0,0
+2026-11-27,31,Shepherd's Pie,lunch,4.25,0,64,4,0,0
+2026-11-28,1,Masala Dosa,breakfast,2.25,1,27,5,0,0
+2026-11-28,2,Idli Sambar,breakfast,1.75,1,33,5,0,0
+2026-11-28,3,Veg Biryani,lunch,3.5,1,45,5,0,0
+2026-11-28,4,Paneer Wrap,lunch,3.25,1,49,5,0,0
+2026-11-28,5,Chicken Rice Bowl,lunch,4.25,0,49,5,0,0
+2026-11-28,6,Dal Khichdi,lunch,2.75,1,43,5,0,0
+2026-11-28,7,Samosa,snack,0.75,1,31,5,0,0
+2026-11-28,8,Filter Coffee,beverage,0.5,1,57,5,0,0
+2026-11-28,9,Fresh Lime Soda,beverage,1,1,52,5,0,0
+2026-11-28,10,Chocolate Brownie,dessert,1.25,1,17,5,0,0
+2026-11-28,11,Full English Breakfast,breakfast,4.5,0,30,5,0,0
+2026-11-28,12,Scrambled Eggs on Toast,breakfast,2.5,1,30,5,0,0
+2026-11-28,13,Porridge with Berries,breakfast,2,1,27,5,0,0
+2026-11-28,14,Sausage and Egg Muffin,breakfast,2.75,0,31,5,0,0
+2026-11-28,15,Fish and Chips,lunch,4.75,0,41,5,0,0
+2026-11-28,16,Chicken Tikka Masala with Rice,lunch,4.5,0,50,5,0,0
+2026-11-28,17,Shepherd’s Pie,lunch,135,0,40,5,0,0
+2026-11-28,18,Macaroni Cheese,lunch,3.75,1,50,5,0,0
+2026-11-28,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,43,5,0,0
+2026-11-28,20,Chicken Caesar Wrap,lunch,3.75,0,39,5,0,0
+2026-11-28,21,Cheese and Tomato Toastie,snack,1.75,1,32,5,0,0
+2026-11-28,22,Tuna Mayo Sandwich,snack,2,0,32,5,0,0
+2026-11-28,23,Sausage Roll,snack,1.5,0,30,5,0,0
+2026-11-28,24,Chips,snack,1.25,1,34,5,0,0
+2026-11-28,25,Baked Beans on Toast,snack,1.5,1,33,5,0,0
+2026-11-28,26,English Breakfast Tea,beverage,0.5,1,55,5,0,0
+2026-11-28,27,Hot Chocolate,beverage,1.25,1,53,5,0,0
+2026-11-28,28,Apple Crumble,dessert,1.75,1,15,5,0,0
+2026-11-28,29,Sticky Toffee Pudding,dessert,2,1,18,5,0,0
+2026-11-28,30,Scone with Jam and Cream,dessert,1.5,1,16,5,0,0
+2026-11-28,31,Shepherd's Pie,lunch,4.25,0,49,5,0,0
+2026-11-29,1,Masala Dosa,breakfast,2.25,1,15,6,0,0
+2026-11-29,2,Idli Sambar,breakfast,1.75,1,16,6,0,0
+2026-11-29,3,Veg Biryani,lunch,3.5,1,20,6,0,0
+2026-11-29,4,Paneer Wrap,lunch,3.25,1,20,6,0,0
+2026-11-29,5,Chicken Rice Bowl,lunch,4.25,0,22,6,0,0
+2026-11-29,6,Dal Khichdi,lunch,2.75,1,18,6,0,0
+2026-11-29,7,Samosa,snack,0.75,1,15,6,0,0
+2026-11-29,8,Filter Coffee,beverage,0.5,1,22,6,0,0
+2026-11-29,9,Fresh Lime Soda,beverage,1,1,24,6,0,0
+2026-11-29,10,Chocolate Brownie,dessert,1.25,1,8,6,0,0
+2026-11-29,11,Full English Breakfast,breakfast,4.5,0,12,6,0,0
+2026-11-29,12,Scrambled Eggs on Toast,breakfast,2.5,1,15,6,0,0
+2026-11-29,13,Porridge with Berries,breakfast,2,1,16,6,0,0
+2026-11-29,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-11-29,15,Fish and Chips,lunch,4.75,0,22,6,0,0
+2026-11-29,16,Chicken Tikka Masala with Rice,lunch,4.5,0,21,6,0,0
+2026-11-29,17,Shepherd’s Pie,lunch,135,0,18,6,0,0
+2026-11-29,18,Macaroni Cheese,lunch,3.75,1,18,6,0,0
+2026-11-29,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,22,6,0,0
+2026-11-29,20,Chicken Caesar Wrap,lunch,3.75,0,21,6,0,0
+2026-11-29,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-11-29,22,Tuna Mayo Sandwich,snack,2,0,14,6,0,0
+2026-11-29,23,Sausage Roll,snack,1.5,0,15,6,0,0
+2026-11-29,24,Chips,snack,1.25,1,17,6,0,0
+2026-11-29,25,Baked Beans on Toast,snack,1.5,1,13,6,0,0
+2026-11-29,26,English Breakfast Tea,beverage,0.5,1,22,6,0,0
+2026-11-29,27,Hot Chocolate,beverage,1.25,1,24,6,0,0
+2026-11-29,28,Apple Crumble,dessert,1.75,1,7,6,0,0
+2026-11-29,29,Sticky Toffee Pudding,dessert,2,1,8,6,0,0
+2026-11-29,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-11-29,31,Shepherd's Pie,lunch,4.25,0,21,6,0,0
+2026-11-30,1,Masala Dosa,breakfast,2.25,1,54,0,0,0
+2026-11-30,2,Idli Sambar,breakfast,1.75,1,50,0,0,0
+2026-11-30,3,Veg Biryani,lunch,3.5,1,72,0,0,0
+2026-11-30,4,Paneer Wrap,lunch,3.25,1,89,0,0,0
+2026-11-30,5,Chicken Rice Bowl,lunch,4.25,0,82,0,0,0
+2026-11-30,6,Dal Khichdi,lunch,2.75,1,90,0,0,0
+2026-11-30,7,Samosa,snack,0.75,1,56,0,0,0
+2026-11-30,8,Filter Coffee,beverage,0.5,1,89,0,0,0
+2026-11-30,9,Fresh Lime Soda,beverage,1,1,86,0,0,0
+2026-11-30,10,Chocolate Brownie,dessert,1.25,1,31,0,0,0
+2026-11-30,11,Full English Breakfast,breakfast,4.5,0,49,0,0,0
+2026-11-30,12,Scrambled Eggs on Toast,breakfast,2.5,1,50,0,0,0
+2026-11-30,13,Porridge with Berries,breakfast,2,1,48,0,0,0
+2026-11-30,14,Sausage and Egg Muffin,breakfast,2.75,0,54,0,0,0
+2026-11-30,15,Fish and Chips,lunch,4.75,0,81,0,0,0
+2026-11-30,16,Chicken Tikka Masala with Rice,lunch,4.5,0,90,0,0,0
+2026-11-30,17,Shepherd’s Pie,lunch,135,0,80,0,0,0
+2026-11-30,18,Macaroni Cheese,lunch,3.75,1,89,0,0,0
+2026-11-30,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,71,0,0,0
+2026-11-30,20,Chicken Caesar Wrap,lunch,3.75,0,77,0,0,0
+2026-11-30,21,Cheese and Tomato Toastie,snack,1.75,1,67,0,0,0
+2026-11-30,22,Tuna Mayo Sandwich,snack,2,0,57,0,0,0
+2026-11-30,23,Sausage Roll,snack,1.5,0,52,0,0,0
+2026-11-30,24,Chips,snack,1.25,1,53,0,0,0
+2026-11-30,25,Baked Beans on Toast,snack,1.5,1,63,0,0,0
+2026-11-30,26,English Breakfast Tea,beverage,0.5,1,99,0,0,0
+2026-11-30,27,Hot Chocolate,beverage,1.25,1,99,0,0,0
+2026-11-30,28,Apple Crumble,dessert,1.75,1,33,0,0,0
+2026-11-30,29,Sticky Toffee Pudding,dessert,2,1,33,0,0,0
+2026-11-30,30,Scone with Jam and Cream,dessert,1.5,1,33,0,0,0
+2026-11-30,31,Shepherd's Pie,lunch,4.25,0,86,0,0,0
+2026-12-01,1,Masala Dosa,breakfast,2.25,1,57,1,0,0
+2026-12-01,2,Idli Sambar,breakfast,1.75,1,62,1,0,0
+2026-12-01,3,Veg Biryani,lunch,3.5,1,84,1,0,0
+2026-12-01,4,Paneer Wrap,lunch,3.25,1,78,1,0,0
+2026-12-01,5,Chicken Rice Bowl,lunch,4.25,0,73,1,0,0
+2026-12-01,6,Dal Khichdi,lunch,2.75,1,88,1,0,0
+2026-12-01,7,Samosa,snack,0.75,1,69,1,0,0
+2026-12-01,8,Filter Coffee,beverage,0.5,1,92,1,0,0
+2026-12-01,9,Fresh Lime Soda,beverage,1,1,92,1,0,0
+2026-12-01,10,Chocolate Brownie,dessert,1.25,1,31,1,0,0
+2026-12-01,11,Full English Breakfast,breakfast,4.5,0,60,1,0,0
+2026-12-01,12,Scrambled Eggs on Toast,breakfast,2.5,1,53,1,0,0
+2026-12-01,13,Porridge with Berries,breakfast,2,1,55,1,0,0
+2026-12-01,14,Sausage and Egg Muffin,breakfast,2.75,0,59,1,0,0
+2026-12-01,15,Fish and Chips,lunch,4.75,0,81,1,0,0
+2026-12-01,16,Chicken Tikka Masala with Rice,lunch,4.5,0,72,1,0,0
+2026-12-01,17,Shepherd’s Pie,lunch,135,0,78,1,0,0
+2026-12-01,18,Macaroni Cheese,lunch,3.75,1,79,1,0,0
+2026-12-01,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,77,1,0,0
+2026-12-01,20,Chicken Caesar Wrap,lunch,3.75,0,72,1,0,0
+2026-12-01,21,Cheese and Tomato Toastie,snack,1.75,1,63,1,0,0
+2026-12-01,22,Tuna Mayo Sandwich,snack,2,0,57,1,0,0
+2026-12-01,23,Sausage Roll,snack,1.5,0,63,1,0,0
+2026-12-01,24,Chips,snack,1.25,1,58,1,0,0
+2026-12-01,25,Baked Beans on Toast,snack,1.5,1,64,1,0,0
+2026-12-01,26,English Breakfast Tea,beverage,0.5,1,106,1,0,0
+2026-12-01,27,Hot Chocolate,beverage,1.25,1,98,1,0,0
+2026-12-01,28,Apple Crumble,dessert,1.75,1,29,1,0,0
+2026-12-01,29,Sticky Toffee Pudding,dessert,2,1,32,1,0,0
+2026-12-01,30,Scone with Jam and Cream,dessert,1.5,1,29,1,0,0
+2026-12-01,31,Shepherd's Pie,lunch,4.25,0,84,1,0,0
+2026-12-02,1,Masala Dosa,breakfast,2.25,1,56,2,0,0
+2026-12-02,2,Idli Sambar,breakfast,1.75,1,62,2,0,0
+2026-12-02,3,Veg Biryani,lunch,3.5,1,84,2,0,0
+2026-12-02,4,Paneer Wrap,lunch,3.25,1,84,2,0,0
+2026-12-02,5,Chicken Rice Bowl,lunch,4.25,0,81,2,0,0
+2026-12-02,6,Dal Khichdi,lunch,2.75,1,78,2,0,0
+2026-12-02,7,Samosa,snack,0.75,1,70,2,0,0
+2026-12-02,8,Filter Coffee,beverage,0.5,1,112,2,0,0
+2026-12-02,9,Fresh Lime Soda,beverage,1,1,92,2,0,0
+2026-12-02,10,Chocolate Brownie,dessert,1.25,1,30,2,0,0
+2026-12-02,11,Full English Breakfast,breakfast,4.5,0,62,2,0,0
+2026-12-02,12,Scrambled Eggs on Toast,breakfast,2.5,1,65,2,0,0
+2026-12-02,13,Porridge with Berries,breakfast,2,1,63,2,0,0
+2026-12-02,14,Sausage and Egg Muffin,breakfast,2.75,0,59,2,0,0
+2026-12-02,15,Fish and Chips,lunch,4.75,0,94,2,0,0
+2026-12-02,16,Chicken Tikka Masala with Rice,lunch,4.5,0,85,2,0,0
+2026-12-02,17,Shepherd’s Pie,lunch,135,0,87,2,0,0
+2026-12-02,18,Macaroni Cheese,lunch,3.75,1,73,2,0,0
+2026-12-02,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,81,2,0,0
+2026-12-02,20,Chicken Caesar Wrap,lunch,3.75,0,79,2,0,0
+2026-12-02,21,Cheese and Tomato Toastie,snack,1.75,1,55,2,0,0
+2026-12-02,22,Tuna Mayo Sandwich,snack,2,0,55,2,0,0
+2026-12-02,23,Sausage Roll,snack,1.5,0,65,2,0,0
+2026-12-02,24,Chips,snack,1.25,1,57,2,0,0
+2026-12-02,25,Baked Beans on Toast,snack,1.5,1,62,2,0,0
+2026-12-02,26,English Breakfast Tea,beverage,0.5,1,111,2,0,0
+2026-12-02,27,Hot Chocolate,beverage,1.25,1,88,2,0,0
+2026-12-02,28,Apple Crumble,dessert,1.75,1,30,2,0,0
+2026-12-02,29,Sticky Toffee Pudding,dessert,2,1,32,2,0,0
+2026-12-02,30,Scone with Jam and Cream,dessert,1.5,1,33,2,0,0
+2026-12-02,31,Shepherd's Pie,lunch,4.25,0,82,2,0,0
+2026-12-03,1,Masala Dosa,breakfast,2.25,1,60,3,0,0
+2026-12-03,2,Idli Sambar,breakfast,1.75,1,54,3,0,0
+2026-12-03,3,Veg Biryani,lunch,3.5,1,81,3,0,0
+2026-12-03,4,Paneer Wrap,lunch,3.25,1,84,3,0,0
+2026-12-03,5,Chicken Rice Bowl,lunch,4.25,0,77,3,0,0
+2026-12-03,6,Dal Khichdi,lunch,2.75,1,80,3,0,0
+2026-12-03,7,Samosa,snack,0.75,1,66,3,0,0
+2026-12-03,8,Filter Coffee,beverage,0.5,1,110,3,0,0
+2026-12-03,9,Fresh Lime Soda,beverage,1,1,86,3,0,0
+2026-12-03,10,Chocolate Brownie,dessert,1.25,1,34,3,0,0
+2026-12-03,11,Full English Breakfast,breakfast,4.5,0,55,3,0,0
+2026-12-03,12,Scrambled Eggs on Toast,breakfast,2.5,1,49,3,0,0
+2026-12-03,13,Porridge with Berries,breakfast,2,1,57,3,0,0
+2026-12-03,14,Sausage and Egg Muffin,breakfast,2.75,0,50,3,0,0
+2026-12-03,15,Fish and Chips,lunch,4.75,0,76,3,0,0
+2026-12-03,16,Chicken Tikka Masala with Rice,lunch,4.5,0,84,3,0,0
+2026-12-03,17,Shepherd’s Pie,lunch,135,0,74,3,0,0
+2026-12-03,18,Macaroni Cheese,lunch,3.75,1,72,3,0,0
+2026-12-03,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,92,3,0,0
+2026-12-03,20,Chicken Caesar Wrap,lunch,3.75,0,73,3,0,0
+2026-12-03,21,Cheese and Tomato Toastie,snack,1.75,1,67,3,0,0
+2026-12-03,22,Tuna Mayo Sandwich,snack,2,0,67,3,0,0
+2026-12-03,23,Sausage Roll,snack,1.5,0,68,3,0,0
+2026-12-03,24,Chips,snack,1.25,1,53,3,0,0
+2026-12-03,25,Baked Beans on Toast,snack,1.5,1,55,3,0,0
+2026-12-03,26,English Breakfast Tea,beverage,0.5,1,109,3,0,0
+2026-12-03,27,Hot Chocolate,beverage,1.25,1,97,3,0,0
+2026-12-03,28,Apple Crumble,dessert,1.75,1,31,3,0,0
+2026-12-03,29,Sticky Toffee Pudding,dessert,2,1,27,3,0,0
+2026-12-03,30,Scone with Jam and Cream,dessert,1.5,1,29,3,0,0
+2026-12-03,31,Shepherd's Pie,lunch,4.25,0,90,3,0,0
+2026-12-04,1,Masala Dosa,breakfast,2.25,1,44,4,0,0
+2026-12-04,2,Idli Sambar,breakfast,1.75,1,52,4,0,0
+2026-12-04,3,Veg Biryani,lunch,3.5,1,63,4,0,0
+2026-12-04,4,Paneer Wrap,lunch,3.25,1,73,4,0,0
+2026-12-04,5,Chicken Rice Bowl,lunch,4.25,0,67,4,0,0
+2026-12-04,6,Dal Khichdi,lunch,2.75,1,78,4,0,0
+2026-12-04,7,Samosa,snack,0.75,1,47,4,0,0
+2026-12-04,8,Filter Coffee,beverage,0.5,1,86,4,0,0
+2026-12-04,9,Fresh Lime Soda,beverage,1,1,97,4,0,0
+2026-12-04,10,Chocolate Brownie,dessert,1.25,1,27,4,0,0
+2026-12-04,11,Full English Breakfast,breakfast,4.5,0,43,4,0,0
+2026-12-04,12,Scrambled Eggs on Toast,breakfast,2.5,1,49,4,0,0
+2026-12-04,13,Porridge with Berries,breakfast,2,1,47,4,0,0
+2026-12-04,14,Sausage and Egg Muffin,breakfast,2.75,0,53,4,0,0
+2026-12-04,15,Fish and Chips,lunch,4.75,0,78,4,0,0
+2026-12-04,16,Chicken Tikka Masala with Rice,lunch,4.5,0,68,4,0,0
+2026-12-04,17,Shepherd’s Pie,lunch,135,0,81,4,0,0
+2026-12-04,18,Macaroni Cheese,lunch,3.75,1,69,4,0,0
+2026-12-04,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,64,4,0,0
+2026-12-04,20,Chicken Caesar Wrap,lunch,3.75,0,68,4,0,0
+2026-12-04,21,Cheese and Tomato Toastie,snack,1.75,1,59,4,0,0
+2026-12-04,22,Tuna Mayo Sandwich,snack,2,0,54,4,0,0
+2026-12-04,23,Sausage Roll,snack,1.5,0,61,4,0,0
+2026-12-04,24,Chips,snack,1.25,1,50,4,0,0
+2026-12-04,25,Baked Beans on Toast,snack,1.5,1,58,4,0,0
+2026-12-04,26,English Breakfast Tea,beverage,0.5,1,80,4,0,0
+2026-12-04,27,Hot Chocolate,beverage,1.25,1,90,4,0,0
+2026-12-04,28,Apple Crumble,dessert,1.75,1,30,4,0,0
+2026-12-04,29,Sticky Toffee Pudding,dessert,2,1,27,4,0,0
+2026-12-04,30,Scone with Jam and Cream,dessert,1.5,1,30,4,0,0
+2026-12-04,31,Shepherd's Pie,lunch,4.25,0,81,4,0,0
+2026-12-05,1,Masala Dosa,breakfast,2.25,1,30,5,0,0
+2026-12-05,2,Idli Sambar,breakfast,1.75,1,32,5,0,0
+2026-12-05,3,Veg Biryani,lunch,3.5,1,48,5,0,0
+2026-12-05,4,Paneer Wrap,lunch,3.25,1,46,5,0,0
+2026-12-05,5,Chicken Rice Bowl,lunch,4.25,0,43,5,0,0
+2026-12-05,6,Dal Khichdi,lunch,2.75,1,40,5,0,0
+2026-12-05,7,Samosa,snack,0.75,1,36,5,0,0
+2026-12-05,8,Filter Coffee,beverage,0.5,1,52,5,0,0
+2026-12-05,9,Fresh Lime Soda,beverage,1,1,59,5,0,0
+2026-12-05,10,Chocolate Brownie,dessert,1.25,1,16,5,0,0
+2026-12-05,11,Full English Breakfast,breakfast,4.5,0,31,5,0,0
+2026-12-05,12,Scrambled Eggs on Toast,breakfast,2.5,1,30,5,0,0
+2026-12-05,13,Porridge with Berries,breakfast,2,1,33,5,0,0
+2026-12-05,14,Sausage and Egg Muffin,breakfast,2.75,0,29,5,0,0
+2026-12-05,15,Fish and Chips,lunch,4.75,0,42,5,0,0
+2026-12-05,16,Chicken Tikka Masala with Rice,lunch,4.5,0,41,5,0,0
+2026-12-05,17,Shepherd’s Pie,lunch,135,0,39,5,0,0
+2026-12-05,18,Macaroni Cheese,lunch,3.75,1,39,5,0,0
+2026-12-05,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,45,5,0,0
+2026-12-05,20,Chicken Caesar Wrap,lunch,3.75,0,46,5,0,0
+2026-12-05,21,Cheese and Tomato Toastie,snack,1.75,1,29,5,0,0
+2026-12-05,22,Tuna Mayo Sandwich,snack,2,0,37,5,0,0
+2026-12-05,23,Sausage Roll,snack,1.5,0,33,5,0,0
+2026-12-05,24,Chips,snack,1.25,1,30,5,0,0
+2026-12-05,25,Baked Beans on Toast,snack,1.5,1,37,5,0,0
+2026-12-05,26,English Breakfast Tea,beverage,0.5,1,49,5,0,0
+2026-12-05,27,Hot Chocolate,beverage,1.25,1,60,5,0,0
+2026-12-05,28,Apple Crumble,dessert,1.75,1,15,5,0,0
+2026-12-05,29,Sticky Toffee Pudding,dessert,2,1,18,5,0,0
+2026-12-05,30,Scone with Jam and Cream,dessert,1.5,1,16,5,0,0
+2026-12-05,31,Shepherd's Pie,lunch,4.25,0,41,5,0,0
+2026-12-06,1,Masala Dosa,breakfast,2.25,1,13,6,0,0
+2026-12-06,2,Idli Sambar,breakfast,1.75,1,14,6,0,0
+2026-12-06,3,Veg Biryani,lunch,3.5,1,23,6,0,0
+2026-12-06,4,Paneer Wrap,lunch,3.25,1,22,6,0,0
+2026-12-06,5,Chicken Rice Bowl,lunch,4.25,0,19,6,0,0
+2026-12-06,6,Dal Khichdi,lunch,2.75,1,21,6,0,0
+2026-12-06,7,Samosa,snack,0.75,1,16,6,0,0
+2026-12-06,8,Filter Coffee,beverage,0.5,1,21,6,0,0
+2026-12-06,9,Fresh Lime Soda,beverage,1,1,25,6,0,0
+2026-12-06,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-12-06,11,Full English Breakfast,breakfast,4.5,0,12,6,0,0
+2026-12-06,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-12-06,13,Porridge with Berries,breakfast,2,1,14,6,0,0
+2026-12-06,14,Sausage and Egg Muffin,breakfast,2.75,0,13,6,0,0
+2026-12-06,15,Fish and Chips,lunch,4.75,0,20,6,0,0
+2026-12-06,16,Chicken Tikka Masala with Rice,lunch,4.5,0,20,6,0,0
+2026-12-06,17,Shepherd’s Pie,lunch,135,0,18,6,0,0
+2026-12-06,18,Macaroni Cheese,lunch,3.75,1,19,6,0,0
+2026-12-06,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,22,6,0,0
+2026-12-06,20,Chicken Caesar Wrap,lunch,3.75,0,18,6,0,0
+2026-12-06,21,Cheese and Tomato Toastie,snack,1.75,1,15,6,0,0
+2026-12-06,22,Tuna Mayo Sandwich,snack,2,0,17,6,0,0
+2026-12-06,23,Sausage Roll,snack,1.5,0,16,6,0,0
+2026-12-06,24,Chips,snack,1.25,1,14,6,0,0
+2026-12-06,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-12-06,26,English Breakfast Tea,beverage,0.5,1,21,6,0,0
+2026-12-06,27,Hot Chocolate,beverage,1.25,1,23,6,0,0
+2026-12-06,28,Apple Crumble,dessert,1.75,1,8,6,0,0
+2026-12-06,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-12-06,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-12-06,31,Shepherd's Pie,lunch,4.25,0,20,6,0,0
+2026-12-07,1,Masala Dosa,breakfast,2.25,1,61,0,0,0
+2026-12-07,2,Idli Sambar,breakfast,1.75,1,59,0,0,0
+2026-12-07,3,Veg Biryani,lunch,3.5,1,77,0,0,0
+2026-12-07,4,Paneer Wrap,lunch,3.25,1,71,0,0,0
+2026-12-07,5,Chicken Rice Bowl,lunch,4.25,0,78,0,0,0
+2026-12-07,6,Dal Khichdi,lunch,2.75,1,77,0,0,0
+2026-12-07,7,Samosa,snack,0.75,1,55,0,0,0
+2026-12-07,8,Filter Coffee,beverage,0.5,1,100,0,0,0
+2026-12-07,9,Fresh Lime Soda,beverage,1,1,105,0,0,0
+2026-12-07,10,Chocolate Brownie,dessert,1.25,1,30,0,0,0
+2026-12-07,11,Full English Breakfast,breakfast,4.5,0,59,0,0,0
+2026-12-07,12,Scrambled Eggs on Toast,breakfast,2.5,1,49,0,0,0
+2026-12-07,13,Porridge with Berries,breakfast,2,1,61,0,0,0
+2026-12-07,14,Sausage and Egg Muffin,breakfast,2.75,0,53,0,0,0
+2026-12-07,15,Fish and Chips,lunch,4.75,0,83,0,0,0
+2026-12-07,16,Chicken Tikka Masala with Rice,lunch,4.5,0,90,0,0,0
+2026-12-07,17,Shepherd’s Pie,lunch,135,0,76,0,0,0
+2026-12-07,18,Macaroni Cheese,lunch,3.75,1,83,0,0,0
+2026-12-07,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,74,0,0,0
+2026-12-07,20,Chicken Caesar Wrap,lunch,3.75,0,87,0,0,0
+2026-12-07,21,Cheese and Tomato Toastie,snack,1.75,1,62,0,0,0
+2026-12-07,22,Tuna Mayo Sandwich,snack,2,0,61,0,0,0
+2026-12-07,23,Sausage Roll,snack,1.5,0,65,0,0,0
+2026-12-07,24,Chips,snack,1.25,1,57,0,0,0
+2026-12-07,25,Baked Beans on Toast,snack,1.5,1,61,0,0,0
+2026-12-07,26,English Breakfast Tea,beverage,0.5,1,89,0,0,0
+2026-12-07,27,Hot Chocolate,beverage,1.25,1,94,0,0,0
+2026-12-07,28,Apple Crumble,dessert,1.75,1,31,0,0,0
+2026-12-07,29,Sticky Toffee Pudding,dessert,2,1,34,0,0,0
+2026-12-07,30,Scone with Jam and Cream,dessert,1.5,1,33,0,0,0
+2026-12-07,31,Shepherd's Pie,lunch,4.25,0,85,0,0,0
+2026-12-08,1,Masala Dosa,breakfast,2.25,1,50,1,0,0
+2026-12-08,2,Idli Sambar,breakfast,1.75,1,57,1,0,0
+2026-12-08,3,Veg Biryani,lunch,3.5,1,78,1,0,0
+2026-12-08,4,Paneer Wrap,lunch,3.25,1,71,1,0,0
+2026-12-08,5,Chicken Rice Bowl,lunch,4.25,0,72,1,0,0
+2026-12-08,6,Dal Khichdi,lunch,2.75,1,79,1,0,0
+2026-12-08,7,Samosa,snack,0.75,1,53,1,0,0
+2026-12-08,8,Filter Coffee,beverage,0.5,1,87,1,0,0
+2026-12-08,9,Fresh Lime Soda,beverage,1,1,109,1,0,0
+2026-12-08,10,Chocolate Brownie,dessert,1.25,1,31,1,0,0
+2026-12-08,11,Full English Breakfast,breakfast,4.5,0,59,1,0,0
+2026-12-08,12,Scrambled Eggs on Toast,breakfast,2.5,1,61,1,0,0
+2026-12-08,13,Porridge with Berries,breakfast,2,1,55,1,0,0
+2026-12-08,14,Sausage and Egg Muffin,breakfast,2.75,0,61,1,0,0
+2026-12-08,15,Fish and Chips,lunch,4.75,0,75,1,0,0
+2026-12-08,16,Chicken Tikka Masala with Rice,lunch,4.5,0,85,1,0,0
+2026-12-08,17,Shepherd’s Pie,lunch,135,0,89,1,0,0
+2026-12-08,18,Macaroni Cheese,lunch,3.75,1,75,1,0,0
+2026-12-08,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,82,1,0,0
+2026-12-08,20,Chicken Caesar Wrap,lunch,3.75,0,78,1,0,0
+2026-12-08,21,Cheese and Tomato Toastie,snack,1.75,1,67,1,0,0
+2026-12-08,22,Tuna Mayo Sandwich,snack,2,0,60,1,0,0
+2026-12-08,23,Sausage Roll,snack,1.5,0,57,1,0,0
+2026-12-08,24,Chips,snack,1.25,1,60,1,0,0
+2026-12-08,25,Baked Beans on Toast,snack,1.5,1,55,1,0,0
+2026-12-08,26,English Breakfast Tea,beverage,0.5,1,110,1,0,0
+2026-12-08,27,Hot Chocolate,beverage,1.25,1,88,1,0,0
+2026-12-08,28,Apple Crumble,dessert,1.75,1,29,1,0,0
+2026-12-08,29,Sticky Toffee Pudding,dessert,2,1,33,1,0,0
+2026-12-08,30,Scone with Jam and Cream,dessert,1.5,1,31,1,0,0
+2026-12-08,31,Shepherd's Pie,lunch,4.25,0,86,1,0,0
+2026-12-09,1,Masala Dosa,breakfast,2.25,1,53,2,0,0
+2026-12-09,2,Idli Sambar,breakfast,1.75,1,50,2,0,0
+2026-12-09,3,Veg Biryani,lunch,3.5,1,79,2,0,0
+2026-12-09,4,Paneer Wrap,lunch,3.25,1,80,2,0,0
+2026-12-09,5,Chicken Rice Bowl,lunch,4.25,0,94,2,0,0
+2026-12-09,6,Dal Khichdi,lunch,2.75,1,77,2,0,0
+2026-12-09,7,Samosa,snack,0.75,1,70,2,0,0
+2026-12-09,8,Filter Coffee,beverage,0.5,1,100,2,0,0
+2026-12-09,9,Fresh Lime Soda,beverage,1,1,108,2,0,0
+2026-12-09,10,Chocolate Brownie,dessert,1.25,1,32,2,0,0
+2026-12-09,11,Full English Breakfast,breakfast,4.5,0,52,2,0,0
+2026-12-09,12,Scrambled Eggs on Toast,breakfast,2.5,1,55,2,0,0
+2026-12-09,13,Porridge with Berries,breakfast,2,1,65,2,0,0
+2026-12-09,14,Sausage and Egg Muffin,breakfast,2.75,0,56,2,0,0
+2026-12-09,15,Fish and Chips,lunch,4.75,0,94,2,0,0
+2026-12-09,16,Chicken Tikka Masala with Rice,lunch,4.5,0,94,2,0,0
+2026-12-09,17,Shepherd’s Pie,lunch,135,0,85,2,0,0
+2026-12-09,18,Macaroni Cheese,lunch,3.75,1,83,2,0,0
+2026-12-09,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,87,2,0,0
+2026-12-09,20,Chicken Caesar Wrap,lunch,3.75,0,72,2,0,0
+2026-12-09,21,Cheese and Tomato Toastie,snack,1.75,1,57,2,0,0
+2026-12-09,22,Tuna Mayo Sandwich,snack,2,0,67,2,0,0
+2026-12-09,23,Sausage Roll,snack,1.5,0,69,2,0,0
+2026-12-09,24,Chips,snack,1.25,1,66,2,0,0
+2026-12-09,25,Baked Beans on Toast,snack,1.5,1,70,2,0,0
+2026-12-09,26,English Breakfast Tea,beverage,0.5,1,97,2,0,0
+2026-12-09,27,Hot Chocolate,beverage,1.25,1,93,2,0,0
+2026-12-09,28,Apple Crumble,dessert,1.75,1,35,2,0,0
+2026-12-09,29,Sticky Toffee Pudding,dessert,2,1,32,2,0,0
+2026-12-09,30,Scone with Jam and Cream,dessert,1.5,1,28,2,0,0
+2026-12-09,31,Shepherd's Pie,lunch,4.25,0,82,2,0,0
+2026-12-10,1,Masala Dosa,breakfast,2.25,1,64,3,0,0
+2026-12-10,2,Idli Sambar,breakfast,1.75,1,64,3,0,0
+2026-12-10,3,Veg Biryani,lunch,3.5,1,85,3,0,0
+2026-12-10,4,Paneer Wrap,lunch,3.25,1,79,3,0,0
+2026-12-10,5,Chicken Rice Bowl,lunch,4.25,0,78,3,0,0
+2026-12-10,6,Dal Khichdi,lunch,2.75,1,75,3,0,0
+2026-12-10,7,Samosa,snack,0.75,1,57,3,0,0
+2026-12-10,8,Filter Coffee,beverage,0.5,1,101,3,0,0
+2026-12-10,9,Fresh Lime Soda,beverage,1,1,96,3,0,0
+2026-12-10,10,Chocolate Brownie,dessert,1.25,1,31,3,0,0
+2026-12-10,11,Full English Breakfast,breakfast,4.5,0,60,3,0,0
+2026-12-10,12,Scrambled Eggs on Toast,breakfast,2.5,1,57,3,0,0
+2026-12-10,13,Porridge with Berries,breakfast,2,1,61,3,0,0
+2026-12-10,14,Sausage and Egg Muffin,breakfast,2.75,0,51,3,0,0
+2026-12-10,15,Fish and Chips,lunch,4.75,0,88,3,0,0
+2026-12-10,16,Chicken Tikka Masala with Rice,lunch,4.5,0,94,3,0,0
+2026-12-10,17,Shepherd’s Pie,lunch,135,0,80,3,0,0
+2026-12-10,18,Macaroni Cheese,lunch,3.75,1,90,3,0,0
+2026-12-10,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,86,3,0,0
+2026-12-10,20,Chicken Caesar Wrap,lunch,3.75,0,89,3,0,0
+2026-12-10,21,Cheese and Tomato Toastie,snack,1.75,1,60,3,0,0
+2026-12-10,22,Tuna Mayo Sandwich,snack,2,0,57,3,0,0
+2026-12-10,23,Sausage Roll,snack,1.5,0,66,3,0,0
+2026-12-10,24,Chips,snack,1.25,1,67,3,0,0
+2026-12-10,25,Baked Beans on Toast,snack,1.5,1,56,3,0,0
+2026-12-10,26,English Breakfast Tea,beverage,0.5,1,85,3,0,0
+2026-12-10,27,Hot Chocolate,beverage,1.25,1,95,3,0,0
+2026-12-10,28,Apple Crumble,dessert,1.75,1,33,3,0,0
+2026-12-10,29,Sticky Toffee Pudding,dessert,2,1,28,3,0,0
+2026-12-10,30,Scone with Jam and Cream,dessert,1.5,1,34,3,0,0
+2026-12-10,31,Shepherd's Pie,lunch,4.25,0,81,3,0,0
+2026-12-11,1,Masala Dosa,breakfast,2.25,1,56,4,0,0
+2026-12-11,2,Idli Sambar,breakfast,1.75,1,53,4,0,0
+2026-12-11,3,Veg Biryani,lunch,3.5,1,81,4,0,0
+2026-12-11,4,Paneer Wrap,lunch,3.25,1,77,4,0,0
+2026-12-11,5,Chicken Rice Bowl,lunch,4.25,0,67,4,0,0
+2026-12-11,6,Dal Khichdi,lunch,2.75,1,63,4,0,0
+2026-12-11,7,Samosa,snack,0.75,1,57,4,0,0
+2026-12-11,8,Filter Coffee,beverage,0.5,1,77,4,0,0
+2026-12-11,9,Fresh Lime Soda,beverage,1,1,89,4,0,0
+2026-12-11,10,Chocolate Brownie,dessert,1.25,1,24,4,0,0
+2026-12-11,11,Full English Breakfast,breakfast,4.5,0,54,4,0,0
+2026-12-11,12,Scrambled Eggs on Toast,breakfast,2.5,1,43,4,0,0
+2026-12-11,13,Porridge with Berries,breakfast,2,1,47,4,0,0
+2026-12-11,14,Sausage and Egg Muffin,breakfast,2.75,0,45,4,0,0
+2026-12-11,15,Fish and Chips,lunch,4.75,0,68,4,0,0
+2026-12-11,16,Chicken Tikka Masala with Rice,lunch,4.5,0,70,4,0,0
+2026-12-11,17,Shepherd’s Pie,lunch,135,0,64,4,0,0
+2026-12-11,18,Macaroni Cheese,lunch,3.75,1,81,4,0,0
+2026-12-11,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,66,4,0,0
+2026-12-11,20,Chicken Caesar Wrap,lunch,3.75,0,67,4,0,0
+2026-12-11,21,Cheese and Tomato Toastie,snack,1.75,1,48,4,0,0
+2026-12-11,22,Tuna Mayo Sandwich,snack,2,0,52,4,0,0
+2026-12-11,23,Sausage Roll,snack,1.5,0,49,4,0,0
+2026-12-11,24,Chips,snack,1.25,1,51,4,0,0
+2026-12-11,25,Baked Beans on Toast,snack,1.5,1,59,4,0,0
+2026-12-11,26,English Breakfast Tea,beverage,0.5,1,87,4,0,0
+2026-12-11,27,Hot Chocolate,beverage,1.25,1,84,4,0,0
+2026-12-11,28,Apple Crumble,dessert,1.75,1,25,4,0,0
+2026-12-11,29,Sticky Toffee Pudding,dessert,2,1,27,4,0,0
+2026-12-11,30,Scone with Jam and Cream,dessert,1.5,1,29,4,0,0
+2026-12-11,31,Shepherd's Pie,lunch,4.25,0,81,4,0,0
+2026-12-12,1,Masala Dosa,breakfast,2.25,1,31,5,0,0
+2026-12-12,2,Idli Sambar,breakfast,1.75,1,30,5,0,0
+2026-12-12,3,Veg Biryani,lunch,3.5,1,43,5,0,0
+2026-12-12,4,Paneer Wrap,lunch,3.25,1,48,5,0,0
+2026-12-12,5,Chicken Rice Bowl,lunch,4.25,0,46,5,0,0
+2026-12-12,6,Dal Khichdi,lunch,2.75,1,41,5,0,0
+2026-12-12,7,Samosa,snack,0.75,1,33,5,0,0
+2026-12-12,8,Filter Coffee,beverage,0.5,1,51,5,0,0
+2026-12-12,9,Fresh Lime Soda,beverage,1,1,51,5,0,0
+2026-12-12,10,Chocolate Brownie,dessert,1.25,1,15,5,0,0
+2026-12-12,11,Full English Breakfast,breakfast,4.5,0,32,5,0,0
+2026-12-12,12,Scrambled Eggs on Toast,breakfast,2.5,1,28,5,0,0
+2026-12-12,13,Porridge with Berries,breakfast,2,1,32,5,0,0
+2026-12-12,14,Sausage and Egg Muffin,breakfast,2.75,0,27,5,0,0
+2026-12-12,15,Fish and Chips,lunch,4.75,0,44,5,0,0
+2026-12-12,16,Chicken Tikka Masala with Rice,lunch,4.5,0,42,5,0,0
+2026-12-12,17,Shepherd’s Pie,lunch,135,0,39,5,0,0
+2026-12-12,18,Macaroni Cheese,lunch,3.75,1,46,5,0,0
+2026-12-12,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,41,5,0,0
+2026-12-12,20,Chicken Caesar Wrap,lunch,3.75,0,45,5,0,0
+2026-12-12,21,Cheese and Tomato Toastie,snack,1.75,1,37,5,0,0
+2026-12-12,22,Tuna Mayo Sandwich,snack,2,0,33,5,0,0
+2026-12-12,23,Sausage Roll,snack,1.5,0,35,5,0,0
+2026-12-12,24,Chips,snack,1.25,1,32,5,0,0
+2026-12-12,25,Baked Beans on Toast,snack,1.5,1,36,5,0,0
+2026-12-12,26,English Breakfast Tea,beverage,0.5,1,51,5,0,0
+2026-12-12,27,Hot Chocolate,beverage,1.25,1,48,5,0,0
+2026-12-12,28,Apple Crumble,dessert,1.75,1,18,5,0,0
+2026-12-12,29,Sticky Toffee Pudding,dessert,2,1,17,5,0,0
+2026-12-12,30,Scone with Jam and Cream,dessert,1.5,1,15,5,0,0
+2026-12-12,31,Shepherd's Pie,lunch,4.25,0,41,5,0,0
+2026-12-13,1,Masala Dosa,breakfast,2.25,1,13,6,0,0
+2026-12-13,2,Idli Sambar,breakfast,1.75,1,14,6,0,0
+2026-12-13,3,Veg Biryani,lunch,3.5,1,18,6,0,0
+2026-12-13,4,Paneer Wrap,lunch,3.25,1,20,6,0,0
+2026-12-13,5,Chicken Rice Bowl,lunch,4.25,0,20,6,0,0
+2026-12-13,6,Dal Khichdi,lunch,2.75,1,20,6,0,0
+2026-12-13,7,Samosa,snack,0.75,1,16,6,0,0
+2026-12-13,8,Filter Coffee,beverage,0.5,1,26,6,0,0
+2026-12-13,9,Fresh Lime Soda,beverage,1,1,24,6,0,0
+2026-12-13,10,Chocolate Brownie,dessert,1.25,1,7,6,0,0
+2026-12-13,11,Full English Breakfast,breakfast,4.5,0,14,6,0,0
+2026-12-13,12,Scrambled Eggs on Toast,breakfast,2.5,1,14,6,0,0
+2026-12-13,13,Porridge with Berries,breakfast,2,1,15,6,0,0
+2026-12-13,14,Sausage and Egg Muffin,breakfast,2.75,0,12,6,0,0
+2026-12-13,15,Fish and Chips,lunch,4.75,0,19,6,0,0
+2026-12-13,16,Chicken Tikka Masala with Rice,lunch,4.5,0,21,6,0,0
+2026-12-13,17,Shepherd’s Pie,lunch,135,0,20,6,0,0
+2026-12-13,18,Macaroni Cheese,lunch,3.75,1,18,6,0,0
+2026-12-13,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,20,6,0,0
+2026-12-13,20,Chicken Caesar Wrap,lunch,3.75,0,19,6,0,0
+2026-12-13,21,Cheese and Tomato Toastie,snack,1.75,1,17,6,0,0
+2026-12-13,22,Tuna Mayo Sandwich,snack,2,0,15,6,0,0
+2026-12-13,23,Sausage Roll,snack,1.5,0,16,6,0,0
+2026-12-13,24,Chips,snack,1.25,1,15,6,0,0
+2026-12-13,25,Baked Beans on Toast,snack,1.5,1,15,6,0,0
+2026-12-13,26,English Breakfast Tea,beverage,0.5,1,26,6,0,0
+2026-12-13,27,Hot Chocolate,beverage,1.25,1,25,6,0,0
+2026-12-13,28,Apple Crumble,dessert,1.75,1,7,6,0,0
+2026-12-13,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-12-13,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-12-13,31,Shepherd's Pie,lunch,4.25,0,18,6,0,0
+2026-12-14,1,Masala Dosa,breakfast,2.25,1,50,0,0,0
+2026-12-14,2,Idli Sambar,breakfast,1.75,1,62,0,0,0
+2026-12-14,3,Veg Biryani,lunch,3.5,1,79,0,0,0
+2026-12-14,4,Paneer Wrap,lunch,3.25,1,80,0,0,0
+2026-12-14,5,Chicken Rice Bowl,lunch,4.25,0,74,0,0,0
+2026-12-14,6,Dal Khichdi,lunch,2.75,1,83,0,0,0
+2026-12-14,7,Samosa,snack,0.75,1,58,0,0,0
+2026-12-14,8,Filter Coffee,beverage,0.5,1,97,0,0,0
+2026-12-14,9,Fresh Lime Soda,beverage,1,1,96,0,0,0
+2026-12-14,10,Chocolate Brownie,dessert,1.25,1,33,0,0,0
+2026-12-14,11,Full English Breakfast,breakfast,4.5,0,56,0,0,0
+2026-12-14,12,Scrambled Eggs on Toast,breakfast,2.5,1,56,0,0,0
+2026-12-14,13,Porridge with Berries,breakfast,2,1,59,0,0,0
+2026-12-14,14,Sausage and Egg Muffin,breakfast,2.75,0,61,0,0,0
+2026-12-14,15,Fish and Chips,lunch,4.75,0,90,0,0,0
+2026-12-14,16,Chicken Tikka Masala with Rice,lunch,4.5,0,69,0,0,0
+2026-12-14,17,Shepherd’s Pie,lunch,135,0,69,0,0,0
+2026-12-14,18,Macaroni Cheese,lunch,3.75,1,84,0,0,0
+2026-12-14,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,91,0,0,0
+2026-12-14,20,Chicken Caesar Wrap,lunch,3.75,0,88,0,0,0
+2026-12-14,21,Cheese and Tomato Toastie,snack,1.75,1,61,0,0,0
+2026-12-14,22,Tuna Mayo Sandwich,snack,2,0,64,0,0,0
+2026-12-14,23,Sausage Roll,snack,1.5,0,52,0,0,0
+2026-12-14,24,Chips,snack,1.25,1,55,0,0,0
+2026-12-14,25,Baked Beans on Toast,snack,1.5,1,61,0,0,0
+2026-12-14,26,English Breakfast Tea,beverage,0.5,1,89,0,0,0
+2026-12-14,27,Hot Chocolate,beverage,1.25,1,99,0,0,0
+2026-12-14,28,Apple Crumble,dessert,1.75,1,32,0,0,0
+2026-12-14,29,Sticky Toffee Pudding,dessert,2,1,28,0,0,0
+2026-12-14,30,Scone with Jam and Cream,dessert,1.5,1,30,0,0,0
+2026-12-14,31,Shepherd's Pie,lunch,4.25,0,84,0,0,0
+2026-12-15,1,Masala Dosa,breakfast,2.25,1,60,1,0,0
+2026-12-15,2,Idli Sambar,breakfast,1.75,1,63,1,0,0
+2026-12-15,3,Veg Biryani,lunch,3.5,1,90,1,0,0
+2026-12-15,4,Paneer Wrap,lunch,3.25,1,72,1,0,0
+2026-12-15,5,Chicken Rice Bowl,lunch,4.25,0,84,1,0,0
+2026-12-15,6,Dal Khichdi,lunch,2.75,1,76,1,0,0
+2026-12-15,7,Samosa,snack,0.75,1,58,1,0,0
+2026-12-15,8,Filter Coffee,beverage,0.5,1,97,1,0,0
+2026-12-15,9,Fresh Lime Soda,beverage,1,1,97,1,0,0
+2026-12-15,10,Chocolate Brownie,dessert,1.25,1,31,1,0,0
+2026-12-15,11,Full English Breakfast,breakfast,4.5,0,61,1,0,0
+2026-12-15,12,Scrambled Eggs on Toast,breakfast,2.5,1,58,1,0,0
+2026-12-15,13,Porridge with Berries,breakfast,2,1,57,1,0,0
+2026-12-15,14,Sausage and Egg Muffin,breakfast,2.75,0,63,1,0,0
+2026-12-15,15,Fish and Chips,lunch,4.75,0,86,1,0,0
+2026-12-15,16,Chicken Tikka Masala with Rice,lunch,4.5,0,84,1,0,0
+2026-12-15,17,Shepherd’s Pie,lunch,135,0,78,1,0,0
+2026-12-15,18,Macaroni Cheese,lunch,3.75,1,86,1,0,0
+2026-12-15,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,80,1,0,0
+2026-12-15,20,Chicken Caesar Wrap,lunch,3.75,0,81,1,0,0
+2026-12-15,21,Cheese and Tomato Toastie,snack,1.75,1,54,1,0,0
+2026-12-15,22,Tuna Mayo Sandwich,snack,2,0,65,1,0,0
+2026-12-15,23,Sausage Roll,snack,1.5,0,55,1,0,0
+2026-12-15,24,Chips,snack,1.25,1,59,1,0,0
+2026-12-15,25,Baked Beans on Toast,snack,1.5,1,54,1,0,0
+2026-12-15,26,English Breakfast Tea,beverage,0.5,1,84,1,0,0
+2026-12-15,27,Hot Chocolate,beverage,1.25,1,103,1,0,0
+2026-12-15,28,Apple Crumble,dessert,1.75,1,33,1,0,0
+2026-12-15,29,Sticky Toffee Pudding,dessert,2,1,27,1,0,0
+2026-12-15,30,Scone with Jam and Cream,dessert,1.5,1,30,1,0,0
+2026-12-15,31,Shepherd's Pie,lunch,4.25,0,77,1,0,0
+2026-12-16,1,Masala Dosa,breakfast,2.25,1,56,2,0,0
+2026-12-16,2,Idli Sambar,breakfast,1.75,1,53,2,0,0
+2026-12-16,3,Veg Biryani,lunch,3.5,1,76,2,0,0
+2026-12-16,4,Paneer Wrap,lunch,3.25,1,94,2,0,0
+2026-12-16,5,Chicken Rice Bowl,lunch,4.25,0,86,2,0,0
+2026-12-16,6,Dal Khichdi,lunch,2.75,1,88,2,0,0
+2026-12-16,7,Samosa,snack,0.75,1,64,2,0,0
+2026-12-16,8,Filter Coffee,beverage,0.5,1,96,2,0,0
+2026-12-16,9,Fresh Lime Soda,beverage,1,1,106,2,0,0
+2026-12-16,10,Chocolate Brownie,dessert,1.25,1,32,2,0,0
+2026-12-16,11,Full English Breakfast,breakfast,4.5,0,63,2,0,0
+2026-12-16,12,Scrambled Eggs on Toast,breakfast,2.5,1,60,2,0,0
+2026-12-16,13,Porridge with Berries,breakfast,2,1,53,2,0,0
+2026-12-16,14,Sausage and Egg Muffin,breakfast,2.75,0,50,2,0,0
+2026-12-16,15,Fish and Chips,lunch,4.75,0,89,2,0,0
+2026-12-16,16,Chicken Tikka Masala with Rice,lunch,4.5,0,84,2,0,0
+2026-12-16,17,Shepherd’s Pie,lunch,135,0,86,2,0,0
+2026-12-16,18,Macaroni Cheese,lunch,3.75,1,89,2,0,0
+2026-12-16,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,79,2,0,0
+2026-12-16,20,Chicken Caesar Wrap,lunch,3.75,0,96,2,0,0
+2026-12-16,21,Cheese and Tomato Toastie,snack,1.75,1,58,2,0,0
+2026-12-16,22,Tuna Mayo Sandwich,snack,2,0,55,2,0,0
+2026-12-16,23,Sausage Roll,snack,1.5,0,68,2,0,0
+2026-12-16,24,Chips,snack,1.25,1,68,2,0,0
+2026-12-16,25,Baked Beans on Toast,snack,1.5,1,69,2,0,0
+2026-12-16,26,English Breakfast Tea,beverage,0.5,1,99,2,0,0
+2026-12-16,27,Hot Chocolate,beverage,1.25,1,106,2,0,0
+2026-12-16,28,Apple Crumble,dessert,1.75,1,32,2,0,0
+2026-12-16,29,Sticky Toffee Pudding,dessert,2,1,28,2,0,0
+2026-12-16,30,Scone with Jam and Cream,dessert,1.5,1,31,2,0,0
+2026-12-16,31,Shepherd's Pie,lunch,4.25,0,93,2,0,0
+2026-12-17,1,Masala Dosa,breakfast,2.25,1,61,3,0,0
+2026-12-17,2,Idli Sambar,breakfast,1.75,1,59,3,0,0
+2026-12-17,3,Veg Biryani,lunch,3.5,1,90,3,0,0
+2026-12-17,4,Paneer Wrap,lunch,3.25,1,81,3,0,0
+2026-12-17,5,Chicken Rice Bowl,lunch,4.25,0,74,3,0,0
+2026-12-17,6,Dal Khichdi,lunch,2.75,1,74,3,0,0
+2026-12-17,7,Samosa,snack,0.75,1,66,3,0,0
+2026-12-17,8,Filter Coffee,beverage,0.5,1,89,3,0,0
+2026-12-17,9,Fresh Lime Soda,beverage,1,1,102,3,0,0
+2026-12-17,10,Chocolate Brownie,dessert,1.25,1,32,3,0,0
+2026-12-17,11,Full English Breakfast,breakfast,4.5,0,55,3,0,0
+2026-12-17,12,Scrambled Eggs on Toast,breakfast,2.5,1,53,3,0,0
+2026-12-17,13,Porridge with Berries,breakfast,2,1,54,3,0,0
+2026-12-17,14,Sausage and Egg Muffin,breakfast,2.75,0,58,3,0,0
+2026-12-17,15,Fish and Chips,lunch,4.75,0,74,3,0,0
+2026-12-17,16,Chicken Tikka Masala with Rice,lunch,4.5,0,81,3,0,0
+2026-12-17,17,Shepherd’s Pie,lunch,135,0,77,3,0,0
+2026-12-17,18,Macaroni Cheese,lunch,3.75,1,90,3,0,0
+2026-12-17,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,90,3,0,0
+2026-12-17,20,Chicken Caesar Wrap,lunch,3.75,0,72,3,0,0
+2026-12-17,21,Cheese and Tomato Toastie,snack,1.75,1,68,3,0,0
+2026-12-17,22,Tuna Mayo Sandwich,snack,2,0,66,3,0,0
+2026-12-17,23,Sausage Roll,snack,1.5,0,55,3,0,0
+2026-12-17,24,Chips,snack,1.25,1,61,3,0,0
+2026-12-17,25,Baked Beans on Toast,snack,1.5,1,64,3,0,0
+2026-12-17,26,English Breakfast Tea,beverage,0.5,1,91,3,0,0
+2026-12-17,27,Hot Chocolate,beverage,1.25,1,97,3,0,0
+2026-12-17,28,Apple Crumble,dessert,1.75,1,34,3,0,0
+2026-12-17,29,Sticky Toffee Pudding,dessert,2,1,33,3,0,0
+2026-12-17,30,Scone with Jam and Cream,dessert,1.5,1,30,3,0,0
+2026-12-17,31,Shepherd's Pie,lunch,4.25,0,78,3,0,0
+2026-12-18,1,Masala Dosa,breakfast,2.25,1,43,4,0,0
+2026-12-18,2,Idli Sambar,breakfast,1.75,1,53,4,0,0
+2026-12-18,3,Veg Biryani,lunch,3.5,1,63,4,0,0
+2026-12-18,4,Paneer Wrap,lunch,3.25,1,79,4,0,0
+2026-12-18,5,Chicken Rice Bowl,lunch,4.25,0,79,4,0,0
+2026-12-18,6,Dal Khichdi,lunch,2.75,1,66,4,0,0
+2026-12-18,7,Samosa,snack,0.75,1,57,4,0,0
+2026-12-18,8,Filter Coffee,beverage,0.5,1,91,4,0,0
+2026-12-18,9,Fresh Lime Soda,beverage,1,1,77,4,0,0
+2026-12-18,10,Chocolate Brownie,dessert,1.25,1,28,4,0,0
+2026-12-18,11,Full English Breakfast,breakfast,4.5,0,43,4,0,0
+2026-12-18,12,Scrambled Eggs on Toast,breakfast,2.5,1,50,4,0,0
+2026-12-18,13,Porridge with Berries,breakfast,2,1,43,4,0,0
+2026-12-18,14,Sausage and Egg Muffin,breakfast,2.75,0,52,4,0,0
+2026-12-18,15,Fish and Chips,lunch,4.75,0,67,4,0,0
+2026-12-18,16,Chicken Tikka Masala with Rice,lunch,4.5,0,67,4,0,0
+2026-12-18,17,Shepherd’s Pie,lunch,135,0,81,4,0,0
+2026-12-18,18,Macaroni Cheese,lunch,3.75,1,71,4,0,0
+2026-12-18,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,63,4,0,0
+2026-12-18,20,Chicken Caesar Wrap,lunch,3.75,0,71,4,0,0
+2026-12-18,21,Cheese and Tomato Toastie,snack,1.75,1,51,4,0,0
+2026-12-18,22,Tuna Mayo Sandwich,snack,2,0,46,4,0,0
+2026-12-18,23,Sausage Roll,snack,1.5,0,51,4,0,0
+2026-12-18,24,Chips,snack,1.25,1,59,4,0,0
+2026-12-18,25,Baked Beans on Toast,snack,1.5,1,55,4,0,0
+2026-12-18,26,English Breakfast Tea,beverage,0.5,1,91,4,0,0
+2026-12-18,27,Hot Chocolate,beverage,1.25,1,80,4,0,0
+2026-12-18,28,Apple Crumble,dessert,1.75,1,24,4,0,0
+2026-12-18,29,Sticky Toffee Pudding,dessert,2,1,24,4,0,0
+2026-12-18,30,Scone with Jam and Cream,dessert,1.5,1,26,4,0,0
+2026-12-18,31,Shepherd's Pie,lunch,4.25,0,81,4,0,0
+2026-12-19,1,Masala Dosa,breakfast,2.25,1,27,5,0,0
+2026-12-19,2,Idli Sambar,breakfast,1.75,1,34,5,0,0
+2026-12-19,3,Veg Biryani,lunch,3.5,1,46,5,0,0
+2026-12-19,4,Paneer Wrap,lunch,3.25,1,50,5,0,0
+2026-12-19,5,Chicken Rice Bowl,lunch,4.25,0,38,5,0,0
+2026-12-19,6,Dal Khichdi,lunch,2.75,1,42,5,0,0
+2026-12-19,7,Samosa,snack,0.75,1,34,5,0,0
+2026-12-19,8,Filter Coffee,beverage,0.5,1,54,5,0,0
+2026-12-19,9,Fresh Lime Soda,beverage,1,1,48,5,0,0
+2026-12-19,10,Chocolate Brownie,dessert,1.25,1,18,5,0,0
+2026-12-19,11,Full English Breakfast,breakfast,4.5,0,33,5,0,0
+2026-12-19,12,Scrambled Eggs on Toast,breakfast,2.5,1,32,5,0,0
+2026-12-19,13,Porridge with Berries,breakfast,2,1,31,5,0,0
+2026-12-19,14,Sausage and Egg Muffin,breakfast,2.75,0,28,5,0,0
+2026-12-19,15,Fish and Chips,lunch,4.75,0,45,5,0,0
+2026-12-19,16,Chicken Tikka Masala with Rice,lunch,4.5,0,45,5,0,0
+2026-12-19,17,Shepherd’s Pie,lunch,135,0,43,5,0,0
+2026-12-19,18,Macaroni Cheese,lunch,3.75,1,42,5,0,0
+2026-12-19,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,41,5,0,0
+2026-12-19,20,Chicken Caesar Wrap,lunch,3.75,0,46,5,0,0
+2026-12-19,21,Cheese and Tomato Toastie,snack,1.75,1,34,5,0,0
+2026-12-19,22,Tuna Mayo Sandwich,snack,2,0,31,5,0,0
+2026-12-19,23,Sausage Roll,snack,1.5,0,29,5,0,0
+2026-12-19,24,Chips,snack,1.25,1,37,5,0,0
+2026-12-19,25,Baked Beans on Toast,snack,1.5,1,32,5,0,0
+2026-12-19,26,English Breakfast Tea,beverage,0.5,1,55,5,0,0
+2026-12-19,27,Hot Chocolate,beverage,1.25,1,45,5,0,0
+2026-12-19,28,Apple Crumble,dessert,1.75,1,18,5,0,0
+2026-12-19,29,Sticky Toffee Pudding,dessert,2,1,15,5,0,0
+2026-12-19,30,Scone with Jam and Cream,dessert,1.5,1,16,5,0,0
+2026-12-19,31,Shepherd's Pie,lunch,4.25,0,43,5,0,0
+2026-12-20,1,Masala Dosa,breakfast,2.25,1,15,6,0,0
+2026-12-20,2,Idli Sambar,breakfast,1.75,1,15,6,0,0
+2026-12-20,3,Veg Biryani,lunch,3.5,1,18,6,0,0
+2026-12-20,4,Paneer Wrap,lunch,3.25,1,20,6,0,0
+2026-12-20,5,Chicken Rice Bowl,lunch,4.25,0,22,6,0,0
+2026-12-20,6,Dal Khichdi,lunch,2.75,1,22,6,0,0
+2026-12-20,7,Samosa,snack,0.75,1,16,6,0,0
+2026-12-20,8,Filter Coffee,beverage,0.5,1,26,6,0,0
+2026-12-20,9,Fresh Lime Soda,beverage,1,1,21,6,0,0
+2026-12-20,10,Chocolate Brownie,dessert,1.25,1,9,6,0,0
+2026-12-20,11,Full English Breakfast,breakfast,4.5,0,14,6,0,0
+2026-12-20,12,Scrambled Eggs on Toast,breakfast,2.5,1,13,6,0,0
+2026-12-20,13,Porridge with Berries,breakfast,2,1,15,6,0,0
+2026-12-20,14,Sausage and Egg Muffin,breakfast,2.75,0,15,6,0,0
+2026-12-20,15,Fish and Chips,lunch,4.75,0,18,6,0,0
+2026-12-20,16,Chicken Tikka Masala with Rice,lunch,4.5,0,18,6,0,0
+2026-12-20,17,Shepherd’s Pie,lunch,135,0,19,6,0,0
+2026-12-20,18,Macaroni Cheese,lunch,3.75,1,22,6,0,0
+2026-12-20,19,Baked Potato with Beans and Cheddar,lunch,3.5,1,22,6,0,0
+2026-12-20,20,Chicken Caesar Wrap,lunch,3.75,0,20,6,0,0
+2026-12-20,21,Cheese and Tomato Toastie,snack,1.75,1,17,6,0,0
+2026-12-20,22,Tuna Mayo Sandwich,snack,2,0,14,6,0,0
+2026-12-20,23,Sausage Roll,snack,1.5,0,17,6,0,0
+2026-12-20,24,Chips,snack,1.25,1,17,6,0,0
+2026-12-20,25,Baked Beans on Toast,snack,1.5,1,14,6,0,0
+2026-12-20,26,English Breakfast Tea,beverage,0.5,1,22,6,0,0
+2026-12-20,27,Hot Chocolate,beverage,1.25,1,21,6,0,0
+2026-12-20,28,Apple Crumble,dessert,1.75,1,7,6,0,0
+2026-12-20,29,Sticky Toffee Pudding,dessert,2,1,7,6,0,0
+2026-12-20,30,Scone with Jam and Cream,dessert,1.5,1,7,6,0,0
+2026-12-20,31,Shepherd's Pie,lunch,4.25,0,22,6,0,0
