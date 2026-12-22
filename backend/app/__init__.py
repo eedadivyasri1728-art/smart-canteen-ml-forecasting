@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from dotenv import load_dotenv
 
@@ -10,9 +11,24 @@ from app.config import Config
 from app.extensions import csrf, db, login_manager
 
 
+DEFAULT_SECRET_KEY = "local-development-key-change-before-deployment"
+DEFAULT_ADMIN_PASSWORD = "ChangeMe123!"
+
+
+def _check_production_secrets(app):
+    """Refuse to start in production with the shipped default credentials."""
+    if os.getenv("APP_ENV", "").lower() != "production":
+        return
+    if app.config["SECRET_KEY"] == DEFAULT_SECRET_KEY:
+        raise RuntimeError("SECRET_KEY must be set to a unique value when APP_ENV=production.")
+    if app.config["ADMIN_PASSWORD"] == DEFAULT_ADMIN_PASSWORD:
+        raise RuntimeError("ADMIN_PASSWORD must be changed when APP_ENV=production.")
+
+
 def create_app(config_class=Config):
     app = Flask(__name__)
     app.config.from_object(config_class)
+    _check_production_secrets(app)
     database_uri = app.config["SQLALCHEMY_DATABASE_URI"]
     if database_uri.startswith("sqlite:///"):
         database_path = database_uri.removeprefix("sqlite:///")
